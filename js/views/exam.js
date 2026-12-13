@@ -4,7 +4,8 @@
 //   #/exam/run        làm bài (đồng hồ đếm ngược, tự nộp khi hết giờ)
 //   #/exam/result/N   xem lại đề thứ N trong lịch sử
 //   #/exam/print      đề ngẫu nhiên để in, kèm đáp án ở trang sau
-// Thứ tự phương án trong đề giữ nguyên như đề cương (không đảo).
+// Tùy chọn (mặc định bật): đảo thứ tự câu trong mỗi phần và đảo phương án A–D.
+// Dữ liệu gốc không đổi: thứ tự đảo được lưu kèm đề để chấm và xem lại đúng.
 // =========================================================
 import { DB, chapterShort } from '../data.js';
 import * as store from '../store.js';
@@ -50,15 +51,32 @@ function pick(list, n, preferWeak) {
   return chosen.sort((a, b) => a.number - b.number).map(q => q.id);
 }
 
-function buildPaper(preferWeak) {
-  return {
+function buildPaper(preferWeak, shufQ) {
+  const ids = {
     mcq: pick(DB.mcq, SPEC.mcq, preferWeak),
     tf: pick(DB.tf, SPEC.tf, preferWeak),
     essay: pick(DB.essays, SPEC.essay, preferWeak),
   };
+  // Đảo thứ tự câu trong từng phần (mặc định câu xếp theo số câu đề cương)
+  if (shufQ) for (const k of Object.keys(ids)) ids[k] = shuffle(ids[k]);
+  return ids;
+}
+
+// Thứ tự phương án cho từng câu trắc nghiệm: { "mcq-022": ["C","A","D","B"] }
+function buildOrders(mcqIds, shufO) {
+  const o = {};
+  for (const id of mcqIds) { const q = byId(id); o[id] = shufO ? shuffle(LETTERS.filter(l => q.options[l] !== undefined)) : LETTERS.slice(); }
+  return o;
+}
+
+// Tùy chọn đảo (lưu trong cài đặt; chưa có thì mặc định bật)
+function shufPrefs() {
+  const s = store.get().settings;
+  return { q: s.examShuffleQ !== false, o: s.examShuffleO !== false };
 }
 
 const byId = id => DB.byId.get(id);
+const orderOf = (holder, id) => (holder && holder.orders && holder.orders[id]) || LETTERS;
 
 // ---------- Trang chính ----------
 function renderHome(root) {
@@ -80,6 +98,8 @@ function renderHome(root) {
         <div class="filters" style="grid-template-columns:1fr">
           <label>Thời gian làm bài (phút)<input type="number" id="minutes" min="10" max="180" step="5" value="${minutes}"></label>
           <label class="check"><input type="checkbox" id="weak"> Ưu tiên câu chưa làm hoặc làm sai</label>
+          <label class="check"><input type="checkbox" id="shufQ" ${shufPrefs().q ? 'checked' : ''}> 🔀 Đảo thứ tự câu trong mỗi phần</label>
+          <label class="check"><input type="checkbox" id="shufO" ${shufPrefs().o ? 'checked' : ''}> 🔀 Đảo thứ tự phương án A–D</label>
         </div>
         <div class="btn-row" style="margin-top:1rem">
           <button class="btn" id="start" ${act ? 'disabled title="Hãy nộp hoặc bỏ đề đang làm dở trước"' : ''}>▶ Bắt đầu làm bài</button>
@@ -107,8 +127,12 @@ function renderHome(root) {
   });
   $('#start').addEventListener('click', () => {
     const m = Math.min(180, Math.max(10, Number($('#minutes').value) || 60));
+    const shufQ = $('#shufQ').checked, shufO = $('#shufO').checked;
     store.setSetting('examMinutes', m);
-    store.setActiveExam({ start: Date.now(), limit: m, ids: buildPaper($('#weak').checked), answers: {}, essayText: {} });
+    store.setSetting('examShuffleQ', shufQ);
+    store.setSetting('examShuffleO', shufO);
+    const ids = buildPaper($('#weak').checked, shufQ);
+    store.setActiveExam({ start: Date.now(), limit: m, ids, orders: buildOrders(ids.mcq, shufO), answers: {}, essayText: {} });
     location.hash = '#/exam/run';
   });
 }
@@ -171,7 +195,7 @@ function renderRun(root) {
 
     <div class="card"><h2 style="margin-top:0">Phần I. Trắc nghiệm (${mcqs.length} câu)</h2>
       ${mcqs.map(q => `<div class="exam-q" id="x-${q.id}"><div class="q-num">Câu ${++n} <span class="muted small">(TN ${q.number} · ${esc(chapterShort(q.chapter))})</span></div>
-        <div class="q-text">${esc(q.question)}</div><div data-q="${q.id}">${mcqOptionsHTML(q, LETTERS, act.answers[q.id] ?? null, false)}</div></div>`).join('')}
+        <div class="q-text">${esc(q.question)}</div><div data-q="${q.id}">${mcqOptionsHTML(q, orderOf(act, q.id), act.answers[q.id] ?? null, false)}</div></div>`).join('')}
     </div>
     <div class="card"><h2 style="margin-top:0">Phần II. Đúng/Sai (${tfs.length} câu)</h2>
       ${tfs.map(q => `<div class="exam-q" id="x-${q.id}"><div class="q-num">Câu ${++n} <span class="muted small">(Đ/S ${q.number} · ${esc(chapterShort(q.chapter))})</span></div>
@@ -201,7 +225,7 @@ function renderRun(root) {
       if (!btn) return;
       const q = byId(box.dataset.q);
       act.answers[q.id] = btn.dataset.key;
-      box.innerHTML = q.kind === 'tf' ? tfOptionsHTML(q, btn.dataset.key, false) : mcqOptionsHTML(q, LETTERS, btn.dataset.key, false);
+      box.innerHTML = q.kind === 'tf' ? tfOptionsHTML(q, btn.dataset.key, false) : mcqOptionsHTML(q, orderOf(act, q.id), btn.dataset.key, false);
       refreshChip(q.id); save();
     });
   });
@@ -266,7 +290,7 @@ function finish(act, mcqs, tfs, essays) {
   const vals = Object.values(essayScores);
   const used = Math.min(act.limit, Math.max(1, Math.round((Date.now() - act.start) / 60000)));
   store.addExam({
-    t: Date.now(), ids: act.ids, answers: act.answers, essayText: act.essayText,
+    t: Date.now(), ids: act.ids, orders: act.orders || null, answers: act.answers, essayText: act.essayText,
     score, total: mcqs.length + tfs.length, essayScores,
     essayAvg: vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length * 100) / 100 : 0,
     minutes: used, limit: act.limit,
@@ -283,9 +307,10 @@ function renderResult(root, idx) {
   let n = 0;
   const objCard = q => {
     const c = e.answers[q.id] ?? null;
-    const opts = q.kind === 'tf' ? statementHTML(q, true) + tfOptionsHTML(q, c, true) : `<div class="q-text">${esc(q.question)}</div>` + mcqOptionsHTML(q, LETTERS, c, true);
+    const ord = q.kind === 'tf' ? null : orderOf(e, q.id);
+    const opts = q.kind === 'tf' ? statementHTML(q, true) + tfOptionsHTML(q, c, true) : `<div class="q-text">${esc(q.question)}</div>` + mcqOptionsHTML(q, ord, c, true);
     return `<div class="exam-q"><div class="q-num">Câu ${++n} ${c == null ? '<span class="badge bad">Bỏ trống</span>' : isCorrect(q, c) ? '<span class="badge ok">Đúng</span>' : '<span class="badge bad">Sai</span>'}</div>
-      ${headerHTML(q, { showHistory: false })}${opts}${feedbackHTML(q, c, null)}</div>`;
+      ${headerHTML(q, { showHistory: false })}${opts}${feedbackHTML(q, c, ord)}</div>`;
   };
 
   root.innerHTML = `<div class="page">
@@ -316,13 +341,19 @@ function renderResult(root, idx) {
 
 // ---------- Đề in ----------
 function renderPrint(root) {
-  const ids = buildPaper(false);
+  const pref = shufPrefs();
+  const ids = buildPaper(false, pref.q);
+  const paper = { orders: buildOrders(ids.mcq, pref.o) };
   const mcqs = ids.mcq.map(byId), tfs = ids.tf.map(byId), essays = ids.essay.map(byId);
+  // Chữ cái hiển thị của đáp án đúng sau khi đảo phương án
+  const shownAns = q => LETTERS[orderOf(paper, q.id).indexOf(q.answer)];
   const minutes = store.get().settings.examMinutes || 60;
   let n = 0, k = 0;
   root.innerHTML = `<div class="page print-sheet">
     <div class="q-top no-print"><a href="#/exam" class="btn ghost small">← Luyện đề</a>
       <div class="btn-row"><button class="btn ghost small" id="again">↻ Đổi đề khác</button>
+        <label class="check small"><input type="checkbox" id="pq" ${pref.q ? 'checked' : ''}> Đảo câu</label>
+        <label class="check small"><input type="checkbox" id="po" ${pref.o ? 'checked' : ''}> Đảo phương án</label>
         <label class="check small"><input type="checkbox" id="key" checked> In kèm đáp án</label>
         <button class="btn small" onclick="window.print()">🖨 In</button></div></div>
     <div class="card">
@@ -330,7 +361,7 @@ function renderPrint(root) {
         <div class="small">Họ tên: ………………………………<br>Ngày làm: ……………………</div></div>
       <h3>Phần I. Trắc nghiệm – chọn một phương án đúng</h3>
       ${mcqs.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.question)}
-        <div class="paper-opts">${LETTERS.filter(l => q.options[l] !== undefined).map(l => `<div>${l}. ${esc(q.options[l])}</div>`).join('')}</div></div>`).join('')}
+        <div class="paper-opts">${orderOf(paper, q.id).map((key, i) => `<div>${LETTERS[i]}. ${esc(q.options[key])}</div>`).join('')}</div></div>`).join('')}
       <h3>Phần II. Đúng/Sai – nhận định sau đúng hay sai? Giải thích ngắn gọn</h3>
       ${tfs.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.statement)}<div class="paper-opts">☐ Đúng &nbsp;&nbsp; ☐ Sai</div></div>`).join('')}
       <h3>Phần III. Tự luận</h3>
@@ -339,7 +370,7 @@ function renderPrint(root) {
     <div class="card answer-key" id="answer-key">
       <h2>Đáp án và gợi ý chấm</h2>
       <table class="tbl"><thead><tr><th>Câu</th><th>Đáp án</th><th>Câu gốc trong đề cương</th></tr></thead><tbody>
-        ${mcqs.map(q => `<tr><td>${++k}</td><td><b>${q.answer}</b>${q.needsReview ? ' ⚠' : ''}</td><td>TN ${q.number}</td></tr>`).join('')}
+        ${mcqs.map(q => `<tr><td>${++k}</td><td><b>${shownAns(q)}</b>${q.needsReview ? ' ⚠' : ''}</td><td>TN ${q.number}${shownAns(q) !== q.answer ? ` (đáp án gốc ${q.answer})` : ''}</td></tr>`).join('')}
         ${tfs.map(q => `<tr><td>${++k}</td><td><b>${q.answer ? 'Đúng' : 'Sai'}</b>${!q.answer && q.correction ? ` – Sửa: ${esc(q.correction)}` : ''}</td><td>Đ/S ${q.number}</td></tr>`).join('')}
       </tbody></table>
       ${mcqs.some(q => q.needsReview) ? '<p class="small">⚠ = câu cần đối chiếu giáo trình.</p>' : ''}
@@ -347,5 +378,8 @@ function renderPrint(root) {
     </div>
   </div>`;
   root.querySelector('#again').addEventListener('click', () => renderPrint(root));
+  // Đổi tùy chọn đảo: lưu lại và tạo đề mới theo tùy chọn đó
+  root.querySelector('#pq').addEventListener('change', e => { store.setSetting('examShuffleQ', e.target.checked); renderPrint(root); });
+  root.querySelector('#po').addEventListener('change', e => { store.setSetting('examShuffleO', e.target.checked); renderPrint(root); });
   root.querySelector('#key').addEventListener('change', e => root.querySelector('#answer-key').classList.toggle('no-print', !e.target.checked));
 }

@@ -17,7 +17,9 @@ export function render(root, { args }) {
   const s = store.get();
   root.innerHTML = `<div class="page">
     <div class="page-head"><div><h1>Tự luận (${DB.essays.length} câu)</h1>
-      <p class="muted">Cấu trúc trả lời: khái niệm/cơ sở lý thuyết → phân tích cơ chế → ví dụ/liên hệ Việt Nam → nhận xét/giải pháp.</p></div></div>
+      <p class="muted">Cấu trúc trả lời: khái niệm/cơ sở lý thuyết → phân tích cơ chế → ví dụ/liên hệ Việt Nam → nhận xét/giải pháp.</p></div>
+      <div class="btn-row"><button class="btn" id="rand-essay">🔀 Câu ngẫu nhiên</button>
+        <label class="check small"><input type="checkbox" id="rand-unscored"> chỉ câu chưa tự chấm</label></div></div>
     <div class="card"><div class="list">
       ${DB.essays.map(q => {
         const e = s.essays[q.id];
@@ -28,6 +30,21 @@ export function render(root, { args }) {
           ${e ? `<span class="badge ${e.best >= 7 ? 'ok' : e.best >= 5 ? 'warn' : 'bad'}">Tốt nhất ${vn(e.best, 2)}/10</span>` : '<span class="badge tag">Chưa tự chấm</span>'}</a>`;
       }).join('')}
     </div></div></div>`;
+  root.querySelector('#rand-essay').addEventListener('click', () => {
+    goRandom(null, root.querySelector('#rand-unscored').checked);
+  });
+}
+
+// Mở một câu tự luận ngẫu nhiên (khác câu đang xem). onlyUnscored: ưu tiên câu chưa tự chấm.
+function goRandom(currentId, onlyUnscored) {
+  const s = store.get();
+  let pool = DB.essays.filter(q => q.id !== currentId);
+  if (onlyUnscored) {
+    const un = pool.filter(q => !s.essays[q.id]);
+    if (un.length) pool = un;
+  }
+  const q = pool[Math.floor(Math.random() * pool.length)];
+  if (q) location.hash = `#/essay/${q.id}`;
 }
 
 // ---------- Các khối dùng lại được (luyện đề cũng dùng) ----------
@@ -78,7 +95,8 @@ function renderDetail(root, id) {
 
   root.innerHTML = `<div class="page">
     <div class="q-top"><a href="#/essay" class="btn ghost small">← Danh sách tự luận</a>
-      <span class="q-progress">Câu ${q.number}/${DB.essays.length}</span></div>
+      <div class="btn-row"><span class="q-progress">Câu ${q.number}/${DB.essays.length}</span>
+        <button class="btn ghost small" id="rand-essay" title="Phím R">🔀 Câu ngẫu nhiên</button></div></div>
     <div class="card">
       <div class="badges"><span class="q-num">Tự luận · Câu ${q.number}</span>
         <span class="badge">${esc(chapterShort(q.chapter))}</span><span class="badge tag">${TYPE[q.type]}</span>
@@ -119,6 +137,7 @@ function renderDetail(root, id) {
 
   const $ = s => root.querySelector(s);
   bindPersonal(root);
+  $('#rand-essay').addEventListener('click', () => goRandom(q.id, false));
 
   // Chế độ học thuộc: che keyword, bấm để hiện từng cái
   $('#cloze').addEventListener('change', e => {
@@ -142,6 +161,7 @@ function renderDetail(root, id) {
   setKeyHandler(e => {
     if (e.key === 'ArrowRight' && next) { location.hash = `#/essay/${next.id}`; return true; }
     if (e.key === 'ArrowLeft' && prev) { location.hash = `#/essay/${prev.id}`; return true; }
+    if (e.key === 'r' || e.key === 'R') { goRandom(q.id, false); return true; }
     return false;
   });
 }

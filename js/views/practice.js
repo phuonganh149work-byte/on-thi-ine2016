@@ -68,7 +68,10 @@ export function renderPractice(root, kind, params) {
       </div>
       <div class="btn-row" style="margin-top:1.2rem;justify-content:space-between">
         <span id="f-count" class="muted"></span>
-        <button class="btn" id="start">Bắt đầu ▶</button>
+        <div class="btn-row">
+          <button class="btn ghost" id="start-rand" title="Trộn ngẫu nhiên thứ tự các câu phù hợp rồi bắt đầu">🔀 Bắt đầu ngẫu nhiên</button>
+          <button class="btn" id="start">Bắt đầu ▶</button>
+        </div>
       </div>
     </div>
     <div class="card"><h3 style="margin-top:0">Danh sách câu phù hợp</h3><div class="list" id="f-list"></div></div>
@@ -85,6 +88,7 @@ export function renderPractice(root, kind, params) {
     const res = applyFilter(list, f);
     $('#f-count').textContent = `${res.length} câu phù hợp`;
     $('#start').disabled = !res.length;
+    $('#start-rand').disabled = !res.length;
     const s = store.get();
     $('#f-list').innerHTML = res.length ? res.map(q => {
       const a = s.answers[q.id];
@@ -94,8 +98,9 @@ export function renderPractice(root, kind, params) {
     }).join('') : '<div class="empty">Không có câu nào khớp bộ lọc.</div>';
   }
   root.querySelectorAll('select, input').forEach(el => el.addEventListener('change', refresh));
-  $('#start').addEventListener('click', () => {
+  const begin = forceRand => {
     read();
+    if (forceRand) { f.order = 'rand'; $('#f-order').value = 'rand'; }
     if (kind === 'mcq') store.setSetting('shuffleOptions', f.shuffle);
     let ids = applyFilter(list, f).map(q => q.id);
     if (f.order === 'rand') ids = shuffle(ids);
@@ -105,6 +110,8 @@ export function renderPractice(root, kind, params) {
       title: TITLES[kind],
       onExit: () => renderPractice(root, kind),
     });
-  });
+  };
+  $('#start').addEventListener('click', () => begin(false));
+  $('#start-rand').addEventListener('click', () => begin(true));
   refresh();
 }
