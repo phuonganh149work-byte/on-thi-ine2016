@@ -1,0 +1,174 @@
+{
+  "intro": "Tổng hợp công thức và ngưỡng hay gặp trong đề cương. Ví dụ ở mỗi mục lấy đúng từ một câu trong đề cương, kèm link tới các câu liên quan. Khi làm bài tính, trình bày theo thứ tự: công thức → thay số → kết quả → ý nghĩa.",
+  "sections": [
+    {
+      "id": "hb-tiet-kiem",
+      "title": "Tiết kiệm, lãi suất và thuế",
+      "chapter": 3,
+      "items": [
+        {
+          "id": "f-tiet-kiem",
+          "name": "Tỷ lệ tiết kiệm",
+          "formula": "s = (Y − C) / Y × 100%",
+          "vars": [["Y", "thu nhập"], ["C", "tiêu dùng"], ["Y − C", "tiết kiệm S"]],
+          "meaning": "Phần thu nhập không tiêu dùng, để dành cho tích lũy. Trong nền kinh tế đóng, tiết kiệm là nguồn tài trợ duy nhất cho đầu tư (S = I).",
+          "example": { "from": "mcq-029", "substitution": "(500 − 400) / 500 × 100%", "result": "20%" },
+          "related": ["mcq-029", "mcq-050"]
+        },
+        {
+          "id": "f-lai-thuc",
+          "name": "Lãi suất thực (phương trình Fisher)",
+          "formula": "r ≈ i − π;  chính xác: r = (1 + i) / (1 + π) − 1",
+          "vars": [["i", "lãi suất danh nghĩa"], ["π", "tỷ lệ lạm phát"], ["r", "lãi suất thực"]],
+          "meaning": "Lãi suất thực âm làm sức mua của tiền gửi giảm, triệt tiêu động cơ tiết kiệm qua ngân hàng. Đây là biểu hiện điển hình của kìm hãm tài chính (McKinnon – Shaw, 1973).",
+          "example": { "from": "mcq-049", "substitution": "5% − 8%", "result": "−3% (công thức chính xác: −2,78%)" },
+          "related": ["mcq-049", "mcq-006", "mcq-051", "mcq-054", "tf-006"]
+        },
+        {
+          "id": "f-vat",
+          "name": "Gánh nặng thuế gián thu trên thu nhập",
+          "formula": "Tỷ lệ thuế/thu nhập = (Chi tiêu chịu VAT × t) / Thu nhập",
+          "vars": [["t", "thuế suất VAT"]],
+          "meaning": "Hộ thu nhập thấp tiêu dùng phần lớn thu nhập nên chịu tỷ lệ thuế/thu nhập cao hơn: thuế gián thu mang tính lũy thoái.",
+          "example": { "from": "mcq-009", "substitution": "Hộ 10 triệu: 8t / 10 = 0,8t; hộ 40 triệu: 20t / 40 = 0,5t", "result": "0,8t > 0,5t" },
+          "related": ["mcq-009", "mcq-011", "mcq-052", "tf-015"]
+        }
+      ]
+    },
+    {
+      "id": "hb-he-thong",
+      "title": "Hệ thống tài chính và tăng trưởng",
+      "chapter": 2,
+      "items": [
+        {
+          "id": "f-fir",
+          "name": "Chỉ số quan hệ tài chính FIR (Goldsmith)",
+          "formula": "FIR = Tổng tài sản tài chính / Tổng tài sản thực",
+          "vars": [],
+          "meaning": "FIR tăng cùng trình độ phát triển. Hệ thống tài chính tách người tiết kiệm khỏi người đầu tư, nhờ đó huy động và tích lũy vốn tốt hơn.",
+          "example": null,
+          "related": ["mcq-056"]
+        },
+        {
+          "id": "f-harrod",
+          "name": "Mô hình Harrod – Domar",
+          "formula": "g = s / k",
+          "vars": [["g", "tốc độ tăng trưởng"], ["s", "tỷ lệ tiết kiệm (= đầu tư) trên GDP"], ["k", "hệ số vốn – sản lượng (ICOR)"]],
+          "meaning": "Tăng trưởng phụ thuộc lượng vốn tích lũy và hiệu quả dùng vốn. Tiết kiệm thấp → đầu tư thấp → tăng trưởng thấp, nên cần huy động thêm vốn trong nước hoặc nước ngoài.",
+          "example": null,
+          "related": ["mcq-050"]
+        }
+      ]
+    },
+    {
+      "id": "hb-hai-khoang-cach",
+      "title": "Mô hình hai khoảng cách (Chenery & Strout, 1966)",
+      "chapter": 6,
+      "items": [
+        {
+          "id": "f-gs",
+          "name": "Khoảng cách tiết kiệm – đầu tư",
+          "formula": "Gs = I − S",
+          "vars": [["I", "nhu cầu đầu tư"], ["S", "tiết kiệm trong nước"]],
+          "meaning": "Phần đầu tư mà tiết kiệm nội địa không tài trợ được.",
+          "example": { "from": "essay-05", "substitution": "100 − 75", "result": "25 tỷ USD" },
+          "related": ["essay-05", "mcq-026", "mcq-034"]
+        },
+        {
+          "id": "f-gf",
+          "name": "Khoảng cách ngoại tệ (thương mại)",
+          "formula": "Gf = M − X",
+          "vars": [["M", "nhu cầu nhập khẩu"], ["X", "xuất khẩu"]],
+          "meaning": "Phần nhập khẩu (máy móc, nguyên liệu cho đầu tư) mà thu ngoại tệ từ xuất khẩu không trang trải được.",
+          "example": { "from": "essay-05", "substitution": "80 − 60", "result": "20 tỷ USD" },
+          "related": ["essay-05", "mcq-034"]
+        },
+        {
+          "id": "f-max-gap",
+          "name": "Nhu cầu vốn nước ngoài",
+          "formula": "F = max(Gs, Gf)",
+          "vars": [],
+          "meaning": "Khoảng cách lớn hơn là ràng buộc chủ đạo. Vốn nước ngoài bằng khoảng cách lớn hơn thì đủ lấp cả hai.",
+          "example": { "from": "essay-05", "substitution": "max(25; 20)", "result": "25 tỷ USD" },
+          "related": ["essay-05", "mcq-026", "tf-030"]
+        }
+      ]
+    },
+    {
+      "id": "hb-oda",
+      "title": "ODA",
+      "chapter": 5,
+      "items": [
+        {
+          "id": "f-giai-ngan",
+          "name": "Tỷ lệ giải ngân",
+          "formula": "Tỷ lệ giải ngân = Vốn giải ngân / Vốn cam kết × 100%",
+          "vars": [],
+          "meaning": "Đo tốc độ đưa vốn ODA vào thực hiện. Tỷ lệ thấp thường do thủ tục kéo dài, giải phóng mặt bằng chậm hoặc thiếu vốn đối ứng.",
+          "example": { "from": "mcq-022", "substitution": "180 / 240 × 100%", "result": "75%" },
+          "related": ["mcq-022", "mcq-023", "tf-014"]
+        },
+        {
+          "id": "f-doi-ung",
+          "name": "Vốn đối ứng",
+          "formula": "Vốn đối ứng = Tổng vốn dự án × Tỷ lệ đối ứng = Tổng vốn − Vốn ODA",
+          "vars": [],
+          "meaning": "Phần vốn trong nước mà bên tiếp nhận phải tự bố trí. Thiếu vốn đối ứng làm dự án ODA chậm giải ngân.",
+          "example": { "from": "mcq-055", "substitution": "150 × 20%", "result": "30 triệu USD" },
+          "related": ["mcq-055", "mcq-061", "mcq-035", "tf-007"]
+        },
+        {
+          "id": "f-oda-gni",
+          "name": "Mục tiêu ODA/GNI của Liên Hợp Quốc",
+          "formula": "ODA/GNI = Chi ODA / GNI × 100%;  mục tiêu 0,7%",
+          "vars": [],
+          "meaning": "Nước tài trợ cần chi ODA ít nhất 0,7% thu nhập quốc dân. Mục tiêu do Đại hội đồng LHQ đặt ra năm 1970, ban đầu tính trên GNP; OECD-DAC hiện tính trên GNI.",
+          "example": { "from": "mcq-075", "substitution": "800 × 0,7 / 100", "result": "5,6 tỷ USD" },
+          "related": ["mcq-033", "mcq-075", "tf-025"],
+          "warn": "Số hiệu nghị quyết và cách gọi GNP/GNI nằm trong danh sách cần kiểm tra (CAN_KIEM_TRA.md, mục C)."
+        },
+        {
+          "id": "f-grant",
+          "name": "Thành tố ưu đãi (yếu tố không hoàn lại)",
+          "formula": "GE = (Mệnh giá khoản vay − Hiện giá dòng trả nợ) / Mệnh giá × 100%",
+          "vars": [["Hiện giá dòng trả nợ", "dòng trả gốc và lãi chiết khấu theo lãi suất tham chiếu"]],
+          "meaning": "Đo mức ưu đãi của khoản vay so với vay thương mại. Lãi suất thấp, ân hạn và thời hạn vay dài làm GE tăng.",
+          "example": null,
+          "related": ["mcq-042", "mcq-010", "mcq-068", "mcq-091", "tf-029"]
+        }
+      ]
+    },
+    {
+      "id": "hb-no",
+      "title": "Nợ nước ngoài",
+      "chapter": 6,
+      "items": [
+        {
+          "id": "f-no-gdp",
+          "name": "Nợ nước ngoài/GDP",
+          "formula": "Nợ nước ngoài / GDP × 100%",
+          "vars": [],
+          "meaning": "Đo quy mô nợ so với năng lực sản xuất của nền kinh tế. So với ngưỡng đề bài cho để đánh giá mức an toàn.",
+          "example": { "from": "mcq-086", "substitution": "140 / 400 × 100%", "result": "35%" },
+          "related": ["mcq-067", "mcq-086"]
+        },
+        {
+          "id": "f-phuc-vu-no",
+          "name": "Phục vụ nợ/xuất khẩu",
+          "formula": "Trả gốc và lãi trong năm / Kim ngạch xuất khẩu × 100%",
+          "vars": [],
+          "meaning": "Phần thu ngoại tệ từ xuất khẩu phải dành để trả nợ. Tỷ lệ càng cao, rủi ro thiếu ngoại tệ trả nợ càng lớn.",
+          "example": { "from": "mcq-031", "substitution": "9 / 60 × 100%", "result": "15%" },
+          "related": ["mcq-031", "mcq-046"]
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    { "name": "Ngưỡng FDI theo IMF/OECD", "value": "≥ 10% quyền biểu quyết", "basis": "IMF BPM6; OECD Benchmark Definition of FDI. Dưới 10% là FPI.", "related": ["mcq-019", "mcq-028", "tf-012", "tf-022"], "warn": "Slide Chương 4 có dòng “10–25%”; đề cương dùng 10% (CAN_KIEM_TRA.md, mục B)." },
+    { "name": "Thành tố ưu đãi tối thiểu của vốn vay ODA", "value": "25% (khoản vay không ràng buộc); 35% (khoản vay có ràng buộc)", "basis": "Slide Chương 5; Luật Quản lý nợ công 2017.", "related": ["mcq-042", "mcq-010", "mcq-068", "mcq-091"], "warn": "TN 42 có nhãn ⚠: đề không nói khoản vay có ràng buộc hay không." },
+    { "name": "Mục tiêu ODA của nước tài trợ", "value": "0,7% GNI", "basis": "Đại hội đồng LHQ (1970); OECD-DAC.", "related": ["mcq-033", "mcq-075", "tf-025"] },
+    { "name": "Phục vụ nợ nước ngoài/xuất khẩu", "value": "15% (nhóm năng lực chính sách trung bình)", "basis": "Khung bền vững nợ (DSF) IMF – WB: yếu 10%, trung bình 15%, mạnh 21%.", "related": ["mcq-046", "mcq-031"], "warn": "TN 46 có nhãn ⚠: bảng ngưỡng trong slide là hình, chưa đối chiếu được." },
+    { "name": "Chi phí lãi vay được trừ (chống vốn mỏng)", "value": "≤ 30% EBITDA", "basis": "Nghị định 132/2020/NĐ-CP, áp dụng cho doanh nghiệp có giao dịch liên kết.", "related": ["mcq-012"] }
+  ]
+}

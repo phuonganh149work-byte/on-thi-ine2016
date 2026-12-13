@@ -1,0 +1,557 @@
+[
+  {
+    "id": "essay-01", "number": 1, "chapter": 4, "type": "ly-thuyet",
+    "tags": ["FDI", "lan tỏa công nghệ", "chuyển giá", "FDI Việt Nam"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích những tác động tích cực và rủi ro của FDI đối với các nước đang phát triển. Liên hệ thực tiễn Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, cơ sở lý thuyết", "bullets": ["FDI: mang vốn, công nghệ sang nước khác, nắm quyền kiểm soát lâu dài; IMF/OECD: từ 10% quyền biểu quyết", "Hình thức: greenfield, M&A; 100% vốn, liên doanh, BCC (slide Chương 4)", "Lý thuyết: hai khoảng cách (Chenery & Strout), OLI (Dunning); FDI không tạo nợ trực tiếp cho Chính phủ"] },
+      { "point": 2, "title": "Tác động tích cực", "bullets": ["Bổ sung vốn, ngoại tệ", "Lan tỏa công nghệ, kinh nghiệm quản lý", "Việc làm, kỹ năng; xuất khẩu, tham gia chuỗi giá trị toàn cầu", "Thuế, áp lực cạnh tranh buộc doanh nghiệp trong nước đổi mới"] },
+      { "point": 3, "title": "Rủi ro", "bullets": ["Phụ thuộc tập đoàn nước ngoài; lan tỏa yếu, bẫy gia công", "Chuyển giá, vốn mỏng → thất thu thuế", "Ô nhiễm môi trường, công nghệ lạc hậu", "Lấn át doanh nghiệp trong nước; chuyển lợi nhuận ra, cuộc đua ưu đãi"] },
+      { "point": 4, "title": "Liên hệ Việt Nam, giải pháp", "bullets": ["Luật Đầu tư nước ngoài 1987; FDI là động lực xuất khẩu", "Nội địa hóa thấp, liên kết với SMEs yếu (slide Chương 4); Formosa 2016", "Thu hút có chọn lọc; Nghị định 132/2020; thuế tối thiểu toàn cầu (Nghị quyết 107/2023/QH15)"] }
+    ],
+    "keywords": [
+      { "term": "quyền kiểm soát", "aliases": ["kiểm soát doanh nghiệp", "tham gia quản lý"], "point": 1 },
+      { "term": "khoảng cách tiết kiệm", "aliases": ["hai khoảng cách", "lỗ hổng tiết kiệm", "bổ sung vốn"], "point": 1 },
+      { "term": "lan tỏa công nghệ", "aliases": ["lan toả công nghệ", "chuyển giao công nghệ"], "point": 2 },
+      { "term": "việc làm", "aliases": ["tạo việc làm"], "point": 2 },
+      { "term": "xuất khẩu", "aliases": ["kim ngạch xuất khẩu"], "point": 2 },
+      { "term": "chuỗi giá trị toàn cầu", "aliases": ["chuỗi cung ứng toàn cầu"], "point": 2 },
+      { "term": "phụ thuộc", "aliases": ["lệ thuộc"], "point": 3 },
+      { "term": "chuyển giá", "aliases": ["transfer pricing", "vốn mỏng"], "point": 3 },
+      { "term": "ô nhiễm môi trường", "aliases": ["gây ô nhiễm", "hủy hoại môi trường"], "point": 3 },
+      { "term": "lấn át", "aliases": ["chèn ép doanh nghiệp trong nước", "lấn át doanh nghiệp trong nước"], "point": 3 },
+      { "term": "thu hút có chọn lọc", "aliases": ["có chọn lọc", "chọn lọc"], "point": 4 },
+      { "term": "thuế tối thiểu toàn cầu", "aliases": ["thuế tối thiểu"], "point": 4 }
+    ],
+    "mnemonics": ["Tích cực “VỐN – CÔNG – VIỆC – XUẤT – THUẾ”: vốn, công nghệ, việc làm, xuất khẩu, thuế.", "Rủi ro “PHỤ – GIÁ – MÔI – LẤN”: phụ thuộc, chuyển giá, môi trường, lấn át doanh nghiệp nội."],
+    "answer": [
+      "Đầu tư trực tiếp nước ngoài (FDI) là hình thức nhà đầu tư nước ngoài mang vốn, công nghệ, kỹ năng quản lý sang nước khác để lập hoặc mua lại doanh nghiệp và nắm [[quyền kiểm soát]] lâu dài; theo IMF/OECD, ngưỡng thống kê là sở hữu từ 10% quyền biểu quyết. Về lý thuyết, mô hình hai khoảng cách của Chenery & Strout cho thấy FDI giúp lấp [[khoảng cách tiết kiệm]] và khoảng cách ngoại tệ ở các nước đang phát triển, còn mô hình OLI của Dunning giải thích vì sao các tập đoàn chọn đầu tư trực tiếp thay vì xuất khẩu hay bán giấy phép. Khác với vốn vay, FDI không tạo nợ trực tiếp cho Chính phủ và nhà đầu tư cùng chịu rủi ro kinh doanh, nên thường ổn định hơn các dòng vốn ngắn hạn.",
+      "Tác động tích cực trước hết là bổ sung vốn đầu tư và ngoại tệ, giúp nước tiếp nhận đầu tư nhiều hơn khả năng tiết kiệm trong nước. Thứ hai, FDI mang theo công nghệ và kinh nghiệm quản lý; khi doanh nghiệp trong nước làm nhà cung ứng, khi lao động chuyển việc hoặc doanh nghiệp nội học theo, hiệu ứng [[lan tỏa công nghệ]] xuất hiện. Thứ ba, FDI tạo [[việc làm]], nâng kỹ năng và thu nhập của người lao động. Thứ tư, doanh nghiệp FDI thúc đẩy [[xuất khẩu]] và đưa nền kinh tế tham gia [[chuỗi giá trị toàn cầu]], vì các tập đoàn đa quốc gia có sẵn mạng lưới phân phối. Cuối cùng, FDI đóng góp nguồn thu thuế ổn định và tạo áp lực cạnh tranh, buộc doanh nghiệp trong nước đổi mới.",
+      "Bên cạnh đó, FDI cũng chứa nhiều rủi ro. Nền kinh tế có thể [[phụ thuộc]] vào quyết định của các tập đoàn nước ngoài về công nghệ, thị trường. Lan tỏa công nghệ không tự động xảy ra: nếu năng lực hấp thụ yếu, doanh nghiệp FDI chủ yếu gia công, lắp ráp, nhập khẩu linh kiện, nên giá trị gia tăng trong nước thấp. Một số doanh nghiệp dùng [[chuyển giá]] và vốn mỏng để báo lỗ, chuyển lợi nhuận ra nước ngoài, làm thất thu thuế. Dự án dùng công nghệ lạc hậu có thể gây [[ô nhiễm môi trường]] và lãng phí tài nguyên. Doanh nghiệp FDI với ưu thế vốn, công nghệ còn có thể [[lấn át]] doanh nghiệp trong nước. Ngoài ra, khi lợi nhuận được chuyển về nước, cán cân thanh toán chịu áp lực, còn cuộc đua ưu đãi thuế giữa các nước làm giảm lợi ích thực mà nước tiếp nhận thu được.",
+      "Ở Việt Nam, từ Luật Đầu tư nước ngoài năm 1987, FDI đã trở thành động lực quan trọng của tăng trưởng, xuất khẩu và chuyển dịch cơ cấu kinh tế; khu vực này chiếm phần lớn kim ngạch xuất khẩu. Tuy vậy, các rủi ro trên đều đã xuất hiện: tỷ lệ nội địa hóa thấp và liên kết với doanh nghiệp nhỏ và vừa còn yếu (slide Chương 4), hiện tượng doanh nghiệp FDI báo lỗ kéo dài nhưng vẫn mở rộng sản xuất, và sự cố môi trường biển do Formosa Hà Tĩnh gây ra năm 2016. Giải pháp là chuyển từ thu hút bằng mọi giá sang [[thu hút có chọn lọc]] các dự án công nghệ cao, thân thiện môi trường, sẵn sàng kết nối với doanh nghiệp Việt; kiểm soát chuyển giá, giới hạn chi phí lãi vay được trừ theo Nghị định 132/2020/NĐ-CP; áp dụng [[thuế tối thiểu toàn cầu]] từ năm 2024 theo Nghị quyết 107/2023/QH15, đồng thời chuyển ưu đãi sang hỗ trợ đào tạo nhân lực, công nghiệp hỗ trợ và nghiên cứu phát triển."
+    ],
+    "sources": ["Slide Chương 4 (tác động FDI với nước nhận đầu tư; kết nối FDI – SMEs)", "Chenery & Strout (1966); Dunning (1977)", "Nghị định 132/2020/NĐ-CP", "Nghị quyết 107/2023/QH15 về thuế tối thiểu toàn cầu"]
+  },
+  {
+    "id": "essay-02", "number": 2, "chapter": 2, "type": "so-sanh",
+    "tags": ["thị trường tiền tệ", "thị trường vốn", "ngân hàng", "thị trường chứng khoán"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "So sánh thị trường tiền tệ và thị trường vốn. Phân tích vai trò của ngân hàng và thị trường chứng khoán đối với huy động vốn phát triển ở Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, tiêu chí phân chia", "bullets": ["Thị trường tiền tệ: kỳ hạn dưới 1 năm (tín phiếu kho bạc, liên ngân hàng, OMO)", "Thị trường vốn: kỳ hạn trên 1 năm (cổ phiếu, trái phiếu)", "Thị trường vốn có sơ cấp và thứ cấp"] },
+      { "point": 2, "title": "So sánh theo tiêu chí", "bullets": ["Mục đích: thanh khoản ngắn hạn vs tài trợ đầu tư dài hạn", "Rủi ro, lợi suất, thanh khoản", "Chủ thể tham gia; vai trò ngân hàng trung ương", "Hai thị trường bổ trợ nhau"] },
+      { "point": 3, "title": "Vai trò ngân hàng và TTCK ở Việt Nam", "bullets": ["Ngân hàng: kênh gián tiếp chủ đạo, giảm bất cân xứng thông tin, nhưng rủi ro kỳ hạn", "TTCK: kênh trực tiếp, vốn dài hạn (từ năm 2000)", "Hỗ trợ cổ phần hóa, minh bạch quản trị; trái phiếu Chính phủ tài trợ hạ tầng"] },
+      { "point": 4, "title": "Hạn chế, giải pháp", "bullets": ["Phụ thuộc tín dụng ngân hàng; thị trường vốn chưa sâu", "Khủng hoảng niềm tin trái phiếu doanh nghiệp 2022, Nghị định 65/2022", "Nhà đầu tư tổ chức, minh bạch, nâng hạng thị trường"] }
+    ],
+    "compareCriteria": ["Kỳ hạn công cụ", "Mục đích sử dụng vốn", "Công cụ điển hình", "Chủ thể tham gia", "Rủi ro – lợi suất – thanh khoản", "Vai trò đối với nền kinh tế"],
+    "keywords": [
+      { "term": "dưới 1 năm", "aliases": ["dưới một năm", "ngắn hạn"], "point": 1 },
+      { "term": "trên 1 năm", "aliases": ["trên một năm", "trung và dài hạn"], "point": 1 },
+      { "term": "tín phiếu kho bạc", "aliases": ["liên ngân hàng", "thị trường mở"], "point": 2 },
+      { "term": "cổ phiếu", "aliases": ["trái phiếu"], "point": 2 },
+      { "term": "thanh khoản", "aliases": [], "point": 2 },
+      { "term": "tài chính gián tiếp", "aliases": ["kênh gián tiếp", "trung gian tài chính"], "point": 3 },
+      { "term": "tài chính trực tiếp", "aliases": ["kênh trực tiếp", "huy động trực tiếp"], "point": 3 },
+      { "term": "rủi ro kỳ hạn", "aliases": ["lệch kỳ hạn", "huy động ngắn hạn cho vay dài hạn"], "point": 3 },
+      { "term": "cổ phần hóa", "aliases": ["cổ phần hoá"], "point": 3 },
+      { "term": "trái phiếu doanh nghiệp", "aliases": [], "point": 4 },
+      { "term": "nhà đầu tư tổ chức", "aliases": ["quỹ hưu trí", "bảo hiểm nhân thọ", "tiết kiệm tập thể"], "point": 4 },
+      { "term": "minh bạch", "aliases": ["công bố thông tin"], "point": 4 }
+    ],
+    "mnemonics": ["Mốc phân chia là 1 năm: “Tiền – Tạm – Tức thì” (tiền tệ ngắn hạn, thanh khoản) và “Vốn – Vững – Về lâu dài” (vốn dài hạn, đầu tư).", "Ngân hàng = gián tiếp (qua trung gian); chứng khoán = trực tiếp (doanh nghiệp gặp nhà đầu tư)."],
+    "answer": [
+      "Thị trường tài chính thường được chia theo kỳ hạn của công cụ. Thị trường tiền tệ là nơi giao dịch các công cụ có kỳ hạn [[dưới 1 năm]], như [[tín phiếu kho bạc]], chứng chỉ tiền gửi, các khoản vay trên thị trường liên ngân hàng và giấy tờ có giá trên thị trường mở (OMO), nơi ngân hàng trung ương mua bán để điều hành chính sách tiền tệ (slide Chương 2). Thị trường vốn là nơi giao dịch các công cụ có kỳ hạn [[trên 1 năm]] hoặc không kỳ hạn, chủ yếu là [[cổ phiếu]] và trái phiếu trung, dài hạn. Thị trường vốn gồm thị trường sơ cấp, nơi chứng khoán được phát hành lần đầu và tổ chức phát hành nhận vốn, và thị trường thứ cấp, nơi chứng khoán được mua bán lại, tạo tính thanh khoản.",
+      "Hai thị trường khác nhau ở nhiều tiêu chí. Về mục đích, thị trường tiền tệ chủ yếu điều hòa vốn ngắn hạn, đáp ứng nhu cầu [[thanh khoản]] của ngân hàng, doanh nghiệp và Kho bạc, còn thị trường vốn tài trợ cho đầu tư dài hạn như xây nhà máy, hạ tầng. Về rủi ro, công cụ thị trường tiền tệ có kỳ hạn ngắn, thường do Chính phủ hoặc ngân hàng lớn phát hành, nên rủi ro và lợi suất thấp, thanh khoản cao; công cụ thị trường vốn chịu rủi ro lãi suất, rủi ro tín dụng và biến động giá lớn hơn nên đòi hỏi lợi suất cao hơn. Về chủ thể, thị trường tiền tệ chủ yếu gồm ngân hàng trung ương, tổ chức tín dụng và Kho bạc, còn thị trường vốn có thêm doanh nghiệp phát hành, công ty chứng khoán, quỹ đầu tư nhà đầu tư cá nhân.",
+      "Ở Việt Nam, ngân hàng thương mại là kênh huy động vốn chủ đạo. Theo cơ chế [[tài chính gián tiếp]], ngân hàng nhận tiền gửi nhỏ lẻ, ngắn hạn của dân cư và chuyển thành tín dụng cho doanh nghiệp, đồng thời thẩm định, giám sát người vay nên giảm bất cân xứng thông tin. Tuy nhiên, khi dùng nguồn ngắn hạn để cho vay trung, dài hạn, ngân hàng gánh [[rủi ro kỳ hạn]] và rủi ro của cả nền kinh tế dồn vào hệ thống ngân hàng. Thị trường chứng khoán, hình thành từ khi Trung tâm Giao dịch Chứng khoán TP.HCM vận hành năm 2000, là kênh [[tài chính trực tiếp]]: doanh nghiệp phát hành cổ phiếu, trái phiếu để huy động vốn dài hạn trực tiếp từ nhà đầu tư, còn Chính phủ phát hành trái phiếu để tài trợ hạ tầng. Thị trường này còn hỗ trợ [[cổ phần hóa]] doanh nghiệp nhà nước, buộc doanh nghiệp niêm yết công bố thông tin và nâng chất lượng quản trị.",
+      "Hạn chế lớn hiện nay là hệ thống tài chính vẫn phụ thuộc nặng vào tín dụng ngân hàng, trong khi thị trường vốn chưa đủ sâu. Giai đoạn 2021–2022, thị trường [[trái phiếu doanh nghiệp]] tăng nóng rồi rơi vào khủng hoảng niềm tin sau các vụ vi phạm trong phát hành, buộc Chính phủ ban hành Nghị định 65/2022/NĐ-CP siết điều kiện phát hành và chuẩn nhà đầu tư chuyên nghiệp. Giải pháp là phát triển đồng bộ các kênh tài chính: giảm dần vai trò cấp vốn dài hạn của ngân hàng; phát triển [[nhà đầu tư tổ chức]] như quỹ hưu trí, bảo hiểm nhân thọ, quỹ đầu tư, điều mà slide Chương 2 gọi là tăng cường các phương thức tiết kiệm tập thể; tăng [[minh bạch]] thông tin, phát triển xếp hạng tín nhiệm, bảo vệ nhà đầu tư; và hướng tới nâng hạng thị trường chứng khoán để thu hút vốn dài hạn nước ngoài."
+    ],
+    "sources": ["Slide Chương 2 (thị trường tiền tệ, thị trường vốn, phát triển đồng bộ kênh tài chính, tiết kiệm tập thể)", "Nghị định 65/2022/NĐ-CP"]
+  },
+  {
+    "id": "essay-03", "number": 3, "chapter": 7, "type": "ly-thuyet",
+    "tags": ["tài chính xanh", "trái phiếu xanh", "tín dụng xanh", "ICMA"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Tài chính xanh là gì? Trình bày các công cụ tài chính xanh chủ yếu. Nêu những thách thức trong phát triển tài chính xanh ở Việt Nam và đề xuất giải pháp.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["Huy động, phân bổ vốn cho dự án có lợi ích môi trường", "Bộ phận của tài chính bền vững (ESG), giao thoa tài chính khí hậu", "Khắc phục ngoại ứng tiêu cực mà thị trường bỏ qua"] },
+      { "point": 2, "title": "Công cụ chủ yếu", "bullets": ["Tín dụng xanh", "Trái phiếu xanh (ICMA: 4 trụ cột)", "Cổ phiếu, quỹ xanh, chỉ số ESG; bảo hiểm xanh", "Thị trường carbon; quỹ quốc tế (GCF), tài chính kết hợp"] },
+      { "point": 3, "title": "Thách thức ở Việt Nam", "bullets": ["Cam kết Net Zero 2050 (COP26), QĐ 1658/QĐ-TTg → nhu cầu vốn lớn", "Thiếu danh mục phân loại xanh thống nhất", "Vốn lớn, dài hạn, rủi ro cao; năng lực thẩm định yếu, nguy cơ rửa xanh", "Thị trường carbon đang xây dựng (Nghị định 06/2022)"] },
+      { "point": 4, "title": "Giải pháp", "bullets": ["Hoàn thiện pháp lý (Luật BVMT 2020), tiêu chí xanh, ưu đãi", "Tài chính kết hợp, JETP, GCF", "Công bố thông tin, thẩm định độc lập", "Năng lực ngân hàng, nhà đầu tư dài hạn, vận hành thị trường carbon"] }
+    ],
+    "keywords": [
+      { "term": "lợi ích môi trường", "aliases": ["dự án xanh", "bảo vệ môi trường"], "point": 1 },
+      { "term": "ESG", "aliases": ["tài chính bền vững"], "point": 1 },
+      { "term": "tín dụng xanh", "aliases": [], "point": 2 },
+      { "term": "trái phiếu xanh", "aliases": [], "point": 2 },
+      { "term": "ICMA", "aliases": ["nguyên tắc trái phiếu xanh"], "point": 2 },
+      { "term": "thị trường carbon", "aliases": ["tín chỉ carbon", "tín chỉ các-bon", "thị trường các-bon"], "point": 2 },
+      { "term": "phát thải ròng bằng 0", "aliases": ["net zero", "trung hòa carbon"], "point": 3 },
+      { "term": "danh mục phân loại xanh", "aliases": ["taxonomy", "tiêu chí xanh"], "point": 3 },
+      { "term": "rửa xanh", "aliases": ["greenwashing"], "point": 3 },
+      { "term": "tài chính kết hợp", "aliases": ["blended finance", "vốn mồi"], "point": 4 },
+      { "term": "JETP", "aliases": ["chuyển đổi năng lượng công bằng"], "point": 4 },
+      { "term": "thẩm định độc lập", "aliases": ["đánh giá độc lập", "bên thứ ba"], "point": 4 }
+    ],
+    "mnemonics": ["Sáu công cụ “TÍN – TRÁI – CỔ – BẢO – CARBON – QUỸ”.", "Bốn trụ cột ICMA “DÙNG – CHỌN – QUẢN – BÁO”: sử dụng vốn, lựa chọn dự án, quản lý vốn, báo cáo."],
+    "answer": [
+      "Tài chính xanh là việc huy động và phân bổ vốn cho các hoạt động, dự án mang lại [[lợi ích môi trường]]: năng lượng tái tạo, sử dụng năng lượng hiệu quả, giao thông sạch, xử lý chất thải, nông nghiệp bền vững và các công trình thích ứng với biến đổi khí hậu. Tài chính xanh là một bộ phận của tài chính bền vững, khái niệm rộng hơn gắn với các tiêu chí môi trường – xã hội – quản trị ([[ESG]]), và giao thoa với tài chính khí hậu. Vai trò của tài chính xanh là dịch chuyển dòng vốn khỏi các ngành phát thải cao, đưa chi phí môi trường vào quyết định đầu tư, qua đó khắc phục ngoại ứng tiêu cực mà thị trường tự do thường bỏ qua và hỗ trợ mục tiêu tăng trưởng xanh.",
+      "Các công cụ chủ yếu gồm: thứ nhất, [[tín dụng xanh]], khoản vay của ngân hàng cho dự án tiết kiệm năng lượng, năng lượng tái tạo, thường kèm lãi suất ưu đãi; thứ hai, [[trái phiếu xanh]], trái phiếu mà toàn bộ tiền huy động được dùng cho dự án xanh, theo Nguyên tắc Trái phiếu xanh của [[ICMA]] với bốn trụ cột: sử dụng vốn, quy trình đánh giá và lựa chọn dự án, quản lý nguồn vốn và báo cáo; thứ ba, cổ phiếu và quỹ đầu tư xanh, các chỉ số ESG giúp nhà đầu tư chọn doanh nghiệp bền vững; thứ tư, bảo hiểm xanh như bảo hiểm rủi ro thiên tai, bảo hiểm nông nghiệp; thứ năm, [[thị trường carbon]], nơi mua bán hạn ngạch phát thải và tín chỉ carbon, tạo ra giá cho khí thải; thứ sáu, các quỹ quốc tế như Quỹ Khí hậu Xanh (GCF) và cơ chế dùng vốn ưu đãi để kéo vốn tư nhân vào dự án xanh.",
+      "Việt Nam đã cam kết đạt mức [[phát thải ròng bằng 0]] vào năm 2050 tại COP26 (2021) và ban hành Chiến lược quốc gia về tăng trưởng xanh giai đoạn 2021–2030 (Quyết định 1658/QĐ-TTg), nên nhu cầu vốn xanh rất lớn. Tuy nhiên, phát triển tài chính xanh gặp nhiều thách thức. Thứ nhất, khung pháp lý chưa hoàn chỉnh, thiếu [[danh mục phân loại xanh]] thống nhất nên ngân hàng và nhà đầu tư khó xác định dự án nào thực sự xanh. Thứ hai, dự án xanh cần vốn lớn, kỳ hạn dài, chịu rủi ro công nghệ và chính sách cao, trong khi nguồn vốn ngân hàng chủ yếu ngắn hạn. Thứ ba, năng lực thẩm định rủi ro môi trường, dữ liệu và tổ chức đánh giá độc lập còn hạn chế, tạo nguy cơ [[rửa xanh]]. Thứ tư, thị trường carbon trong nước mới ở giai đoạn xây dựng theo Nghị định 06/2022/NĐ-CP, chưa tạo được tín hiệu giá rõ ràng.",
+      "Để tháo gỡ, trước hết cần hoàn thiện khung pháp lý trên cơ sở Luật Bảo vệ môi trường 2020, sớm áp dụng thống nhất tiêu chí xanh tương thích chuẩn quốc tế, kèm chính sách ưu đãi thuế, lãi suất, bảo lãnh cho dự án xanh. Thứ hai, tận dụng [[tài chính kết hợp]] và các cam kết quốc tế như [[JETP]] (Tuyên bố chính trị tháng 12/2022, cam kết huy động ban đầu 15,5 tỷ USD) và GCF, dùng vốn ưu đãi để giảm rủi ro và kéo vốn tư nhân. Thứ ba, bắt buộc công bố thông tin, báo cáo tác động và [[thẩm định độc lập]] đối với trái phiếu xanh để hạn chế rửa xanh. Thứ tư, nâng cao năng lực quản lý rủi ro môi trường – xã hội cho ngân hàng, phát triển nhà đầu tư tổ chức dài hạn và vận hành thị trường carbon theo lộ trình."
+    ],
+    "sources": ["ICMA, Green Bond Principles", "Quyết định 1658/QĐ-TTg (2021) về Chiến lược quốc gia về tăng trưởng xanh", "Nghị định 06/2022/NĐ-CP", "Luật Bảo vệ môi trường 2020", "Tuyên bố chính trị JETP Việt Nam – IPG (12/2022)"]
+  },
+  {
+    "id": "essay-04", "number": 4, "chapter": 2, "type": "ly-thuyet",
+    "tags": ["kiềm chế tài chính", "McKinnon & Shaw", "trần lãi suất", "chỉ định tín dụng"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Kiềm chế tài chính là gì? Trình bày các biện pháp kiềm chế tài chính chủ yếu và phân tích hệ quả của kiềm chế tài chính đối với nền kinh tế.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["McKinnon & Shaw (1973): Nhà nước can thiệp hành chính vào lãi suất, tín dụng, ngân hàng, dòng vốn", "Mục đích: vốn rẻ cho ngân sách, ngành ưu tiên, DNNN", "“Thuế ngầm” đánh vào người tiết kiệm"] },
+      { "point": 2, "title": "Biện pháp chủ yếu", "bullets": ["Trần lãi suất", "Chỉ định tín dụng", "Dự trữ bắt buộc cao, buộc nắm giữ trái phiếu Chính phủ", "Hạn chế gia nhập, sở hữu nhà nước ngân hàng; kiểm soát vốn, ngoại hối"] },
+      { "point": 3, "title": "Hệ quả", "bullets": ["Lãi suất thực âm → tiết kiệm giảm, dư cầu tín dụng", "Phân bổ vốn méo mó, tham nhũng, nợ xấu", "Tài chính nông cạn; tài chính phi chính thức phát triển", "Tăng trưởng thấp hơn tiềm năng"] },
+      { "point": 4, "title": "Nhận xét, liên hệ Việt Nam", "bullets": ["Hellmann – Murdock – Stiglitz (1997): kiềm chế vừa phải; slide Chương 2", "Đông Á dùng tín dụng định hướng", "Việt Nam: lãi suất thỏa thuận (QĐ 546/2002), trần lãi suất tiền gửi ngắn hạn, NHCSXH", "Xóa bỏ theo lộ trình, kèm giám sát"] }
+    ],
+    "keywords": [
+      { "term": "McKinnon & Shaw", "aliases": ["mckinnon và shaw", "mckinnon", "shaw"], "point": 1 },
+      { "term": "thuế ngầm", "aliases": ["thuế ẩn"], "point": 1 },
+      { "term": "trần lãi suất", "aliases": [], "point": 2 },
+      { "term": "chỉ định tín dụng", "aliases": ["tín dụng chỉ định"], "point": 2 },
+      { "term": "dự trữ bắt buộc", "aliases": [], "point": 2 },
+      { "term": "kiểm soát vốn", "aliases": ["kiểm soát ngoại hối"], "point": 2 },
+      { "term": "lãi suất thực âm", "aliases": ["lãi suất thực thấp"], "point": 3 },
+      { "term": "phân bổ vốn méo mó", "aliases": ["phân bổ sai", "phân bổ vốn kém hiệu quả"], "point": 3 },
+      { "term": "tài chính nông cạn", "aliases": ["shallow finance"], "point": 3 },
+      { "term": "tài chính phi chính thức", "aliases": ["phi chính thức"], "point": 3 },
+      { "term": "kiềm chế vừa phải", "aliases": ["financial restraint", "stiglitz"], "point": 4 },
+      { "term": "lộ trình", "aliases": ["từng bước", "từ từ"], "point": 4 }
+    ],
+    "mnemonics": ["Năm biện pháp “TRẦN – CHỈ – DỰ – CẤM – KIỂM”: trần lãi suất, chỉ định tín dụng, dự trữ bắt buộc, cấm/hạn chế gia nhập, kiểm soát vốn.", "Chuỗi hệ quả: lãi thực âm → ít tiết kiệm → vốn chia theo quan hệ → tài chính nông cạn → tăng trưởng thấp."],
+    "answer": [
+      "Kiềm chế tài chính (financial repression) là khái niệm do [[McKinnon & Shaw]] đưa ra năm 1973 để chỉ tình trạng Nhà nước can thiệp sâu bằng biện pháp hành chính vào hệ thống tài chính: ấn định lãi suất, chỉ định nơi cho vay, khống chế hoạt động của ngân hàng và dòng vốn. Mục đích thường là tài trợ cho ngân sách, các ngành ưu tiên và doanh nghiệp nhà nước với chi phí thấp hơn mức thị trường. Do lãi suất bị ép xuống, phần thu nhập lẽ ra thuộc về người gửi tiền bị chuyển sang người đi vay, nên kiềm chế tài chính được ví như một khoản [[thuế ngầm]] đánh vào người tiết kiệm. Đây là chính sách phổ biến ở nhiều nước đang phát triển từ sau Chiến tranh thế giới thứ hai đến thập niên 1980.",
+      "Các biện pháp chủ yếu gồm: thứ nhất, áp [[trần lãi suất]] tiền gửi và cho vay thấp hơn mức cân bằng thị trường; thứ hai, [[chỉ định tín dụng]], tức Nhà nước phân bổ vốn bằng mệnh lệnh vào ngành, doanh nghiệp được ưu tiên, thường kèm lãi suất ưu đãi; thứ ba, quy định tỷ lệ [[dự trữ bắt buộc]] cao, thường không được trả lãi, hoặc buộc ngân hàng nắm giữ trái phiếu Chính phủ, qua đó Nhà nước có nguồn vốn rẻ; thứ tư, hạn chế gia nhập ngành ngân hàng, duy trì sở hữu nhà nước chi phối các ngân hàng lớn và hạn chế ngân hàng nước ngoài; thứ năm, [[kiểm soát vốn]] và ngoại hối, giữ cố định tỷ giá để vốn trong nước không thể tìm nơi sinh lời cao hơn ở nước ngoài.",
+      "Theo McKinnon và Shaw, hệ quả dài hạn rất tiêu cực. Khi lạm phát cao hơn lãi suất danh nghĩa bị khống chế, [[lãi suất thực âm]] làm người dân giảm gửi tiết kiệm, chuyển sang giữ vàng, ngoại tệ, bất động sản; nguồn vốn cho vay thu hẹp trong khi cầu vay ở lãi suất thấp tăng mạnh, dẫn đến dư cầu tín dụng phải phân phối bằng hạn mức. Vốn rẻ được chia theo quan hệ, mệnh lệnh chứ không theo hiệu quả, gây [[phân bổ vốn méo mó]], đầu tư kém hiệu quả, tham nhũng và nợ xấu. Hệ thống tài chính vì vậy rơi vào tình trạng [[tài chính nông cạn]]: quy mô nhỏ so với GDP, ít công cụ, ngân hàng thiếu cạnh tranh và đổi mới. Người không vay được buộc tìm đến [[tài chính phi chính thức]] với lãi suất cao. Kết cục là tiết kiệm, đầu tư và tăng trưởng đều thấp hơn tiềm năng; giải pháp hai ông đề xuất là tự do hóa tài chính.",
+      "Tuy nhiên, kiềm chế tài chính không hoàn toàn vô lý. Hellmann, Murdock và Stiglitz (1997) cho rằng [[kiềm chế vừa phải]] (financial restraint), tức giữ lãi suất thực dương nhưng thấp, có thể tạo đặc quyền giúp ngân hàng ổn định; slide Chương 2 cũng nêu kiềm chế ở mức vừa phải để bù đắp thâm hụt ngân sách và xử lý thông tin bất đối xứng. Nhiều nền kinh tế Đông Á như Hàn Quốc từng dùng tín dụng định hướng để công nghiệp hóa. Ở Việt Nam, thời bao cấp lãi suất do Nhà nước ấn định; Ngân hàng Nhà nước chuyển dần sang cơ chế lãi suất thỏa thuận (Quyết định 546/2002/QĐ-NHNN), nhưng hiện vẫn duy trì trần lãi suất tiền gửi kỳ hạn ngắn và tín dụng chính sách qua Ngân hàng Chính sách xã hội. Bài học là cần xóa bỏ kiềm chế theo [[lộ trình]], song song với ổn định vĩ mô và tăng cường giám sát, tránh tự do hóa đột ngột gây khủng hoảng."
+    ],
+    "sources": ["McKinnon (1973); Shaw (1973)", "Hellmann, Murdock & Stiglitz (1997), Financial Restraint", "Slide Chương 2 (cân nhắc tiến trình tự do hóa, kiềm chế ở mức vừa phải)", "Quyết định 546/2002/QĐ-NHNN"]
+  },
+  {
+    "id": "essay-05", "number": 5, "chapter": 6, "type": "bai-tinh",
+    "tags": ["hai khoảng cách", "bài tính", "Chenery & Strout"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Trình bày mô hình hai khoảng cách của Chenery & Strout. Giả sử đầu tư cần 100 tỷ USD, tiết kiệm nội địa 75 tỷ USD; nhập khẩu cần 80 tỷ USD, xuất khẩu 60 tỷ USD. Tính hai khoảng cách và giải thích vai trò của vốn nước ngoài.",
+    "outline": [
+      { "point": 1, "title": "Cơ sở lý thuyết", "bullets": ["Chenery & Strout (1966); slide Chương 6 gọi là \"mô hình hai lỗ hổng\"", "Lỗ hổng tiết kiệm: I > S", "Lỗ hổng thương mại (ngoại tệ): M > X"] },
+      { "point": 2, "title": "Công thức → thay số → kết quả", "bullets": ["Khoảng cách tiết kiệm = I − S = 100 − 75 = 25 tỷ USD", "Khoảng cách ngoại tệ = M − X = 80 − 60 = 20 tỷ USD", "Khoảng cách lớn hơn là ràng buộc chủ đạo → cần tối thiểu 25 tỷ USD vốn nước ngoài"] },
+      { "point": 3, "title": "Ý nghĩa, vai trò của vốn nước ngoài, liên hệ Việt Nam", "bullets": ["Vốn nước ngoài (ODA, FDI, vay) vừa bổ sung tiết kiệm vừa mang ngoại tệ", "Việt Nam: Luật Đầu tư nước ngoài 1987, nối lại ODA từ Hội nghị CG 1993", "Tiết kiệm/GDP giảm (slide Chương 3, số liệu GSO)"] },
+      { "point": 4, "title": "Nhận xét, giải pháp", "bullets": ["Hạn chế của mô hình; mô hình ba lỗ hổng bổ sung lỗ hổng ngân sách", "Rủi ro nợ nước ngoài, giới hạn khả năng hấp thụ", "Tăng tiết kiệm nội địa, xuất khẩu; giữ nợ trong ngưỡng an toàn"] }
+    ],
+    "calc": [
+      { "label": "Khoảng cách tiết kiệm – đầu tư", "formula": "Gs = I − S", "substitution": "100 − 75", "expr": "100-75", "result": 25, "resultText": "25 tỷ USD", "meaning": "Tiết kiệm trong nước chỉ tài trợ được 75% nhu cầu đầu tư." },
+      { "label": "Khoảng cách ngoại tệ (thương mại)", "formula": "Gf = M − X", "substitution": "80 − 60", "expr": "80-60", "result": 20, "resultText": "20 tỷ USD", "meaning": "Xuất khẩu chỉ trang trải được 75% nhu cầu nhập khẩu." },
+      { "label": "Nhu cầu vốn nước ngoài", "formula": "F = max(Gs, Gf)", "substitution": "max(25; 20)", "expr": "Math.max(25,20)", "result": 25, "resultText": "25 tỷ USD", "meaning": "Khoảng cách tiết kiệm là ràng buộc chủ đạo; 25 tỷ USD đủ lấp cả hai khoảng cách." }
+    ],
+    "keywords": [
+      { "term": "Chenery & Strout", "aliases": ["chenery và strout", "chenery - strout", "chenery"], "point": 1 },
+      { "term": "lỗ hổng tiết kiệm", "aliases": ["khoảng cách tiết kiệm", "thiếu hụt tiết kiệm", "lỗ hổng tiết kiệm – đầu tư"], "point": 1 },
+      { "term": "lỗ hổng thương mại", "aliases": ["khoảng cách ngoại tệ", "lỗ hổng ngoại tệ", "khoảng cách thương mại", "thiếu hụt ngoại tệ"], "point": 1 },
+      { "term": "I − S", "aliases": ["i - s", "i-s", "i – s"], "point": 2 },
+      { "term": "M − X", "aliases": ["m - x", "m-x", "m – x"], "point": 2 },
+      { "term": "25 tỷ USD", "aliases": ["25 tỷ"], "point": 2 },
+      { "term": "khoảng cách lớn hơn", "aliases": ["ràng buộc chủ đạo", "lỗ hổng lớn hơn", "khoảng cách ràng buộc"], "point": 2 },
+      { "term": "vốn nước ngoài", "aliases": ["nguồn vốn nước ngoài"], "point": 3 },
+      { "term": "ODA", "aliases": [], "point": 3 },
+      { "term": "FDI", "aliases": [], "point": 3 },
+      { "term": "nợ nước ngoài", "aliases": ["gánh nặng nợ"], "point": 4 },
+      { "term": "khả năng hấp thụ", "aliases": ["năng lực hấp thụ"], "point": 4 }
+    ],
+    "mnemonics": ["Hai khoảng cách = \"thiếu tiền đồng\" (I − S) và \"thiếu đô la\" (M − X); cái nào lớn hơn thì cái đó quyết định lượng vốn nước ngoài cần vay."],
+    "answer": [
+      "Mô hình hai khoảng cách do [[Chenery & Strout]] đề xuất năm 1966 (slide Chương 6 gọi là \"mô hình hai lỗ hổng\") giải thích vì sao các nước đang phát triển cần đến vốn nước ngoài. Theo mô hình, tăng trưởng nhanh ở các nước này bị hai ràng buộc chính. Thứ nhất là [[lỗ hổng tiết kiệm]]: tiết kiệm trong nước (S) không đủ đáp ứng nhu cầu đầu tư (I) cần thiết để đạt tốc độ tăng trưởng mục tiêu. Thứ hai là [[lỗ hổng thương mại]], hay khoảng cách ngoại tệ: thu nhập từ xuất khẩu (X) không đủ trang trải nhu cầu nhập khẩu (M) máy móc, nguyên liệu phục vụ đầu tư và sản xuất. Hai ràng buộc này khác nhau về bản chất: một bên là thiếu nguồn lực tích lũy nói chung, một bên là thiếu ngoại tệ.",
+      "Áp dụng vào số liệu đề bài. Khoảng cách tiết kiệm bằng [[I − S]] = 100 − 75 = 25 tỷ USD, nghĩa là tiết kiệm nội địa chỉ tài trợ được 75% nhu cầu đầu tư. Khoảng cách ngoại tệ bằng [[M − X]] = 80 − 60 = 20 tỷ USD. Theo Chenery & Strout, tại mỗi thời điểm chỉ một khoảng cách là ràng buộc chủ đạo, đó là [[khoảng cách lớn hơn]]. Ở đây khoảng cách tiết kiệm (25) lớn hơn khoảng cách ngoại tệ (20), nên nền kinh tế cần tối thiểu [[25 tỷ USD]] vốn nước ngoài để đạt mức đầu tư mục tiêu. Nếu chỉ huy động 20 tỷ USD, đủ lấp khoảng cách ngoại tệ, thì đầu tư chỉ đạt 95 tỷ USD và tăng trưởng thấp hơn mục tiêu. Khi 25 tỷ USD đi vào, dòng vốn này vừa bổ sung nguồn tích lũy, vừa cung cấp ngoại tệ, nên khoảng cách 20 tỷ USD cũng được lấp và còn dư khoảng 5 tỷ USD ngoại tệ để bổ sung dự trữ hoặc nhập khẩu thêm.",
+      "Như vậy, [[vốn nước ngoài]] đóng vai trò cầu nối giúp nền kinh tế đầu tư nhiều hơn khả năng tiết kiệm và nhập khẩu nhiều hơn khả năng xuất khẩu. Các nguồn chủ yếu là [[ODA]] với lãi suất ưu đãi, [[FDI]] vừa mang vốn vừa mang công nghệ và thị trường, cùng các khoản vay thương mại. Ở Việt Nam, đầu thời kỳ Đổi mới, tiết kiệm thấp và thiếu ngoại tệ nghiêm trọng; Luật Đầu tư nước ngoài năm 1987 và việc nối lại quan hệ ODA quy mô lớn từ Hội nghị Nhóm tư vấn các nhà tài trợ năm 1993 đã giúp lấp hai khoảng cách này. Hiện nay tỷ lệ tiết kiệm/GDP có xu hướng giảm, từ khoảng 41% năm 2013 xuống khoảng 29% năm 2023 (slide Chương 3, số liệu GSO), nên vấn đề huy động vốn vẫn còn nguyên giá trị.",
+      "Tuy nhiên, mô hình có hạn chế: giả định hệ số vốn – sản lượng cố định, coi hai khoảng cách độc lập và chưa tính lỗ hổng ngân sách; mô hình ba lỗ hổng của Bacha, Solimano và Taylor đã bổ sung điểm này. Quan trọng hơn, phần lớn vốn bên ngoài phải hoàn trả, nên lạm dụng sẽ làm [[nợ nước ngoài]] tăng nhanh, nhất là khi lượng vốn vượt [[khả năng hấp thụ]] của nền kinh tế. Vì vậy, vốn nước ngoài chỉ nên là nguồn bổ sung có thời hạn, đi kèm hỗ trợ kỹ thuật và được dùng vào dự án có hiệu quả. Về lâu dài, cần tăng tiết kiệm nội địa, đẩy mạnh xuất khẩu để tự thu hẹp hai khoảng cách, đồng thời giữ các chỉ tiêu nợ trong ngưỡng an toàn theo khung bền vững nợ của IMF – WB."
+    ],
+    "sources": ["Chenery & Strout (1966)", "Slide Chương 6 (mô hình hai lỗ hổng, ba lỗ hổng)", "Slide Chương 3 (tiết kiệm/GDP)"]
+  },
+  {
+    "id": "essay-06", "number": 6, "chapter": 2, "type": "ly-thuyet",
+    "tags": ["vai trò Chính phủ", "cơ sở hạ tầng tài chính", "giám sát tài chính"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Trình bày vai trò của Chính phủ trong sự phát triển của hệ thống tài chính. Liên hệ thực tiễn Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Cơ sở lý thuyết", "bullets": ["Thất bại thị trường: bất cân xứng thông tin, rủi ro hệ thống, người gửi tiền nhỏ lẻ", "Stiglitz (1994): vai trò chính đáng của Nhà nước", "Chính phủ vừa kiến tạo, điều tiết vừa tham gia thị trường"] },
+      { "point": 2, "title": "Các vai trò chủ yếu", "bullets": ["Ổn định vĩ mô", "Cơ sở hạ tầng tài chính: pháp luật, thông tin, thanh toán (slide Chương 2)", "Giám sát, người cho vay cuối cùng, bảo hiểm tiền gửi", "Phát triển kênh tài chính, tài chính toàn diện; trái phiếu Chính phủ, tín dụng chính sách"] },
+      { "point": 3, "title": "Liên hệ Việt Nam", "bullets": ["Ngân hàng hai cấp từ 1990; Luật Chứng khoán 2019, Luật Các TCTD 2024", "CIC, Bảo hiểm tiền gửi Việt Nam", "Cơ cấu lại TCTD (QĐ 254/QĐ-TTg); kiểm soát đặc biệt SCB 2022", "NHCSXH 2002; Chiến lược tài chính toàn diện (QĐ 149/QĐ-TTg)"] },
+      { "point": 4, "title": "Giới hạn, giải pháp", "bullets": ["Thất bại nhà nước: can thiệp quá sâu, xung đột lợi ích, giám sát chậm", "Chuyển sang điều tiết dựa trên quy tắc, chuẩn Basel, IFRS", "Giám sát dựa trên rủi ro, minh bạch, phối hợp với thị trường"] }
+    ],
+    "keywords": [
+      { "term": "thất bại thị trường", "aliases": ["khuyết tật thị trường"], "point": 1 },
+      { "term": "bất cân xứng thông tin", "aliases": ["thông tin bất đối xứng"], "point": 1 },
+      { "term": "ổn định vĩ mô", "aliases": ["ổn định kinh tế vĩ mô"], "point": 2 },
+      { "term": "cơ sở hạ tầng tài chính", "aliases": ["hành lang pháp lý", "khung pháp lý"], "point": 2 },
+      { "term": "giám sát", "aliases": ["thanh tra giám sát", "giám sát an toàn"], "point": 2 },
+      { "term": "người cho vay cuối cùng", "aliases": ["bảo hiểm tiền gửi"], "point": 2 },
+      { "term": "tài chính toàn diện", "aliases": ["tài chính bao trùm"], "point": 2 },
+      { "term": "tín dụng chính sách", "aliases": ["ngân hàng chính sách xã hội"], "point": 2 },
+      { "term": "Ngân hàng Nhà nước", "aliases": ["nhnn", "ngân hàng hai cấp"], "point": 3 },
+      { "term": "Luật Các tổ chức tín dụng", "aliases": ["luật các tctd", "luật chứng khoán"], "point": 3 },
+      { "term": "cơ cấu lại", "aliases": ["tái cơ cấu"], "point": 3 },
+      { "term": "thất bại nhà nước", "aliases": ["can thiệp quá sâu", "can thiệp hành chính"], "point": 4 }
+    ],
+    "mnemonics": ["Năm vai trò “ỔN – NỀN – GIÁM – MỞ – THAM”: ổn định vĩ mô, nền tảng hạ tầng tài chính, giám sát, mở rộng kênh tài chính và tài chính toàn diện, tham gia trực tiếp.", "Nhà nước “bổ trợ chứ không thay thế” thị trường."],
+    "answer": [
+      "Hệ thống tài chính không thể tự phát triển lành mạnh nếu chỉ dựa vào thị trường, vì thị trường tài chính có nhiều [[thất bại thị trường]]. Hiện tượng [[bất cân xứng thông tin]] giữa người cho vay và người đi vay dẫn tới lựa chọn bất lợi và rủi ro đạo đức; sự đổ vỡ của một ngân hàng có thể lan sang cả hệ thống; người gửi tiền nhỏ lẻ không đủ khả năng giám sát ngân hàng. Stiglitz (1994) vì vậy cho rằng Nhà nước có vai trò chính đáng trong thị trường tài chính. Chính phủ vừa là người kiến tạo khuôn khổ và điều tiết, vừa là một chủ thể tham gia thị trường với tư cách người đi vay, nhà đầu tư và người cung cấp tín dụng chính sách.",
+      "Vai trò thứ nhất là duy trì [[ổn định vĩ mô]]: lạm phát thấp, tỷ giá và lãi suất ổn định giúp người dân yên tâm gửi tiết kiệm dài hạn. Thứ hai, xây dựng [[cơ sở hạ tầng tài chính]], gồm khung pháp luật về quyền tài sản, hợp đồng, phá sản; hệ thống thông tin như chuẩn mực kế toán, kiểm toán, cơ quan thông tin tín dụng, xếp hạng tín nhiệm; và hệ thống thanh toán (slide Chương 2). Thứ ba, thực hiện [[giám sát]] an toàn đối với tổ chức tín dụng và thị trường chứng khoán, đóng vai trò [[người cho vay cuối cùng]] và tổ chức bảo hiểm tiền gửi để ngăn rút tiền hàng loạt. Thứ tư, phát triển đồng bộ các kênh tài chính, khuyến khích tiết kiệm tập thể, tài chính vi mô và [[tài chính toàn diện]]. Thứ năm, trực tiếp tham gia thị trường: phát hành trái phiếu Chính phủ tài trợ hạ tầng và cung cấp [[tín dụng chính sách]] cho người nghèo, vùng khó khăn mà ngân hàng thương mại chưa phục vụ.",
+      "Ở Việt Nam, vai trò này thể hiện qua quá trình chuyển từ hệ thống ngân hàng một cấp sang hai cấp từ năm 1990, với [[Ngân hàng Nhà nước]] làm chức năng quản lý và ngân hàng trung ương. Khung pháp lý được hoàn thiện dần qua Luật Chứng khoán 2019 và [[Luật Các tổ chức tín dụng]] 2024; Trung tâm Thông tin tín dụng quốc gia (CIC) và Bảo hiểm tiền gửi Việt Nam góp phần giảm bất cân xứng thông tin và bảo vệ người gửi tiền. Đề án [[cơ cấu lại]] hệ thống các tổ chức tín dụng giai đoạn 2011–2015 (Quyết định 254/QĐ-TTg) xử lý các ngân hàng yếu kém; năm 2022, Ngân hàng Nhà nước đặt Ngân hàng SCB vào diện kiểm soát đặc biệt để ngăn rủi ro lan rộng. Ngân hàng Chính sách xã hội, thành lập năm 2002, và Chiến lược tài chính toàn diện quốc gia (Quyết định 149/QĐ-TTg năm 2020) mở rộng tiếp cận tài chính cho người thu nhập thấp.",
+      "Tuy nhiên, Nhà nước cũng có thể thất bại. Can thiệp quá sâu như trần lãi suất, chỉ định tín dụng dễ dẫn đến kiềm chế tài chính; sở hữu nhà nước chi phối ngân hàng tạo xung đột lợi ích; giám sát yếu hoặc chậm phát hiện vi phạm, như các vụ việc trái phiếu doanh nghiệp và ngân hàng năm 2022, làm tổn hại niềm tin. Đó là biểu hiện của [[thất bại nhà nước]]. Vì vậy, Chính phủ cần chuyển mạnh từ can thiệp hành chính sang điều tiết dựa trên quy tắc: hoàn thiện pháp luật theo chuẩn mực quốc tế như Basel và IFRS, nâng năng lực giám sát dựa trên rủi ro, minh bạch thông tin, tách bạch vai trò chủ sở hữu và vai trò quản lý; đồng thời phối hợp với thị trường như slide Chương 2 nhấn mạnh."
+    ],
+    "sources": ["Stiglitz (1994), The Role of the State in Financial Markets", "Slide Chương 2 (cơ sở hạ tầng tài chính, phát triển hệ thống tài chính)", "Slide Chương 4 (vai trò Chính phủ trong thu hút FDI)", "Quyết định 254/QĐ-TTg (2012); Quyết định 149/QĐ-TTg (2020)"]
+  },
+  {
+    "id": "essay-07", "number": 7, "chapter": 2, "type": "ly-thuyet",
+    "tags": ["tự do hóa tài chính", "trình tự tự do hóa", "khủng hoảng tài chính"],
+    "difficulty": 3, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích lợi ích, rủi ro và điều kiện thực hiện tự do hóa tài chính. Đề xuất lộ trình phù hợp đối với nước đang phát triển.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, nội dung", "bullets": ["Giảm và hủy bỏ kiểm soát của Nhà nước (slide Chương 2)", "Trong nước: lãi suất, cho vay, gia nhập, thị trường", "Với nước ngoài: vãng lai, tài khoản vốn", "Cơ sở: McKinnon & Shaw (1973)"] },
+      { "point": 2, "title": "Lợi ích", "bullets": ["Lãi suất thực dương → tiết kiệm", "Phân bổ vốn hiệu quả", "Cạnh tranh, đổi mới", "Tài khoản vốn: lợi ích tĩnh và động"] },
+      { "point": 3, "title": "Rủi ro", "bullets": ["Khủng hoảng: S&L Mỹ 1980–1992 (slide), châu Á 1997", "Thông tin bất đối xứng nghiêm trọng hơn", "Vốn nóng, đầu cơ, biến động quốc tế", "Không nhất thiết tăng tiết kiệm/GDP"] },
+      { "point": 4, "title": "Điều kiện, lộ trình", "bullets": ["Ổn định vĩ mô, cải cách giá – thương mại, kế toán – công bố thông tin, giám sát", "Trình tự McKinnon (1991): tài khóa → trong nước + giám sát → vãng lai, FDI → vốn ngắn hạn", "Việt Nam: lãi suất thỏa thuận 2002, Pháp lệnh Ngoại hối 2005, Basel II"] }
+    ],
+    "keywords": [
+      { "term": "tự do hóa lãi suất", "aliases": ["tự do hoá lãi suất", "lãi suất thị trường"], "point": 1 },
+      { "term": "tài khoản vốn", "aliases": ["dòng vốn quốc tế"], "point": 1 },
+      { "term": "McKinnon & Shaw", "aliases": ["mckinnon và shaw", "mckinnon", "shaw"], "point": 1 },
+      { "term": "lãi suất thực dương", "aliases": [], "point": 2 },
+      { "term": "phân bổ vốn hiệu quả", "aliases": ["hiệu quả phân bổ"], "point": 2 },
+      { "term": "cạnh tranh", "aliases": [], "point": 2 },
+      { "term": "khủng hoảng", "aliases": ["khủng hoảng tài chính"], "point": 3 },
+      { "term": "thông tin bất đối xứng", "aliases": ["bất cân xứng thông tin"], "point": 3 },
+      { "term": "vốn nóng", "aliases": ["đầu cơ", "dòng vốn ngắn hạn"], "point": 3 },
+      { "term": "ổn định vĩ mô", "aliases": ["ổn định kinh tế vĩ mô"], "point": 4 },
+      { "term": "giám sát", "aliases": ["giám sát an toàn", "basel"], "point": 4 },
+      { "term": "trình tự", "aliases": ["lộ trình", "từ từ", "từng bước"], "point": 4 }
+    ],
+    "mnemonics": ["Lộ trình “NHÀ – TRONG – NGOÀI – NÓNG”: dọn nhà (tài khóa, vĩ mô) → mở trong nước kèm giám sát → mở vãng lai và vốn dài hạn → vốn nóng ngắn hạn sau cùng.", "Lợi ích “TIẾT – PHÂN – CẠNH – QUỐC”; rủi ro “KHỦNG – THÔNG – NÓNG”."],
+    "answer": [
+      "Theo slide Chương 2, tự do hóa tài chính là quá trình giảm thiểu và cuối cùng hủy bỏ sự kiểm soát của Nhà nước đối với hệ thống tài chính, để hệ thống này vận hành theo quy luật thị trường. Nội dung gồm hai bộ phận. Tự do hóa trong nước bao gồm [[tự do hóa lãi suất]], tự do hóa hoạt động cho vay, dỡ bỏ hạn chế gia nhập ngành và phát triển các thị trường tài chính. Tự do hóa với nước ngoài bao gồm tự do hóa giao dịch vãng lai và tự do hóa [[tài khoản vốn]], tức gỡ bỏ kiểm soát dòng vốn vào, ra và các hạn chế ngoại hối. Cơ sở lý thuyết là lập luận của [[McKinnon & Shaw]] (1973): kiềm chế tài chính làm lãi suất thực âm và tài chính nông cạn, nên cần để thị trường quyết định giá vốn.",
+      "Lợi ích thứ nhất là [[lãi suất thực dương]] khuyến khích tiết kiệm qua kênh chính thức, mở rộng nguồn vốn cho đầu tư. Thứ hai, khi lãi suất phản ánh đúng chi phí cơ hội của vốn, chỉ những dự án có suất sinh lời đủ cao mới vay được, giúp [[phân bổ vốn hiệu quả]] hơn so với chỉ định tín dụng. Thứ ba, dỡ bỏ rào cản gia nhập làm tăng [[cạnh tranh]] giữa các ngân hàng, thu hẹp chênh lệch lãi suất, thúc đẩy đổi mới sản phẩm và công nghệ. Thứ tư, tự do hóa tài khoản vốn mang lại lợi ích tĩnh, tức vốn chảy từ nước giàu có sức sinh lời thấp sang nước nghèo có sức sinh lời cao, và lợi ích động, tức đa dạng hóa đầu tư, giảm chi phí vốn cho doanh nghiệp trong nước (slide Chương 2).",
+      "Tuy vậy, tự do hóa cũng tiềm ẩn nhiều rủi ro, lớn nhất là nguy cơ [[khủng hoảng]] tài chính. Khi lãi suất được thả nổi và ngân hàng được tự do mở rộng hoạt động mà giám sát yếu, [[thông tin bất đối xứng]] trở nên nghiêm trọng hơn, ngân hàng chấp nhận dự án rủi ro cao để cạnh tranh. Cuộc khủng hoảng các hiệp hội tiết kiệm – cho vay ở Mỹ giai đoạn 1980–1992 là ví dụ: sau khi nới lỏng kiểm soát, 1.142 tổ chức phá sản, chi phí bảo hiểm tiền gửi của chính phủ khoảng 127 tỷ USD, tương đương 2,3% GDP năm 1990 (slide Chương 2). Với tài khoản vốn, dòng [[vốn nóng]] có thể ồ ạt vào rồi rút đột ngột, gây sức ép tỷ giá và thanh khoản, như khủng hoảng tài chính châu Á năm 1997 bắt đầu từ Thái Lan.",
+      "Vì vậy, tự do hóa chỉ hiệu quả khi có đủ điều kiện: [[ổn định vĩ mô]] với tài khóa lành mạnh và lạm phát thấp; cải cách giá cả, thương mại đã thực hiện; chuẩn mực kế toán, kiểm toán và công bố thông tin tốt; cơ chế [[giám sát]] an toàn hữu hiệu. Với nước đang phát triển, lộ trình nên đi theo [[trình tự]] mà McKinnon (1991) đề xuất: trước hết ổn định tài khóa và vĩ mô; sau đó tự do hóa lãi suất, gia nhập ngành trong nước song song với tăng cường giám sát theo chuẩn Basel; tiếp theo tự do hóa giao dịch vãng lai và vốn dài hạn như FDI; cuối cùng mới mở cửa dòng vốn ngắn hạn, kèm công cụ an toàn vĩ mô để chặn vốn nóng. Việt Nam đã đi theo hướng từ từ: chuyển sang lãi suất thỏa thuận từ năm 2002, ban hành Pháp lệnh Ngoại hối 2005, áp dụng chuẩn Basel II theo Thông tư 41/2016/TT-NHNN, trong khi vẫn quản lý chặt dòng vốn ngắn hạn."
+    ],
+    "sources": ["Slide Chương 2 (tự do hóa tài chính: khái niệm, lợi ích, bất lợi, khủng hoảng S&L)", "McKinnon & Shaw (1973); McKinnon (1991), The Order of Economic Liberalization", "Pháp lệnh Ngoại hối 2005; Thông tư 41/2016/TT-NHNN"]
+  },
+  {
+    "id": "essay-08", "number": 8, "chapter": 5, "type": "ly-thuyet",
+    "tags": ["ODA", "hiệu quả ODA", "ODA Việt Nam"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích vai trò và hạn chế của nguồn vốn ODA đối với các nước đang phát triển. Liên hệ Việt Nam, đề xuất một số giải pháp nâng cao hiệu quả sử dụng ODA.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["OECD DAC (1969); thành tố ưu đãi ≥ 25% (slide Chương 5)", "Việt Nam: 35% có ràng buộc, 25% không ràng buộc (Luật QLNC 2017)", "Hình thức: không hoàn lại, vay ưu đãi, hỗn hợp; song phương, đa phương"] },
+      { "point": 2, "title": "Vai trò", "bullets": ["Vốn dài hạn rẻ cho hạ tầng, xã hội, giảm nghèo", "Hỗ trợ kỹ thuật, cải thiện thể chế", "Thu hút FDI, đầu tư tư nhân (vốn mồi)", "Lấp hai khoảng cách"] },
+      { "point": 3, "title": "Hạn chế", "bullets": ["Vay phải trả → nợ công", "ODA ràng buộc, điều kiện chính sách", "Rủi ro tỷ giá; lãng phí, tham nhũng", "Bauer; Moyo – Dead Aid (2009): phụ thuộc"] },
+      { "point": 4, "title": "Liên hệ Việt Nam, giải pháp", "bullets": ["Hội nghị CG 1993; cầu Nhật Tân, nhà ga T2 Nội Bài", "Giải ngân chậm, đội vốn (metro Bến Thành – Suối Tiên); PMU18; hết IDA từ 2017", "Chọn lọc dự án, vốn đối ứng, Nghị định 114/2021, minh bạch, quản lý nợ, tài chính kết hợp"] }
+    ],
+    "keywords": [
+      { "term": "OECD DAC", "aliases": ["dac", "ủy ban hỗ trợ phát triển"], "point": 1 },
+      { "term": "thành tố ưu đãi", "aliases": ["yếu tố không hoàn lại", "yếu tố ưu đãi"], "point": 1 },
+      { "term": "hạ tầng", "aliases": ["cơ sở hạ tầng", "kết cấu hạ tầng"], "point": 2 },
+      { "term": "giảm nghèo", "aliases": ["xóa đói giảm nghèo"], "point": 2 },
+      { "term": "hỗ trợ kỹ thuật", "aliases": ["chuyển giao kinh nghiệm", "đào tạo nhân lực"], "point": 2 },
+      { "term": "ODA ràng buộc", "aliases": ["viện trợ ràng buộc", "tied aid"], "point": 3 },
+      { "term": "rủi ro tỷ giá", "aliases": ["tỷ giá"], "point": 3 },
+      { "term": "Dead Aid", "aliases": ["moyo", "bauer", "phụ thuộc viện trợ"], "point": 3 },
+      { "term": "Hội nghị CG", "aliases": ["nhóm tư vấn", "1993"], "point": 4 },
+      { "term": "giải ngân chậm", "aliases": ["chậm giải ngân", "tỷ lệ giải ngân"], "point": 4 },
+      { "term": "vốn đối ứng", "aliases": [], "point": 4 },
+      { "term": "hiệu quả sử dụng", "aliases": ["nâng cao hiệu quả"], "point": 4 }
+    ],
+    "mnemonics": ["Vai trò “VỐN – KỸ – MỒI – LẤP”: vốn rẻ cho hạ tầng, hỗ trợ kỹ thuật, vốn mồi kéo FDI, lấp hai khoảng cách.", "Hạn chế “NỢ – BUỘC – GIÁ – THẤT – PHỤ”: nợ công, ràng buộc, tỷ giá, thất thoát, phụ thuộc."],
+    "answer": [
+      "Hỗ trợ phát triển chính thức (ODA) là thuật ngữ do Ủy ban Hỗ trợ phát triển của OECD ([[OECD DAC]]) đưa ra năm 1969, chỉ dòng vốn chính thức từ chính phủ các nước và tổ chức đa phương tới nước đang phát triển, với mục tiêu chính là thúc đẩy phát triển kinh tế và phúc lợi, và có [[thành tố ưu đãi]] tối thiểu 25% (slide Chương 5). Ở Việt Nam, Luật Quản lý nợ công 2017 quy định ngưỡng 35% với khoản vay có ràng buộc và 25% với khoản vay không ràng buộc. ODA gồm viện trợ không hoàn lại, vốn vay ưu đãi và hình thức hỗn hợp, được cung cấp song phương hoặc qua tổ chức đa phương như Ngân hàng Thế giới, ADB.",
+      "Vai trò thứ nhất của ODA là bổ sung nguồn vốn dài hạn, chi phí thấp cho các lĩnh vực khu vực tư nhân ít đầu tư như [[hạ tầng]] giao thông, điện, nước, y tế, giáo dục, qua đó hỗ trợ tăng trưởng và [[giảm nghèo]]. Thứ hai, đi kèm ODA là [[hỗ trợ kỹ thuật]], chuyển giao kinh nghiệm quản lý và đào tạo nhân lực, giúp nước nhận cải thiện thể chế và chính sách kinh tế. Thứ ba, hạ tầng tốt hơn và môi trường chính sách được cải thiện giúp thu hút FDI và thúc đẩy đầu tư tư nhân, nên ODA đóng vai trò vốn mồi. Thứ tư, theo mô hình hai khoảng cách, ODA vừa lấp thiếu hụt tiết kiệm vừa bổ sung ngoại tệ. Slide Chương 5 nhấn mạnh điều kiện then chốt: ODA chỉ giúp tăng trưởng nhanh hơn khi có cơ chế quản lý tốt.",
+      "ODA cũng có nhiều hạn chế. Phần lớn ODA hiện nay là vốn vay phải hoàn trả, nên làm tăng nợ công. Nhà tài trợ có thể kèm điều kiện: [[ODA ràng buộc]] buộc mua hàng hóa, dịch vụ, thuê nhà thầu của nước tài trợ với giá cao, hoặc yêu cầu mở cửa thị trường, thay đổi chính sách. Khoản vay bằng ngoại tệ chịu [[rủi ro tỷ giá]]: khi nội tệ mất giá, giá trị phải hoàn trả tăng đáng kể. Tình trạng lãng phí, thất thoát, tham nhũng và năng lực quản lý yếu khiến hiệu quả sử dụng vốn thấp, có thể đẩy nước nhận vào cảnh nợ nần (slide Chương 5). Ở góc độ lý luận, Peter Bauer cho rằng viện trợ làm phình to bộ máy nhà nước và tham nhũng, còn Dambisa Moyo trong cuốn [[Dead Aid]] (2009) lập luận viện trợ nuôi dưỡng sự phụ thuộc và kéo dài nghèo đói ở châu Phi.",
+      "Ở Việt Nam, từ [[Hội nghị CG]] năm 1993, ODA đã trở thành nguồn vốn quan trọng xây dựng hạ tầng, với các công trình như cầu Nhật Tân và nhà ga hành khách T2 sân bay Nội Bài sử dụng vốn vay của Nhật Bản. Tuy vậy, nhiều dự án [[giải ngân chậm]], kéo dài và đội vốn, điển hình là tuyến metro Bến Thành – Suối Tiên khởi công năm 2012 nhưng đến cuối năm 2024 mới vận hành thương mại; vụ PMU18 năm 2006 cho thấy nguy cơ tham nhũng. Từ năm 2017, Việt Nam không còn được vay vốn IDA của Ngân hàng Thế giới, nên vốn ngày càng kém ưu đãi. Để nâng cao [[hiệu quả sử dụng]], cần chọn lọc dự án có sức lan tỏa, ưu tiên hạ tầng then chốt và ứng phó biến đổi khí hậu; bố trí đủ [[vốn đối ứng]], giải phóng mặt bằng sớm; đơn giản hóa thủ tục theo Nghị định 114/2021/NĐ-CP; minh bạch đấu thầu, giám sát độc lập; quản lý rủi ro tỷ giá và nợ công; dần chuyển sang tài chính kết hợp để kéo vốn tư nhân."
+    ],
+    "sources": ["Slide Chương 5 (khái niệm, vai trò, hạn chế ODA; Bauer, Moyo)", "Luật Quản lý nợ công 2017", "Nghị định 114/2021/NĐ-CP", "Moyo (2009), Dead Aid"]
+  },
+  {
+    "id": "essay-09", "number": 9, "chapter": 4, "type": "so-sanh",
+    "tags": ["FDI", "FPI", "vốn nóng", "quản lý dòng vốn"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "So sánh FDI và FPI về đặc điểm, vai trò, rủi ro. Đề xuất giải pháp thu hút và quản lý hai dòng vốn ở Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["FDI: từ 10% quyền biểu quyết, lợi ích lâu dài, quyền kiểm soát (IMF/OECD)", "FPI: mua chứng khoán, không tham gia quản lý (slide Chương 4)", "Hình thức FDI vs FPI"] },
+      { "point": 2, "title": "So sánh đặc điểm, vai trò", "bullets": ["FDI gắn tài sản thực, ổn định; FPI tài sản tài chính, linh hoạt", "FDI: vốn + công nghệ + việc làm + xuất khẩu", "FPI: thanh khoản, phát triển TTCK, giảm chi phí vốn, minh bạch", "FDI tác động khu vực sản xuất; FPI tác động khu vực tài chính"] },
+      { "point": 3, "title": "So sánh rủi ro", "bullets": ["FDI: phụ thuộc, môi trường, lấn át, chuyển giá", "FPI: đảo chiều đột ngột, sức ép tỷ giá, dự trữ", "FPI dễ làm khủng hoảng lây lan (châu Á 1997)"] },
+      { "point": 4, "title": "Giải pháp cho Việt Nam", "bullets": ["FDI: chọn lọc, liên kết SMEs, chống chuyển giá, thuế tối thiểu toàn cầu", "FPI: minh bạch, IFRS, công cụ phòng ngừa, giới hạn sở hữu hợp lý, nâng hạng", "Giám sát dòng vốn, dự trữ ngoại hối, công cụ an toàn vĩ mô"] }
+    ],
+    "compareCriteria": ["Mục đích và mức độ kiểm soát", "Ngưỡng sở hữu (10% quyền biểu quyết)", "Hình thức đầu tư", "Tính ổn định, kỳ hạn", "Vai trò đối với nước nhận", "Rủi ro chủ yếu"],
+    "keywords": [
+      { "term": "10% quyền biểu quyết", "aliases": ["ngưỡng 10%", "10%"], "point": 1 },
+      { "term": "quyền kiểm soát", "aliases": ["tham gia quản lý"], "point": 1 },
+      { "term": "lợi ích lâu dài", "aliases": ["dài hạn", "ổn định hơn"], "point": 2 },
+      { "term": "chuyển giao công nghệ", "aliases": ["lan tỏa công nghệ", "lan toả công nghệ"], "point": 2 },
+      { "term": "thanh khoản", "aliases": ["tính thanh khoản"], "point": 2 },
+      { "term": "thị trường chứng khoán", "aliases": ["ttck"], "point": 2 },
+      { "term": "đảo chiều", "aliases": ["rút vốn đột ngột", "vốn nóng"], "point": 3 },
+      { "term": "chuyển giá", "aliases": ["vốn mỏng"], "point": 3 },
+      { "term": "lây lan", "aliases": ["lan truyền khủng hoảng"], "point": 3 },
+      { "term": "thu hút có chọn lọc", "aliases": ["có chọn lọc", "chọn lọc"], "point": 4 },
+      { "term": "dự trữ ngoại hối", "aliases": ["dự trữ ngoại tệ"], "point": 4 },
+      { "term": "an toàn vĩ mô", "aliases": ["giám sát dòng vốn", "quản lý dòng vốn"], "point": 4 }
+    ],
+    "mnemonics": ["FDI “xây nhà” (tài sản thực, ở lâu, có quyền quản lý); FPI “mua vé” (chứng khoán, dễ bán, chỉ hưởng lợi tức).", "Ranh giới 10%: từ 10% trở lên là FDI, dưới 10% là FPI."],
+    "answer": [
+      "Đầu tư trực tiếp nước ngoài (FDI) và đầu tư gián tiếp nước ngoài (FPI) đều là dòng vốn tư nhân xuyên biên giới nhưng khác nhau ở mục đích và mức độ tham gia. Theo IMF/OECD, khoản đầu tư được xếp vào FDI khi nhà đầu tư nắm từ [[10% quyền biểu quyết]] trở lên, gắn với lợi ích lâu dài và [[quyền kiểm soát]], tham gia quản lý doanh nghiệp. FPI là việc nhà đầu tư mua cổ phiếu, trái phiếu, giấy tờ có giá, trực tiếp hoặc qua quỹ, để hưởng cổ tức, lãi và chênh lệch giá, không trực tiếp tham gia quản lý (slide Chương 4). Hình thức FDI gồm doanh nghiệp 100% vốn nước ngoài, liên doanh, hợp đồng hợp tác kinh doanh, đầu tư mới hoặc mua bán – sáp nhập, trong khi FPI diễn ra chủ yếu trên thị trường chứng khoán.",
+      "Về đặc điểm, FDI là vốn gắn với tài sản thực như nhà máy, máy móc, nên mang tính [[lợi ích lâu dài]], khó rút nhanh và ổn định hơn qua chu kỳ kinh tế. FPI là tài sản tài chính có thể bán trong vài phiên giao dịch, nên linh hoạt nhưng biến động mạnh. Về vai trò, FDI không chỉ bổ sung vốn mà còn mang theo [[chuyển giao công nghệ]], kỹ năng quản lý, việc làm và mạng lưới xuất khẩu. FPI góp phần tăng quy mô và [[thanh khoản]] cho [[thị trường chứng khoán]], giảm chi phí vốn cho doanh nghiệp trong nước, thúc đẩy minh bạch và quản trị theo chuẩn quốc tế; nước nhận cũng chủ động hơn trong bố trí cơ cấu sử dụng vốn (slide Chương 4). Có thể nói FDI tác động chủ yếu tới khu vực sản xuất, còn FPI tác động chủ yếu tới khu vực tài chính.",
+      "Rủi ro của hai dòng vốn cũng khác nhau. FDI có thể gây phụ thuộc vào tập đoàn nước ngoài, ô nhiễm môi trường, lấn át doanh nghiệp trong nước, và hiện tượng [[chuyển giá]], vốn mỏng làm thất thu thuế; lan tỏa công nghệ thường yếu nếu năng lực hấp thụ thấp. Rủi ro lớn nhất của FPI là [[đảo chiều]]: khi lãi suất thế giới tăng hoặc niềm tin suy giảm, nhà đầu tư rút vốn ồ ạt, làm giá chứng khoán giảm mạnh, tạo sức ép lên tỷ giá và dự trữ ngoại hối. Do nhạy cảm với tâm lý và thông tin bất đối xứng, FPI dễ làm khủng hoảng [[lây lan]] giữa các nước, như khủng hoảng châu Á năm 1997 lan từ Thái Lan sang Indonesia và Hàn Quốc. Vì vậy, FDI được coi là dòng vốn ổn định hơn, còn FPI cần được quản lý thận trọng hơn.",
+      "Ở Việt Nam, FDI đóng vai trò lớn trong xuất khẩu và công nghiệp hóa, còn FPI gắn với sự phát triển của thị trường chứng khoán và quá trình cổ phần hóa. Với FDI, cần chuyển sang [[thu hút có chọn lọc]] dự án công nghệ cao, thân thiện môi trường, gắn với liên kết doanh nghiệp nhỏ và vừa trong nước (slide Chương 4); kiểm soát chuyển giá và áp dụng thuế tối thiểu toàn cầu theo Nghị quyết 107/2023/QH15. Với FPI, cần nâng chất lượng thị trường: minh bạch thông tin, áp dụng chuẩn mực kế toán quốc tế, phát triển sản phẩm phòng ngừa rủi ro, nới hợp lý giới hạn sở hữu nước ngoài và hướng tới nâng hạng thị trường để thu hút nhà đầu tư dài hạn. Đồng thời, cần giám sát dòng vốn, duy trì [[dự trữ ngoại hối]] đủ lớn và sẵn sàng các công cụ [[an toàn vĩ mô]] để ứng phó khi vốn ngoại rút đột ngột."
+    ],
+    "sources": ["Slide Chương 4 (FPI, FDI: đặc điểm, ưu điểm, hạn chế; kết nối FDI – SMEs)", "IMF BPM6; OECD Benchmark Definition of FDI", "Nghị quyết 107/2023/QH15"]
+  },
+  {
+    "id": "essay-10", "number": 10, "chapter": 2, "type": "ly-thuyet",
+    "tags": ["chức năng hệ thống tài chính", "Levine", "King & Levine"],
+    "difficulty": 1, "needsReview": false, "reviewNote": "",
+    "question": "Trình bày các chức năng cơ bản của hệ thống tài chính đối với phát triển kinh tế. Lấy ví dụ minh họa ở Việt Nam cho ít nhất hai chức năng.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, cơ sở lý thuyết", "bullets": ["Hệ thống tài chính: thị trường, định chế, công cụ, quy tắc (slide Chương 2)", "Levine (1997); King & Levine (1993): tích lũy vốn + năng suất", "Giải quyết chi phí giao dịch, thông tin bất đối xứng"] },
+      { "point": 2, "title": "Năm chức năng", "bullets": ["Huy động tiết kiệm", "Phân bổ vốn đầu tư", "Sàng lọc, chuyển giao, phân bổ rủi ro", "Giám sát và quản trị", "Vận hành hệ thống thanh toán"] },
+      { "point": 3, "title": "Ví dụ Việt Nam", "bullets": ["NHCSXH nhận tiền gửi tại điểm giao dịch xã từ 11/2016 (slide Chương 3)", "Thanh toán không dùng tiền mặt: chuyển khoản 24/7, QR", "Doanh nghiệp niêm yết công bố thông tin", "Bảo hiểm tài sản, thẩm định dự án"] },
+      { "point": 4, "title": "Hạn chế, giải pháp", "bullets": ["Quy mô nhỏ, dựa vào ngân hàng (slide Chương 3)", "Tiết kiệm giữ tiền mặt, vàng; vốn lệch sang bất động sản", "Phát triển đồng bộ kênh, hạ tầng thông tin, tài chính toàn diện, giám sát"] }
+    ],
+    "keywords": [
+      { "term": "dẫn vốn", "aliases": ["luân chuyển vốn"], "point": 1 },
+      { "term": "Levine", "aliases": ["king & levine", "king và levine"], "point": 1 },
+      { "term": "huy động tiết kiệm", "aliases": ["huy động vốn"], "point": 2 },
+      { "term": "phân bổ vốn", "aliases": ["phân bổ nguồn lực"], "point": 2 },
+      { "term": "chia sẻ rủi ro", "aliases": ["phân tán rủi ro", "phân bổ rủi ro", "quản lý rủi ro"], "point": 2 },
+      { "term": "giám sát quản trị", "aliases": ["giám sát và quản trị", "quản trị doanh nghiệp"], "point": 2 },
+      { "term": "hệ thống thanh toán", "aliases": ["vận hành thanh toán"], "point": 2 },
+      { "term": "Ngân hàng Chính sách xã hội", "aliases": ["nhcsxh", "điểm giao dịch xã"], "point": 3 },
+      { "term": "thanh toán không dùng tiền mặt", "aliases": ["mã qr", "chuyển khoản nhanh", "ví điện tử"], "point": 3 },
+      { "term": "công bố thông tin", "aliases": ["minh bạch thông tin"], "point": 3 },
+      { "term": "dựa vào ngân hàng", "aliases": ["phụ thuộc ngân hàng", "phụ thuộc vào tín dụng ngân hàng"], "point": 4 },
+      { "term": "tài chính toàn diện", "aliases": ["tài chính bao trùm"], "point": 4 }
+    ],
+    "mnemonics": ["Năm chức năng “HUY – PHÂN – RỦI – GIÁM – TOÁN”: huy động, phân bổ, rủi ro, giám sát, thanh toán.", "Hai kênh tác động tới tăng trưởng: nhiều vốn hơn (tích lũy) và vốn tốt hơn (năng suất)."],
+    "answer": [
+      "Hệ thống tài chính là tổng thể các thị trường, định chế, công cụ và quy tắc giúp các luồng vốn được luân chuyển và phân bổ trong nền kinh tế (slide Chương 2). Vai trò cốt lõi của nó là [[dẫn vốn]] từ người có vốn nhàn rỗi tới người có cơ hội đầu tư. Theo [[Levine]] (1997), cùng các nghiên cứu thực nghiệm của King & Levine (1993), hệ thống tài chính thúc đẩy tăng trưởng qua hai kênh: tăng tích lũy vốn và nâng cao năng suất nhờ phân bổ vốn tốt hơn. Slide Chương 2 tổng hợp năm chức năng cơ bản: huy động tiết kiệm; phân bổ vốn đầu tư; sàng lọc, chuyển giao và phân bổ rủi ro; giám sát và quản trị; vận hành hệ thống thanh toán. Các chức năng này cùng giải quyết hai trở ngại của thị trường là chi phí giao dịch và thông tin bất đối xứng.",
+      "Thứ nhất, [[huy động tiết kiệm]]: định chế tài chính gom những khoản tiết kiệm nhỏ lẻ thành nguồn vốn lớn, đồng thời chuyển kỳ hạn ngắn thành vốn dài hạn cho dự án. Thứ hai, [[phân bổ vốn]]: ngân hàng và thị trường chứng khoán thu thập, xử lý thông tin để chọn dự án hiệu quả, giảm chi phí tìm kiếm mà từng cá nhân không thể tự làm. Thứ ba, [[chia sẻ rủi ro]]: bảo hiểm, đa dạng hóa danh mục và các công cụ phái sinh chuyển rủi ro sang những người chấp nhận được, khuyến khích đầu tư vào dự án dài hạn, rủi ro cao nhưng sinh lời. Thứ tư, [[giám sát quản trị]]: chủ nợ và cổ đông theo dõi việc sử dụng vốn, hạn chế rủi ro đạo đức của người quản lý. Thứ năm, vận hành [[hệ thống thanh toán]]: tài khoản, thẻ, chuyển khoản giảm chi phí giao dịch, thúc đẩy trao đổi hàng hóa và chuyên môn hóa.",
+      "Ở Việt Nam có thể minh họa rõ nhiều chức năng. Về huy động tiết kiệm, từ tháng 11/2016 [[Ngân hàng Chính sách xã hội]] nhận tiền gửi tiết kiệm tại điểm giao dịch xã, chỉ từ 500 nghìn đồng đã mở được sổ, giúp thu hút tiền nhàn rỗi của người dân nông thôn và bổ sung nguồn cho tín dụng chính sách (slide Chương 3). Về vận hành thanh toán, sự phát triển của [[thanh toán không dùng tiền mặt]] như chuyển khoản nhanh 24/7, mã QR, ví điện tử đã giảm mạnh chi phí giao dịch của người dân và doanh nghiệp. Về giám sát quản trị, doanh nghiệp niêm yết phải [[công bố thông tin]] định kỳ, chịu giám sát của Ủy ban Chứng khoán Nhà nước và nhà đầu tư nên phải minh bạch hơn. Về phân bổ và chia sẻ rủi ro, ngân hàng thẩm định dự án trước khi cho vay, còn công ty bảo hiểm nhận bảo hiểm tài sản, nhà xưởng cho doanh nghiệp.",
+      "Tuy nhiên, các chức năng này ở Việt Nam chưa được thực hiện đầy đủ. Hệ thống tài chính có quy mô thị trường còn nhỏ, cấu trúc không cân đối, [[dựa vào ngân hàng]] (slide Chương 3), nên vốn dài hạn khan hiếm và rủi ro tập trung vào hệ thống ngân hàng. Một phần tiết kiệm vẫn được giữ dưới dạng tiền mặt, vàng thay vì gửi vào hệ thống, còn phân bổ vốn có lúc lệch sang bất động sản và đầu cơ. Để phát huy vai trò, cần phát triển đồng bộ các kênh tài chính, nhất là thị trường vốn và nhà đầu tư tổ chức; hoàn thiện hạ tầng thông tin tín dụng, kế toán, kiểm toán; mở rộng [[tài chính toàn diện]] gắn với chuyển đổi số; đồng thời tăng cường giám sát để hệ thống vừa phát triển vừa an toàn."
+    ],
+    "sources": ["Slide Chương 2 (chức năng hệ thống tài chính)", "Slide Chương 3 (case NHCSXH; đặc điểm hệ thống tài chính Việt Nam)", "Levine (1997), Financial Development and Economic Growth; King & Levine (1993)"]
+  },
+  {
+    "id": "essay-11", "number": 11, "chapter": 7, "type": "so-sanh",
+    "tags": ["giảm nhẹ", "thích ứng", "GCF", "JETP", "tài chính kết hợp"],
+    "difficulty": 3, "needsReview": true,
+    "reviewNote": "Dự án GCF tăng khả năng chống chịu cho cộng đồng ven biển Việt Nam (UNDP thực hiện) cần đối chiếu nguồn chính thức của GCF.",
+    "question": "So sánh tài chính giảm nhẹ và thích ứng biến đổi khí hậu. Phân tích vai trò của GCF, JETP và tài chính kết hợp trong huy động vốn xanh tại Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["Tài chính khí hậu: vốn công, tư, trong nước, quốc tế", "Giảm nhẹ: cắt giảm phát thải (nguyên nhân)", "Thích ứng: giảm thiệt hại (hậu quả); Việt Nam dễ tổn thương"] },
+      { "point": 2, "title": "So sánh", "bullets": ["Lợi ích toàn cầu vs địa phương", "Giảm nhẹ có dòng tiền → tư nhân; thích ứng phụ thuộc vốn công, ưu đãi", "Đo lường: tấn CO₂ vs thiệt hại tránh được", "Phần lớn tài chính khí hậu chảy vào giảm nhẹ"] },
+      { "point": 3, "title": "GCF và JETP", "bullets": ["GCF: COP16 (2010), quỹ đa phương lớn nhất, cân bằng giảm nhẹ – thích ứng", "Tài trợ qua tổ chức được ủy quyền (UNDP, WB, ADB)", "JETP 12/2022: 15,5 tỷ USD, giảm than, năng lượng tái tạo, công bằng"] },
+      { "point": 4, "title": "Tài chính kết hợp, giải pháp", "bullets": ["Vốn mồi, bảo lãnh, nhận lỗ đầu tiên, hỗ trợ kỹ thuật", "Cách triển khai chính của JETP, GCF", "Rào cản: giá điện, DPPA, thiếu dự án khả thi", "Hoàn thiện chính sách, danh mục dự án, năng lực, minh bạch"] }
+    ],
+    "compareCriteria": ["Mục tiêu (nguyên nhân hay hậu quả)", "Ví dụ hoạt động", "Phạm vi lợi ích (toàn cầu hay địa phương)", "Khả năng sinh lời, thu hút tư nhân", "Nguồn tài trợ chủ yếu", "Cách đo lường kết quả"],
+    "keywords": [
+      { "term": "giảm nhẹ", "aliases": ["mitigation"], "point": 1 },
+      { "term": "thích ứng", "aliases": ["adaptation"], "point": 1 },
+      { "term": "giảm phát thải", "aliases": ["phát thải khí nhà kính"], "point": 2 },
+      { "term": "giảm thiệt hại", "aliases": ["khả năng chống chịu"], "point": 2 },
+      { "term": "khu vực tư nhân", "aliases": ["vốn tư nhân"], "point": 2 },
+      { "term": "GCF", "aliases": ["quỹ khí hậu xanh"], "point": 3 },
+      { "term": "JETP", "aliases": ["chuyển đổi năng lượng công bằng"], "point": 3 },
+      { "term": "15,5 tỷ USD", "aliases": ["15,5 tỷ"], "point": 3 },
+      { "term": "tài chính kết hợp", "aliases": ["blended finance"], "point": 4 },
+      { "term": "vốn mồi", "aliases": ["vốn ưu đãi"], "point": 4 },
+      { "term": "bảo lãnh", "aliases": ["nhận lỗ đầu tiên", "chia sẻ rủi ro"], "point": 4 },
+      { "term": "chuẩn bị dự án", "aliases": ["dự án khả thi", "danh mục dự án"], "point": 4 }
+    ],
+    "mnemonics": ["Giảm nhẹ “chữa bệnh” (cắt nguyên nhân – khí thải); thích ứng “che mưa” (giảm hậu quả – thiệt hại).", "GCF = quỹ (cả hai loại); JETP = đối tác (giảm nhẹ, bỏ than); tài chính kết hợp = cách trộn vốn công làm mồi kéo vốn tư."],
+    "answer": [
+      "Tài chính khí hậu là các nguồn vốn công, tư, trong nước và quốc tế dùng để ứng phó với biến đổi khí hậu, gồm hai hướng chính. Tài chính [[giảm nhẹ]] (mitigation) tài trợ cho hoạt động cắt giảm hoặc hấp thụ khí nhà kính, tức xử lý nguyên nhân của biến đổi khí hậu: năng lượng tái tạo, tiết kiệm năng lượng, giao thông điện, trồng rừng. Tài chính [[thích ứng]] (adaptation) tài trợ cho hoạt động giảm tổn hại do khí hậu đã và sẽ thay đổi, tức xử lý hậu quả: đê biển, hệ thống chống ngập, cảnh báo thiên tai, giống cây chịu mặn, hạ tầng chống chịu. Với Việt Nam, một trong những nước chịu ảnh hưởng nặng của biến đổi khí hậu, cả hai loại tài chính đều cần thiết.",
+      "Hai loại tài chính khác nhau ở nhiều điểm. Về mục tiêu, giảm nhẹ hướng tới [[giảm phát thải]], lợi ích mang tính toàn cầu vì khí nhà kính không phân biệt biên giới; thích ứng hướng tới [[giảm thiệt hại]] và nâng khả năng chống chịu, lợi ích chủ yếu mang tính địa phương. Về khả năng sinh lời, nhiều dự án giảm nhẹ như điện mặt trời, điện gió có dòng tiền từ bán điện nên dễ thu hút [[khu vực tư nhân]]; dự án thích ứng như đê biển thường không tạo doanh thu trực tiếp nên phụ thuộc ngân sách, ODA và vốn ưu đãi. Về đo lường, kết quả giảm nhẹ đo được bằng tấn CO₂ tương đương cắt giảm, còn kết quả thích ứng khó đo hơn vì là thiệt hại được tránh. Do đó, phần lớn tài chính khí hậu toàn cầu chảy vào giảm nhẹ, trong khi các nước dễ tổn thương lại rất cần vốn thích ứng.",
+      "Ở cấp quốc tế, Quỹ Khí hậu Xanh ([[GCF]]), thành lập tại COP16 năm 2010 trong khuôn khổ UNFCCC, là quỹ khí hậu đa phương lớn nhất và đặt mục tiêu cân bằng tài trợ giữa giảm nhẹ và thích ứng. GCF cung cấp viện trợ, vốn vay ưu đãi, vốn cổ phần và bảo lãnh qua các tổ chức được ủy quyền như UNDP, WB, ADB; tại Việt Nam, GCF đã tài trợ dự án tăng khả năng chống chịu cho cộng đồng ven biển do UNDP thực hiện [CẦN KIỂM TRA]. Đối tác Chuyển đổi Năng lượng Công bằng ([[JETP]]) là cơ chế mới hơn, tập trung vào giảm nhẹ: tháng 12/2022, Việt Nam và Nhóm đối tác quốc tế ký Tuyên bố chính trị với cam kết huy động ban đầu [[15,5 tỷ USD]] từ khu vực công và tư nhân để giảm phụ thuộc điện than, phát triển năng lượng tái tạo.",
+      "Cơ chế [[tài chính kết hợp]] (blended finance) là cầu nối giữa nguồn vốn công hạn chế và nhu cầu vốn rất lớn. Cơ chế này dùng vốn ưu đãi của nhà tài trợ, ngân hàng phát triển làm [[vốn mồi]], kết hợp với [[bảo lãnh]], nhận phần lỗ đầu tiên hoặc hỗ trợ kỹ thuật để giảm rủi ro, nhờ đó dự án đạt mức lợi nhuận – rủi ro đủ hấp dẫn nhà đầu tư tư nhân. Ở Việt Nam, đây là cách triển khai chủ yếu của JETP và nhiều dự án GCF, nhất là cho năng lượng tái tạo, lưới điện và lưu trữ. Tuy nhiên, hiệu quả huy động còn hạn chế do khung pháp lý về giá điện, mua bán điện trực tiếp chưa ổn định, thiếu danh mục dự án khả thi và năng lực [[chuẩn bị dự án]] còn yếu. Cần hoàn thiện chính sách năng lượng, xây dựng danh mục dự án xanh, nâng năng lực các bộ ngành, ngân hàng trong nước và minh bạch việc giải ngân để biến cam kết thành dòng vốn thực."
+    ],
+    "sources": ["IPCC, khái niệm mitigation / adaptation", "UNFCCC, Quyết định 1/CP.16 (Cancún, 2010) thành lập GCF", "Tuyên bố chính trị JETP Việt Nam – IPG (12/2022)", "Slide Chương 1 (đề cương mục 7: Quỹ Khí hậu Xanh & sáng kiến quốc tế)"]
+  },
+  {
+    "id": "essay-12", "number": 12, "chapter": 3, "type": "so-sanh",
+    "tags": ["tài chính chính thức", "tài chính bán chính thức", "tài chính phi chính thức", "họ hụi"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "So sánh tài chính chính thức, tài chính bán chính thức và tài chính phi chính thức (khái niệm, ví dụ ở Việt Nam, ưu điểm và hạn chế). Vì sao cần quản lý nhưng không thể loại bỏ hoàn toàn tài chính phi chính thức ở Việt Nam?",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, ví dụ", "bullets": ["Chính thức: được cấp phép, giám sát (NHTM, bảo hiểm, CTCK, quỹ)", "Bán chính thức (theo giáo trình): NHCSXH, quỹ tín dụng nhân dân, tài chính vi mô", "Phi chính thức: họ, hụi, vay người thân, cho vay cá nhân", "Slide Chương 3 chỉ chia chính thức / phi chính thức"] },
+      { "point": 2, "title": "Ưu điểm, hạn chế", "bullets": ["Chính thức: an toàn, minh bạch, vốn lớn; thủ tục, thế chấp", "Bán chính thức: ưu đãi, món nhỏ, không thế chấp; quy mô nhỏ, phụ thuộc trợ cấp", "Phi chính thức: linh hoạt, nhanh; lãi cao, vỡ hụi, lừa đảo, không được bảo vệ"] },
+      { "point": 3, "title": "Vì sao không thể loại bỏ", "bullets": ["Nhu cầu nhỏ, đột xuất; thiếu tài sản thế chấp", "Chi phí thông tin cao; vốn xã hội thay tài sản bảo đảm", "Thói quen, văn hóa; cấm đoán → hoạt động ngầm", "Slide: phát triển cả hai kênh"] },
+      { "point": 4, "title": "Giải pháp quản lý", "bullets": ["Bộ luật Dân sự 2015 (trần 20%/năm), Nghị định 19/2019, Bộ luật Hình sự", "Trấn áp tín dụng đen, app cho vay trái phép", "Mở rộng kênh thay thế, tài chính toàn diện, fintech, giáo dục tài chính"] }
+    ],
+    "compareCriteria": ["Khái niệm, tư cách pháp lý", "Ví dụ ở Việt Nam", "Đối tượng phục vụ", "Chi phí, thủ tục, lãi suất", "Ưu điểm", "Hạn chế, rủi ro"],
+    "keywords": [
+      { "term": "tài chính chính thức", "aliases": ["kênh chính thức"], "point": 1 },
+      { "term": "tài chính bán chính thức", "aliases": ["bán chính thức"], "point": 1 },
+      { "term": "tài chính phi chính thức", "aliases": ["phi chính thức"], "point": 1 },
+      { "term": "cấp phép", "aliases": ["chịu giám sát"], "point": 2 },
+      { "term": "quỹ tín dụng nhân dân", "aliases": ["tài chính vi mô", "ngân hàng chính sách xã hội"], "point": 2 },
+      { "term": "họ, hụi", "aliases": ["hụi", "biêu, phường"], "point": 2 },
+      { "term": "linh hoạt", "aliases": ["thủ tục đơn giản", "nhanh chóng"], "point": 2 },
+      { "term": "tài sản thế chấp", "aliases": ["thế chấp", "tài sản bảo đảm"], "point": 3 },
+      { "term": "vốn xã hội", "aliases": ["quan hệ cộng đồng"], "point": 3 },
+      { "term": "Nghị định 19/2019", "aliases": ["nghị định 19"], "point": 4 },
+      { "term": "tín dụng đen", "aliases": ["cho vay lãi nặng"], "point": 4 },
+      { "term": "tài chính toàn diện", "aliases": ["tài chính bao trùm", "fintech"], "point": 4 }
+    ],
+    "mnemonics": ["Ba khu vực theo mức “được Nhà nước nhìn thấy”: chính thức (cấp phép + giám sát) → bán chính thức (thừa nhận, cơ chế riêng) → phi chính thức (không phép, không giám sát).", "Không thể cấm vì “NHỎ – GẤP – KHÔNG THẾ CHẤP – QUEN”."],
+    "answer": [
+      "Theo mức độ được pháp luật thừa nhận và chịu giám sát, hệ thống tài chính được chia thành ba khu vực. Khu vực [[tài chính chính thức]] gồm các tổ chức được [[cấp phép]] và chịu sự giám sát của Nhà nước như ngân hàng thương mại, công ty bảo hiểm, công ty chứng khoán, quỹ đầu tư (slide Chương 3). Khu vực [[tài chính bán chính thức]] gồm các tổ chức được pháp luật thừa nhận nhưng hoạt động theo cơ chế riêng, thường vì mục tiêu xã hội, không chịu đầy đủ các quy định như ngân hàng thương mại; theo giáo trình, ở Việt Nam là Ngân hàng Chính sách xã hội, [[quỹ tín dụng nhân dân]] và các tổ chức tài chính vi mô. Khu vực [[tài chính phi chính thức]] gồm các hình thức huy động, cho vay không được cấp phép và không chịu giám sát như vay mượn người thân, cho vay cá nhân, cầm đồ không phép.",
+      "Mỗi khu vực có ưu điểm và hạn chế riêng. Khu vực chính thức an toàn, minh bạch, người dùng được pháp luật bảo vệ, có khả năng cung cấp vốn lớn, dài hạn với lãi suất hợp lý; nhưng thủ tục phức tạp, đòi hỏi tài sản bảo đảm và hồ sơ tài chính, nên người nghèo, hộ nông thôn và doanh nghiệp siêu nhỏ khó tiếp cận. Khu vực bán chính thức lấp một phần khoảng trống này: cho vay ưu đãi, món nhỏ, không cần thế chấp; hạn chế là quy mô nhỏ, phụ thuộc ngân sách và trợ cấp, tính bền vững tài chính chưa cao. Khu vực phi chính thức như [[họ, hụi]] có ưu điểm nổi bật là [[linh hoạt]], nhanh chóng, đáp ứng nhu cầu tức thì; nhưng lãi suất thường cao, dễ vỡ hụi, lừa đảo, người tham gia không được bảo vệ, còn Nhà nước khó kiểm soát dòng tiền.",
+      "Tài chính phi chính thức không thể loại bỏ hoàn toàn vì nó đáp ứng nhu cầu mà kênh chính thức chưa phục vụ được. Nhiều hộ gia đình cần những khoản vay nhỏ, đột xuất cho ốm đau, mùa vụ, việc hiếu hỷ, trong khi ngân hàng cần thời gian thẩm định và yêu cầu [[tài sản thế chấp]]. Chi phí thông tin để ngân hàng cho vay món nhỏ ở vùng sâu là rất lớn, còn người cho vay phi chính thức dựa vào [[vốn xã hội]] và quan hệ cộng đồng nên biết rõ người vay, áp lực xã hội thay cho tài sản bảo đảm. Thói quen, văn hóa và tâm lý ngại thủ tục cũng khiến các hình thức như họ, hụi tồn tại lâu đời. Nếu cấm đoán cứng nhắc, hoạt động này sẽ chuyển sang dạng ngầm, rủi ro hơn. Vì vậy, slide Chương 3 kết luận cần phát triển cả hai kênh và phối hợp giữa Nhà nước, tổ chức tài chính và cộng đồng.",
+      "Giải pháp phù hợp là quản lý thay vì xóa bỏ. Về pháp lý, Bộ luật Dân sự 2015 giới hạn lãi suất cho vay giữa các bên không quá 20%/năm; [[Nghị định 19/2019]] quy định về họ, hụi, biêu, phường, giúp các bên có căn cứ giải quyết tranh chấp; Bộ luật Hình sự xử lý hành vi cho vay lãi nặng. Cần kiên quyết trấn áp [[tín dụng đen]] và các ứng dụng cho vay trái phép. Về phát triển kênh thay thế, cần mở rộng mạng lưới Ngân hàng Chính sách xã hội, quỹ tín dụng nhân dân, tài chính vi mô; đơn giản hóa thủ tục vay vốn; thúc đẩy [[tài chính toàn diện]] qua fintech, ngân hàng số, mobile money để người dân vùng sâu tiếp cận dịch vụ chính thức với chi phí thấp. Đồng thời, cần tăng cường giáo dục tài chính."
+    ],
+    "sources": ["Slide Chương 3 (kênh tài chính chính thức và phi chính thức)", "Bộ luật Dân sự 2015 (Điều 468)", "Nghị định 19/2019/NĐ-CP về họ, hụi, biêu, phường"]
+  },
+  {
+    "id": "essay-13", "number": 13, "chapter": 3, "type": "ly-thuyet",
+    "tags": ["nguồn lực tài chính trong nước", "tiết kiệm", "ngân sách nhà nước"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích các nguồn lực tài chính trong nước phục vụ phát triển. Đề xuất giải pháp huy động và sử dụng có hiệu quả ở Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, cơ sở lý thuyết", "bullets": ["S = I; S = (Y − T − C) + (T − G) (slide Chương 3)", "Tiết kiệm tư nhân + tiết kiệm chính phủ", "Nguồn trong nước quyết định; vốn nước ngoài bổ sung"] },
+      { "point": 2, "title": "Các nguồn chủ yếu", "bullets": ["Tài chính công: NSNN (thuế), trái phiếu Chính phủ", "Doanh nghiệp: lợi nhuận giữ lại, khấu hao, cổ phần hóa", "Hộ gia đình: tỷ lệ người có tiết kiệm 70% (Nielsen, 2018)", "Định chế tài chính, thị trường vốn"] },
+      { "point": 3, "title": "Thực trạng Việt Nam", "bullets": ["Tiết kiệm/GDP: ~41% (2013) → ~36% (2018) → ~29% (2023)", "Giữ tiền mặt, vàng; hệ thống dựa vào ngân hàng", "Đầu tư công kém hiệu quả, giải ngân chậm", "Nghị định 210/2013: đến 7/2017 mới 285 tỷ đồng cho 64 dự án"] },
+      { "point": 4, "title": "Giải pháp", "bullets": ["Mở rộng cơ sở thuế, chống thất thu, cơ cấu chi, hiệu quả đầu tư công", "Lãi suất thực dương, sản phẩm tiết kiệm đa dạng", "Thị trường vốn, quỹ, bảo hiểm; cổ phần hóa; PPP; tài chính toàn diện"] }
+    ],
+    "keywords": [
+      { "term": "S = I", "aliases": ["s=i", "tiết kiệm bằng đầu tư", "đồng nhất thức"], "point": 1 },
+      { "term": "tiết kiệm tư nhân", "aliases": ["tiết kiệm hộ gia đình"], "point": 1 },
+      { "term": "tiết kiệm chính phủ", "aliases": ["t − g", "t - g"], "point": 1 },
+      { "term": "ngân sách nhà nước", "aliases": ["nsnn"], "point": 2 },
+      { "term": "lợi nhuận giữ lại", "aliases": ["tích lũy nội bộ", "quỹ khấu hao"], "point": 2 },
+      { "term": "thị trường vốn", "aliases": ["thị trường chứng khoán"], "point": 2 },
+      { "term": "tỷ lệ tiết kiệm/GDP", "aliases": ["tiết kiệm/gdp"], "point": 3 },
+      { "term": "tiền mặt", "aliases": ["giữ vàng"], "point": 3 },
+      { "term": "đầu tư công", "aliases": ["hiệu quả đầu tư"], "point": 3 },
+      { "term": "cơ sở thuế", "aliases": ["chống thất thu", "chống chuyển giá"], "point": 4 },
+      { "term": "lãi suất thực dương", "aliases": ["lãi suất hợp lý"], "point": 4 },
+      { "term": "PPP", "aliases": ["hợp tác công tư"], "point": 4 }
+    ],
+    "mnemonics": ["Bốn nguồn “CÔNG – DOANH – DÂN – THỊ”: tài chính công, doanh nghiệp, dân cư, thị trường và định chế tài chính.", "S = (Y − T − C) + (T − G): phần đầu là tư nhân để dành, phần sau là Nhà nước để dành."],
+    "answer": [
+      "Nguồn lực tài chính trong nước là toàn bộ các nguồn vốn được tạo ra và huy động từ bên trong nền kinh tế để phục vụ đầu tư phát triển. Cơ sở lý thuyết là đồng nhất thức hạch toán thu nhập quốc dân [[S = I]], với S = (Y − T − C) + (T − G) (slide Chương 3): mỗi đồng đầu tư xét đến cùng đều xuất phát từ một đồng tiết kiệm. Tổng tiết kiệm gồm [[tiết kiệm tư nhân]] của hộ gia đình và doanh nghiệp, cộng với [[tiết kiệm chính phủ]] là phần thu ngân sách vượt chi tiêu của Chính phủ. So với vốn nước ngoài, nguồn trong nước có vai trò quyết định, ổn định hơn, không tạo nghĩa vụ nợ ngoại tệ và giúp quốc gia chủ động lựa chọn chiến lược phát triển; vốn nước ngoài chỉ nên là nguồn bổ sung.",
+      "Các nguồn chủ yếu gồm: thứ nhất, tài chính công, trong đó [[ngân sách nhà nước]] với nguồn thu chủ yếu từ thuế được dùng cho chi đầu tư phát triển hạ tầng, giáo dục, y tế, cùng với vay nợ trong nước qua trái phiếu Chính phủ. Thứ hai, nguồn của doanh nghiệp, gồm [[lợi nhuận giữ lại]], quỹ khấu hao và vốn góp của chủ sở hữu; với doanh nghiệp nhà nước, cổ phần hóa giúp huy động thêm vốn xã hội. Thứ ba, tiết kiệm hộ gia đình, nguồn lớn và bền vững nếu được dẫn vào hệ thống tài chính; người Việt có thói quen tiết kiệm cao, tỷ lệ người có tiết kiệm khoảng 70%, đứng thứ hai thế giới (Nielsen, 2018, slide Chương 3). Thứ tư, các định chế tài chính và [[thị trường vốn]] trong nước như ngân hàng, bảo hiểm, quỹ đầu tư, trái phiếu, cổ phiếu, đóng vai trò chuyển tiết kiệm thành đầu tư.",
+      "Thực tiễn Việt Nam cho thấy nhiều hạn chế trong huy động và sử dụng. Trước hết, [[tỷ lệ tiết kiệm/GDP]] có xu hướng giảm, từ khoảng 41% năm 2013 xuống khoảng 36% năm 2018 và khoảng 29% năm 2023 (slide Chương 3, số liệu GSO). Một phần đáng kể tiết kiệm được giữ dưới dạng [[tiền mặt]], vàng, bất động sản thay vì gửi vào hệ thống tài chính, làm khoảng cách giữa tiết kiệm và đầu tư lớn. Hệ thống tài chính có quy mô nhỏ, dựa nhiều vào ngân hàng nên thiếu vốn dài hạn. Hiệu quả [[đầu tư công]] còn hạn chế, giải ngân chậm, dàn trải. Một số chính sách khuyến khích đầu tư tư nhân chưa phát huy tác dụng: theo Nghị định 210/2013/NĐ-CP, đến tháng 7/2017 ngân sách trung ương mới hỗ trợ 285 tỷ đồng cho 64 dự án nông nghiệp, nông thôn (slide Chương 3).",
+      "Để huy động và sử dụng hiệu quả, về tài chính công cần mở rộng [[cơ sở thuế]], chống thất thu và chuyển giá thay vì tăng thuế suất; cơ cấu lại chi ngân sách theo hướng giảm chi thường xuyên, nâng hiệu quả đầu tư công và quản lý nợ công an toàn. Về khu vực tư nhân, cần duy trì [[lãi suất thực dương]] và ổn định vĩ mô để khuyến khích gửi tiết kiệm; đa dạng hóa sản phẩm như tiết kiệm hưu trí, tiết kiệm nhà ở (slide Chương 3); phát triển thị trường chứng khoán, trái phiếu, quỹ đầu tư, bảo hiểm để chuyển tiết kiệm thành vốn dài hạn; tiếp tục cổ phần hóa và cải thiện môi trường kinh doanh. Đồng thời, mở rộng hình thức hợp tác công tư ([[PPP]]) cho hạ tầng và thúc đẩy tài chính toàn diện để kéo nguồn tiền nhàn rỗi trong dân vào kênh chính thức."
+    ],
+    "sources": ["Slide Chương 3 (S = I; thực trạng tiết kiệm; case Nghị định 210/2013; đặc điểm hệ thống tài chính Việt Nam)", "Nielsen (2018), dẫn trong slide Chương 3"]
+  },
+  {
+    "id": "essay-14", "number": 14, "chapter": 4, "type": "ly-thuyet",
+    "tags": ["OLI", "FDI", "Samsung"],
+    "difficulty": 2, "needsReview": true,
+    "reviewNote": "Năm cấp phép các nhà máy Samsung tại Bắc Ninh (2008) và Thái Nguyên (2013) cần đối chiếu nguồn chính thức.",
+    "question": "Trình bày nội dung mô hình chiết trung OLI của Dunning về đầu tư trực tiếp nước ngoài. Vận dụng mô hình để giải thích vì sao Việt Nam thu hút được các tập đoàn đa quốc gia như Samsung.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm, cơ sở lý thuyết", "bullets": ["Dunning: mô hình chiết trung (eclectic paradigm) OLI", "O – sở hữu, L – địa điểm, I – nội bộ hóa", "Đủ cả ba lợi thế → chọn FDI; thiếu L → xuất khẩu; thiếu I → cấp phép"] },
+      { "point": 2, "title": "Phân tích cơ chế từng lợi thế", "bullets": ["O: công nghệ, bằng sáng chế, thương hiệu, quản trị", "L: lao động, thị trường, vị trí, hạ tầng, ưu đãi, ổn định", "I: chi phí giao dịch cao, bảo vệ bí quyết → tự làm qua công ty con"] },
+      { "point": 3, "title": "Vận dụng: Samsung tại Việt Nam", "bullets": ["O: công nghệ điện tử, thương hiệu toàn cầu", "L: lao động trẻ, chi phí cạnh tranh, ưu đãi, FTA (CPTPP, EVFTA)", "I: nhà máy 100% vốn, tích hợp chuỗi giá trị toàn cầu"] },
+      { "point": 4, "title": "Nhận xét, giải pháp", "bullets": ["Việt Nam chỉ tác động được vào L", "Lợi thế lao động rẻ đang giảm; rủi ro bẫy lắp ráp", "Nâng chất lượng nhân lực, công nghiệp hỗ trợ, tăng lan tỏa công nghệ"] }
+    ],
+    "keywords": [
+      { "term": "Dunning", "aliases": [], "point": 1 },
+      { "term": "chiết trung", "aliases": ["eclectic", "oli"], "point": 1 },
+      { "term": "lợi thế sở hữu", "aliases": ["ownership"], "point": 1 },
+      { "term": "lợi thế địa điểm", "aliases": ["location", "lợi thế vị trí"], "point": 1 },
+      { "term": "lợi thế nội bộ hóa", "aliases": ["nội bộ hóa", "nội bộ hoá", "internalization", "internalisation"], "point": 1 },
+      { "term": "bằng sáng chế", "aliases": ["thương hiệu"], "point": 2 },
+      { "term": "chi phí giao dịch", "aliases": [], "point": 2 },
+      { "term": "Samsung", "aliases": [], "point": 3 },
+      { "term": "chuỗi giá trị toàn cầu", "aliases": ["chuỗi cung ứng toàn cầu", "fdi theo chiều dọc"], "point": 3 },
+      { "term": "hiệp định thương mại tự do", "aliases": ["fta", "cptpp", "evfta"], "point": 3 },
+      { "term": "lan tỏa công nghệ", "aliases": ["lan toả công nghệ", "chuyển giao công nghệ"], "point": 4 },
+      { "term": "công nghiệp hỗ trợ", "aliases": ["nhà cung ứng nội địa", "công nghiệp phụ trợ"], "point": 4 }
+    ],
+    "mnemonics": ["OLI = Sở hữu – Địa điểm – Nội bộ hóa: \"Có gì (O) – Đặt ở đâu (L) – Tự làm hay thuê (I)\".", "Thiếu L → xuất khẩu; thiếu I → bán giấy phép; đủ cả O, L, I → FDI."],
+    "answer": [
+      "Mô hình chiết trung (eclectic paradigm) do John [[Dunning]] đề xuất năm 1977 và hoàn thiện trong các nghiên cứu sau đó là khung lý thuyết tổng hợp, hay [[chiết trung]], nhiều lý thuyết trước đó để giải thích vì sao doanh nghiệp đầu tư trực tiếp ra nước ngoài. Theo Dunning, một doanh nghiệp chỉ chọn hình thức FDI khi hội tụ đồng thời ba nhóm lợi thế: [[lợi thế sở hữu]] (Ownership – O), [[lợi thế địa điểm]] (Location – L) và [[lợi thế nội bộ hóa]] (Internalization – I). Nếu chỉ có lợi thế sở hữu, doanh nghiệp sẽ bán giấy phép công nghệ; nếu có O và I nhưng nước ngoài không có lợi thế địa điểm, doanh nghiệp sẽ sản xuất trong nước rồi xuất khẩu; chỉ khi đủ cả ba, FDI mới là lựa chọn tối ưu.",
+      "Về cơ chế, lợi thế sở hữu là các tài sản riêng có của doanh nghiệp như công nghệ, [[bằng sáng chế]], thương hiệu, kỹ năng quản trị và quy mô vốn. Những tài sản này giúp doanh nghiệp bù đắp bất lợi của \"người ngoài\" khi kinh doanh ở thị trường xa lạ. Lợi thế địa điểm thuộc về nước tiếp nhận: lao động dồi dào với chi phí hợp lý, tài nguyên, quy mô thị trường, vị trí địa lý, hạ tầng, chính sách ưu đãi và sự ổn định chính trị – kinh tế. Lợi thế nội bộ hóa xuất hiện khi khai thác lợi thế sở hữu qua thị trường có [[chi phí giao dịch]] cao, dễ lộ bí quyết hoặc khó kiểm soát chất lượng, nên doanh nghiệp tự sản xuất qua công ty con thay vì cấp phép cho đối tác độc lập.",
+      "Trường hợp [[Samsung]] tại Việt Nam minh họa rõ ba lợi thế. Về O, Samsung sở hữu công nghệ điện tử, chip, thương hiệu toàn cầu và năng lực quản lý chuỗi cung ứng hàng đầu. Về L, Việt Nam có lực lượng lao động trẻ, dồi dào, chi phí cạnh tranh, chính trị ổn định, vị trí thuận lợi trong khu vực Đông Á, chính sách ưu đãi thuế và đất đai cho dự án công nghệ cao quy mô lớn, cùng mạng lưới [[hiệp định thương mại tự do]] như CPTPP và EVFTA giúp hàng xuất khẩu tiếp cận nhiều thị trường. Về I, Samsung tự đầu tư các nhà máy thuộc sở hữu của mình tại Bắc Ninh (cấp phép năm 2008) và Thái Nguyên (năm 2013) [CẦN KIỂM TRA] thay vì thuê gia công, nhằm giữ bí quyết, kiểm soát chất lượng và gắn các nhà máy vào [[chuỗi giá trị toàn cầu]] của tập đoàn, đây là dạng FDI theo chiều dọc.",
+      "Từ mô hình có thể rút ra rằng nước tiếp nhận chỉ tác động được vào lợi thế địa điểm. Lợi thế lao động giá rẻ của Việt Nam đang giảm dần, trong khi nguy cơ \"bẫy lắp ráp\" vẫn hiện hữu khi tỷ lệ nội địa hóa còn thấp và doanh nghiệp trong nước khó tham gia chuỗi cung ứng. Vì vậy, cần chuyển sang lợi thế địa điểm dựa trên chất lượng: nâng cao kỹ năng nhân lực, phát triển [[công nghiệp hỗ trợ]], hoàn thiện hạ tầng và thể chế, minh bạch hóa chính sách. Đồng thời, cần tăng cường liên kết giữa doanh nghiệp FDI với doanh nghiệp nhỏ và vừa trong nước, như slide Chương 4 đề xuất, để thúc đẩy [[lan tỏa công nghệ]], qua đó FDI đóng góp bền vững hơn cho tăng trưởng."
+    ],
+    "sources": ["Dunning – mô hình chiết trung OLI (1977, 1988)", "Slide Chương 4 (FDI, kết nối FDI – SMEs)"]
+  },
+  {
+    "id": "essay-15", "number": 15, "chapter": 6, "type": "ly-thuyet",
+    "tags": ["nợ nước ngoài", "kiều hối", "bền vững nợ", "ổn định vĩ mô"],
+    "difficulty": 2, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích vai trò và rủi ro của nợ nước ngoài và kiều hối trong tài chính phát triển. Đề xuất biện pháp nâng cao hiệu quả và bảo đảm ổn định vĩ mô.",
+    "outline": [
+      { "point": 1, "title": "Khái niệm", "bullets": ["Nợ nước ngoài (IMF, 2003); phân loại theo thời hạn, chủ thể, loại hình (slide Chương 6)", "Ở Việt Nam: nợ Chính phủ + nợ được Chính phủ bảo lãnh = nợ công", "Kiều hối: chuyển giao vãng lai tư nhân, không phải hoàn trả"] },
+      { "point": 2, "title": "Vai trò", "bullets": ["Nợ: lấp hai lỗ hổng, công nghệ, ổn định tiêu dùng, bù đắp cán cân thanh toán", "Kiều hối: thu nhập hộ, giảm nghèo, giáo dục, y tế", "Kiều hối bổ sung ngoại tệ, chống chu kỳ"] },
+      { "point": 3, "title": "Rủi ro", "bullets": ["Nợ: gánh nặng trả nợ, rủi ro tỷ giá, nợ ngắn hạn", "Khủng hoảng nợ: Mexico 1982, châu Á 1997–1998, Hy Lạp 2009–2010 (slide)", "Kiều hối: phụ thuộc, bệnh Hà Lan, tiêu dùng – đầu cơ, kênh phi chính thức"] },
+      { "point": 4, "title": "Biện pháp", "bullets": ["Chỉ tiêu an toàn nợ; chiến lược nợ dài hạn, chương trình trung hạn, kế hoạch hằng năm", "Ưu tiên vay ưu đãi, dài hạn, đa dạng đồng tiền", "Giảm chi phí chuyển kiều hối (SDG 10.c), sản phẩm tiết kiệm – đầu tư", "Tỷ giá linh hoạt, dự trữ ngoại hối, phối hợp chính sách"] }
+    ],
+    "keywords": [
+      { "term": "nợ nước ngoài", "aliases": ["vay nước ngoài"], "point": 1 },
+      { "term": "kiều hối", "aliases": ["chuyển giao tư nhân"], "point": 1 },
+      { "term": "hai lỗ hổng", "aliases": ["hai khoảng cách"], "point": 2 },
+      { "term": "bù đắp cán cân thanh toán", "aliases": ["cán cân thanh toán"], "point": 2 },
+      { "term": "giảm nghèo", "aliases": ["xóa đói giảm nghèo"], "point": 2 },
+      { "term": "chống chu kỳ", "aliases": ["nguồn vốn ổn định"], "point": 2 },
+      { "term": "rủi ro tỷ giá", "aliases": ["tỷ giá"], "point": 3 },
+      { "term": "khủng hoảng nợ", "aliases": ["vỡ nợ"], "point": 3 },
+      { "term": "bệnh Hà Lan", "aliases": ["lên giá thực"], "point": 3 },
+      { "term": "ngưỡng an toàn", "aliases": ["chỉ tiêu an toàn", "bền vững nợ"], "point": 4 },
+      { "term": "chi phí chuyển tiền", "aliases": ["phí chuyển tiền"], "point": 4 },
+      { "term": "dự trữ ngoại hối", "aliases": ["dự trữ ngoại tệ"], "point": 4 }
+    ],
+    "mnemonics": ["Nợ “phải TRẢ”, kiều hối “được CHO”: cùng mang ngoại tệ về nhưng chỉ nợ tạo nghĩa vụ hoàn trả.", "Vai trò của nợ “ĐẦU – CÔNG – TIÊU – CÁN”: đầu tư, công nghệ, ổn định tiêu dùng, bù cán cân thanh toán (slide Chương 6)."],
+    "answer": [
+      "Theo IMF (2003), [[nợ nước ngoài]] tại một thời điểm là số dư các khoản nợ thực tế, không bao gồm nghĩa vụ dự phòng, mà người cư trú của một quốc gia phải trả gốc và/hoặc lãi cho người không cư trú (slide Chương 6). Nợ được phân loại theo thời hạn (ngắn hạn, dài hạn), theo chủ thể vay (nợ Chính phủ, nợ được Chính phủ bảo lãnh, nợ không được bảo lãnh; ở Việt Nam hai loại đầu gọi chung là nợ công) và theo loại hình (vay ODA, vay thương mại). Còn [[kiều hối]] là khoản tiền người lao động, người di cư ở nước ngoài gửi về cho gia đình; trong cán cân thanh toán, đây là chuyển giao vãng lai của tư nhân, không tạo nghĩa vụ hoàn trả. Hai nguồn này đều bổ sung ngoại tệ nhưng bản chất khác nhau: một bên là nợ phải trả, một bên là thu nhập.",
+      "Theo mô hình [[hai lỗ hổng]] của Chenery & Strout, nợ nước ngoài cho phép nước đang phát triển đầu tư nhiều hơn khả năng tiết kiệm và nhập khẩu nhiều hơn khả năng xuất khẩu, tạo đà cho các ngành mũi nhọn. Nợ nước ngoài còn góp phần chuyển giao công nghệ, máy móc hiện đại và kỹ năng quản lý, ổn định tiêu dùng khi có cú sốc như thiên tai, và [[bù đắp cán cân thanh toán]] khi thương mại biến động bất lợi (slide Chương 6). Kiều hối trực tiếp tăng thu nhập hộ gia đình, góp phần [[giảm nghèo]], tài trợ cho giáo dục, y tế và kinh doanh nhỏ. Đối với nền kinh tế, kiều hối bổ sung ngoại tệ, cải thiện dự trữ và là dòng vốn [[chống chu kỳ]]: khi kinh tế trong nước gặp khó khăn, người lao động ở nước ngoài thường gửi về nhiều hơn. Việt Nam thuộc nhóm nước nhận kiều hối lớn trên thế giới.",
+      "Mặt khác, cả hai nguồn đều có rủi ro. Vay nợ quá mức, nhất là nợ ngắn hạn, lãi suất thả nổi và bằng ngoại tệ, tạo gánh nặng trả nợ và [[rủi ro tỷ giá]]: khi nội tệ mất giá, nghĩa vụ trả nợ tính bằng nội tệ tăng mạnh. Nếu vốn vay bị dùng kém hiệu quả, nợ vượt khả năng trả sẽ dẫn đến [[khủng hoảng nợ]], như ở Mỹ Latinh từ Mexico năm 1982, châu Á năm 1997–1998 và châu Âu từ Hy Lạp năm 2009–2010 (slide Chương 6). Với kiều hối, hộ nhận có thể phụ thuộc, giảm động lực lao động; dòng ngoại tệ lớn làm nội tệ lên giá thực, giảm sức cạnh tranh xuất khẩu, giống [[bệnh Hà Lan]]; tiền có thể chảy vào tiêu dùng, đầu cơ bất động sản, hoặc đi qua kênh phi chính thức khó giám sát.",
+      "Để nâng cao hiệu quả và bảo đảm ổn định vĩ mô, với nợ nước ngoài cần giám sát các chỉ tiêu trong [[ngưỡng an toàn]] như nợ/GDP, nghĩa vụ trả nợ/xuất khẩu, dự trữ ngoại hối/nợ ngắn hạn; xây dựng chiến lược nợ dài hạn, chương trình quản lý nợ trung hạn và kế hoạch vay, trả nợ hằng năm (slide Chương 6); ưu tiên vốn vay ưu đãi, dài hạn, đa dạng hóa đồng tiền vay và chỉ dùng vốn vay cho dự án có khả năng hoàn vốn. Với kiều hối, cần giảm [[chi phí chuyển tiền]] qua kênh chính thức, phù hợp mục tiêu SDG 10.c đưa chi phí xuống dưới 3%; phát triển sản phẩm tiết kiệm, đầu tư cho hộ nhận và kiều bào. Ở cấp vĩ mô, cần điều hành tỷ giá linh hoạt, tích lũy [[dự trữ ngoại hối]] đủ lớn và phối hợp chính sách tiền tệ – tài khóa để hấp thụ các dòng ngoại tệ mà không gây lạm phát."
+    ],
+    "sources": ["Slide Chương 6 (khái niệm, phân loại, vai trò nợ nước ngoài; tiêu chí khả năng trả nợ; khủng hoảng nợ; công cụ quản lý nợ)", "IMF (2003), External Debt Statistics: Guide for Compilers and Users", "IMF BPM6 (personal transfers)", "Liên Hợp Quốc, SDG 10.c"]
+  },
+  {
+    "id": "essay-16", "number": 16, "chapter": 1, "type": "ly-thuyet",
+    "tags": ["phát triển tài chính", "tăng trưởng kinh tế", "Nurkse", "vòng luẩn quẩn nghèo đói"],
+    "difficulty": 3, "needsReview": false, "reviewNote": "",
+    "question": "Phân tích mối quan hệ giữa phát triển hệ thống tài chính và tăng trưởng kinh tế ở các nước đang phát triển. Vận dụng vòng luẩn quẩn nghèo đói của Nurkse và liên hệ Việt Nam.",
+    "outline": [
+      { "point": 1, "title": "Cơ sở lý thuyết", "bullets": ["Schumpeter (1911); Goldsmith (1969); McKinnon & Shaw (1973); King & Levine (1993)", "Patrick (1966): tài chính dẫn dắt (supply-leading) vs theo sau (demand-following)", "Slide Chương 1 nêu cả hai chiều"] },
+      { "point": 2, "title": "Cơ chế, giới hạn", "bullets": ["Kênh tích lũy vốn và kênh năng suất", "Tài chính tăng hiệu suất, không chỉ khối lượng đầu vào (slide Chương 1)", "Thận trọng tăng trưởng tín dụng, rủi ro kỳ hạn, thông tin bất đối xứng"] },
+      { "point": 3, "title": "Vận dụng Nurkse", "bullets": ["Thu nhập thấp → tiết kiệm thấp → đầu tư thấp → năng suất thấp → thu nhập thấp", "Tài chính phá vòng ở khâu tiết kiệm – đầu tư", "Kết nối vốn nước ngoài; đầu tư đồng loạt phá vòng phía cầu"] },
+      { "point": 4, "title": "Liên hệ Việt Nam", "bullets": ["Trước 1988: 2 ngân hàng, 1 công ty bảo hiểm → cuối 2015: 92 NHTM, 160 tổ chức KDCK, 58 DN bảo hiểm (slide Chương 3)", "Dựa vào ngân hàng; tín dụng nóng cuối thập niên 2000 → lạm phát, nợ xấu", "Thị trường vốn, chất lượng phân bổ, tài chính toàn diện, giám sát"] }
+    ],
+    "keywords": [
+      { "term": "Schumpeter", "aliases": [], "point": 1 },
+      { "term": "dẫn dắt", "aliases": ["supply-leading", "đi trước"], "point": 1 },
+      { "term": "theo sau", "aliases": ["demand-following", "đi sau"], "point": 1 },
+      { "term": "tích lũy vốn", "aliases": ["tích luỹ vốn"], "point": 2 },
+      { "term": "năng suất", "aliases": ["hiệu suất"], "point": 2 },
+      { "term": "tăng trưởng tín dụng", "aliases": ["mở rộng tín dụng", "tín dụng tăng nóng"], "point": 2 },
+      { "term": "Nurkse", "aliases": [], "point": 3 },
+      { "term": "vòng luẩn quẩn nghèo đói", "aliases": ["vòng luẩn quẩn"], "point": 3 },
+      { "term": "tiết kiệm thấp", "aliases": ["đầu tư thấp"], "point": 3 },
+      { "term": "Đổi mới", "aliases": ["đổi mới 1986"], "point": 4 },
+      { "term": "dựa vào ngân hàng", "aliases": ["phụ thuộc ngân hàng"], "point": 4 },
+      { "term": "nợ xấu", "aliases": [], "point": 4 }
+    ],
+    "mnemonics": ["Hai chiều của Patrick: “tài chính kéo” (dẫn dắt, đi trước) và “kinh tế kéo” (theo sau).", "Vòng Nurkse “THU – TIẾT – ĐẦU – NĂNG – THU”; tài chính cắt vào khâu TIẾT → ĐẦU."],
+    "answer": [
+      "Mối quan hệ giữa phát triển tài chính và tăng trưởng kinh tế là chủ đề tranh luận lâu dài. [[Schumpeter]] (1911) cho rằng ngân hàng, bằng việc cấp tín dụng cho doanh nhân đổi mới, là động lực của phát triển. Goldsmith (1969) chỉ ra quy mô hệ thống tài chính tăng cùng trình độ phát triển; McKinnon & Shaw (1973) chứng minh kiềm chế tài chính kìm hãm tăng trưởng; King & Levine (1993) cho thấy mức phát triển tài chính ban đầu dự báo được tăng trưởng sau đó. Patrick (1966) phân biệt hai chiều quan hệ: tài chính [[dẫn dắt]] (supply-leading), tức hệ thống tài chính đi trước tạo vốn cho tăng trưởng, và tài chính [[theo sau]] (demand-following), tức kinh tế tăng trưởng làm phát sinh nhu cầu dịch vụ tài chính. Slide Chương 1 cũng nêu cả hai khả năng; ở nước đang phát triển giai đoạn đầu, chiều dẫn dắt thường quan trọng hơn.",
+      "Về cơ chế, hệ thống tài chính phát triển thúc đẩy tăng trưởng qua hai kênh. Kênh thứ nhất là [[tích lũy vốn]]: huy động tiết kiệm nhỏ lẻ, chuyển thành vốn đầu tư dài hạn. Kênh thứ hai là [[năng suất]]: thẩm định và phân bổ vốn tới dự án hiệu quả, chia sẻ rủi ro để doanh nghiệp dám đổi mới công nghệ, giám sát quản trị và giảm chi phí giao dịch; slide Chương 1 nhấn mạnh tài chính hỗ trợ tăng trưởng bằng cách tăng hiệu suất chứ không nhất thiết tăng khối lượng đầu vào. Tuy nhiên, quan hệ này không tuyến tính. Slide cũng lưu ý phải thận trọng với [[tăng trưởng tín dụng]] quá nhanh, việc chuyển tiết kiệm ngắn hạn sang dài hạn làm tăng rủi ro hệ thống, thông tin bất đối xứng và khó khăn khi giám sát ngân hàng.",
+      "Lý thuyết [[vòng luẩn quẩn nghèo đói]] của [[Nurkse]] (1953) giải thích vì sao tài chính đặc biệt quan trọng với nước đang phát triển: thu nhập thấp dẫn tới [[tiết kiệm thấp]], đầu tư thấp, năng suất thấp và lại thu nhập thấp. Hệ thống tài chính có thể phá vòng lặp ở khâu tiết kiệm – đầu tư. Bằng cách gom những khoản tiết kiệm nhỏ của hàng triệu hộ gia đình, kể cả qua tài chính vi mô và tín dụng chính sách, tài chính tạo ra nguồn vốn đủ lớn cho đầu tư; nhờ phân bổ vốn vào giáo dục, công nghệ, tư liệu sản xuất, năng suất và thu nhập tăng, từ đó tiết kiệm tăng tiếp. Khi tiết kiệm trong nước chưa đủ, hệ thống tài chính kết nối với vốn nước ngoài như FDI, ODA để bổ sung. Nurkse cũng nhấn mạnh cần đầu tư đồng loạt vào nhiều ngành để mở rộng thị trường, phá cả vòng luẩn quẩn phía cầu.",
+      "Ở Việt Nam, từ [[Đổi mới]], hệ thống tài chính phát triển nhanh: trước năm 1988 chỉ có 2 ngân hàng và 1 công ty bảo hiểm, đến cuối năm 2015 đã có 92 ngân hàng thương mại (kể cả chi nhánh ngân hàng nước ngoài), 160 tổ chức kinh doanh chứng khoán và 58 doanh nghiệp bảo hiểm (slide Chương 3). Sự phát triển này gắn với giai đoạn tăng trưởng cao, phù hợp với vai trò dẫn dắt của tài chính. Tuy nhiên, hệ thống vẫn [[dựa vào ngân hàng]], thị trường vốn chưa sâu; giai đoạn tín dụng tăng nóng cuối thập niên 2000 kéo theo lạm phát cao và [[nợ xấu]], cho thấy mặt trái của mở rộng tài chính thiếu kiểm soát; tỷ lệ tiết kiệm/GDP lại đang giảm. Vì vậy, cần phát triển đồng bộ thị trường vốn, nâng chất lượng phân bổ vốn, mở rộng tài chính toàn diện cho người nghèo và tăng cường giám sát an toàn."
+    ],
+    "sources": ["Schumpeter (1911); Goldsmith (1969); Patrick (1966); McKinnon & Shaw (1973); King & Levine (1993)", "Nurkse (1953), Problems of Capital Formation in Underdeveloped Countries", "Slide Chương 1 (tác động của tài chính với phát triển)", "Slide Chương 3 (hệ thống tài chính Việt Nam phát triển nhanh)"]
+  }
+]

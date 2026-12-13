@@ -1,0 +1,12 @@
+{
+  "course": "INE2016 – Tài chính cho phát triển",
+  "chapters": [
+    { "id": 1, "short": "Ch.1", "name": "Vai trò của tài chính đối với phát triển" },
+    { "id": 2, "short": "Ch.2", "name": "Hệ thống tài chính, kiềm chế và tự do hóa tài chính" },
+    { "id": 3, "short": "Ch.3", "name": "Nguồn lực tài chính trong nước" },
+    { "id": 4, "short": "Ch.4", "name": "FDI, FPI và dòng vốn quốc tế" },
+    { "id": 5, "short": "Ch.5", "name": "ODA" },
+    { "id": 6, "short": "Ch.6", "name": "Nợ nước ngoài và kiều hối" },
+    { "id": 7, "short": "Ch.7", "name": "Tài chính xanh, khí hậu, tài chính kết hợp, fintech" }
+  ]
+}
