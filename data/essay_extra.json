@@ -1,0 +1,420 @@
+[
+  {
+    "id": "essay-01",
+    "caseStudy": {
+      "title": "Formosa Hà Tĩnh (2016): mặt trái của FDI",
+      "place": "Việt Nam · 2016",
+      "point": 3,
+      "paragraph": "Dự án Khu liên hợp gang thép Formosa tại Khu kinh tế Vũng Áng (Hà Tĩnh) là một trong những dự án FDI lớn nhất Việt Nam, mang lại vốn, việc làm và năng lực sản xuất thép. Tuy nhiên, tháng 4/2016, hiện tượng cá chết hàng loạt xảy ra dọc bờ biển bốn tỉnh miền Trung (Hà Tĩnh, Quảng Bình, Quảng Trị, Thừa Thiên Huế). Tháng 6/2016, Chính phủ công bố nguyên nhân là nước thải của Formosa; doanh nghiệp nhận trách nhiệm, xin lỗi và cam kết bồi thường 500 triệu USD. Sự cố gây thiệt hại lớn cho ngư dân, du lịch và ngành hải sản của khu vực. Trường hợp này minh họa rủi ro “nơi trú ẩn ô nhiễm” của FDI khi khâu thẩm định công nghệ và giám sát môi trường lỏng lẻo: lợi ích về vốn có thể bị triệt tiêu bởi chi phí môi trường và xã hội. Từ đó Việt Nam chuyển hướng sang thu hút FDI có chọn lọc theo Nghị quyết 50-NQ/TW (2019), đặt tiêu chí công nghệ, môi trường và lan tỏa lên trước quy mô vốn.",
+      "lesson": "FDI không phải càng nhiều càng tốt: phải sàng lọc công nghệ, môi trường và giám sát sau cấp phép.",
+      "sources": ["Thông cáo của Chính phủ về nguyên nhân sự cố môi trường biển miền Trung (30/6/2016)", "Nghị quyết 50-NQ/TW ngày 20/8/2019"]
+    },
+    "simple": {
+      "oneLine": "FDI là người nước ngoài mang tiền, máy móc và cách làm sang mở nhà máy ở nước mình. Có lợi lớn, nhưng cũng có cái giá phải trả.",
+      "story": [
+        "Hình dung xóm bạn có một ông chủ ở thành phố về mở xưởng may. Cả xóm có việc làm, có lương đều. Thanh niên học được cách dùng máy may công nghiệp, xóm còn được làm đường mới vì xưởng cần xe chở hàng. Đó là mặt tích cực của FDI.",
+        "Nhưng nếu xưởng xả nước bẩn ra mương, chỉ thuê người làm việc đơn giản còn bí quyết thì giữ kín, và cuối năm “báo lỗ” để khỏi đóng góp cho xã, thì xóm chịu thiệt. Muốn được lợi mà ít bị hại, xóm phải đặt luật: chọn xưởng sạch, khuyến khích chia sẻ kỹ thuật, và kiểm tra sổ sách."
+      ],
+      "glossary": [
+        {"term": "Lan tỏa công nghệ", "like": "thợ trong xóm học được nghề từ xưởng, rồi tự mở tiệm"},
+        {"term": "Năng lực hấp thụ", "like": "thợ trong xóm có đủ trình độ để học được nghề hay không"},
+        {"term": "Gia công, lắp ráp", "like": "chỉ làm công đoạn khâu nút; thiết kế và vải đều mang từ nơi khác đến, nên làm nhiều mà lời ít"},
+        {"term": "Chuyển giá", "like": "xưởng mua vải của chính công ty mẹ với giá thật đắt để sổ sách lúc nào cũng lỗ, khỏi nộp thuế"}
+      ],
+      "remember": "Được: VỐN – VIỆC – NGHỀ. Coi chừng: BẨN – LỖ GIẢ – PHỤ THUỘC."
+    }
+  },
+  {
+    "id": "essay-02",
+    "caseStudy": {
+      "title": "Biến động thị trường trái phiếu doanh nghiệp năm 2022",
+      "place": "Việt Nam · 2022",
+      "point": 4,
+      "paragraph": "Giai đoạn 2019–2021, trái phiếu doanh nghiệp ở Việt Nam tăng trưởng nóng. Nhiều doanh nghiệp bất động sản phát hành riêng lẻ với lãi suất cao, có trường hợp trái phiếu được bán cho nhà đầu tư cá nhân ngay tại quầy ngân hàng. Tháng 4/2022, Ủy ban Chứng khoán Nhà nước hủy 9 đợt phát hành trái phiếu của Tập đoàn Tân Hoàng Minh (khoảng 10.000 tỷ đồng) do che giấu thông tin. Tháng 10/2022, sai phạm phát hành trái phiếu liên quan Tập đoàn Vạn Thịnh Phát bị khởi tố, kéo theo làn sóng rút tiền tại Ngân hàng SCB. Niềm tin sụt giảm, nhiều doanh nghiệp không thể đảo nợ, buộc Chính phủ ban hành Nghị định 08/2023/NĐ-CP cho phép giãn, hoãn nghĩa vụ trả nợ trái phiếu. Trường hợp này cho thấy khi thị trường vốn thiếu minh bạch, thiếu xếp hạng tín nhiệm và nhà đầu tư chuyên nghiệp, rủi ro lại quay về hệ thống ngân hàng. Đây chính là hạn chế của một nền tài chính dựa vào ngân hàng như Việt Nam.",
+      "lesson": "Muốn thị trường vốn chia gánh với ngân hàng thì phải minh bạch thông tin, có xếp hạng tín nhiệm và nhà đầu tư chuyên nghiệp.",
+      "sources": ["Quyết định của UBCKNN hủy các đợt chào bán trái phiếu Tân Hoàng Minh (4/2022)", "Nghị định 65/2022/NĐ-CP; Nghị định 08/2023/NĐ-CP"]
+    },
+    "simple": {
+      "oneLine": "Thị trường tiền tệ là chỗ vay mượn ngắn hạn (dưới 1 năm). Thị trường vốn là chỗ huy động tiền dài hạn (trên 1 năm), như cổ phiếu và trái phiếu.",
+      "story": [
+        "Cuối tháng nhà bạn hụt tiền điện, bạn mượn hàng xóm vài trăm nghìn, tuần sau trả. Đó là kiểu vay ngắn hạn, giống thị trường tiền tệ: ngân hàng vay nhau qua đêm, Nhà nước bán tín phiếu vài tháng.",
+        "Còn khi bạn muốn mở quán cà phê cần 500 triệu, vài năm mới hoàn vốn, bạn rủ bạn bè góp vốn chia lời (giống cổ phiếu) hoặc vay dài hạn và hứa trả lãi mỗi năm (giống trái phiếu). Đó là thị trường vốn.",
+        "Ở Việt Nam, đa số người dân gửi tiền vào ngân hàng, rồi ngân hàng đem tiền đó cho doanh nghiệp vay, kể cả vay xây nhà máy 10 năm. Giống như bạn cầm tiền người khác gửi giữ 6 tháng để cho vay 10 năm: chỉ cần nhiều người đòi lại cùng lúc là căng thẳng. Vì vậy cần thị trường chứng khoán phát triển để chia gánh cho ngân hàng."
+      ],
+      "glossary": [
+        {"term": "Tài chính gián tiếp", "like": "tiền đi qua người trung gian (ngân hàng) rồi mới đến tay người vay"},
+        {"term": "Tài chính trực tiếp", "like": "doanh nghiệp bán cổ phiếu, trái phiếu thẳng cho người có tiền"},
+        {"term": "Rủi ro kỳ hạn", "like": "nhận tiền gửi ngắn mà cho vay dài, lệch thời gian"},
+        {"term": "Thanh khoản", "like": "đổi ra tiền mặt nhanh hay chậm"}
+      ],
+      "remember": "Dưới 1 năm: TIỀN TỆ, để xoay vòng. Trên 1 năm: VỐN, để xây dựng."
+    }
+  },
+  {
+    "id": "essay-03",
+    "caseStudy": {
+      "title": "Làn sóng điện mặt trời 2019–2020",
+      "place": "Việt Nam · 2017–2023",
+      "point": 3,
+      "paragraph": "Nhờ cơ chế giá mua điện ưu đãi (FIT) 9,35 US cent/kWh theo Quyết định 11/2017/QĐ-TTg, vốn tư nhân trong và ngoài nước đổ mạnh vào điện mặt trời. Chỉ trong khoảng hai năm, tổng công suất điện mặt trời, kể cả điện mặt trời mái nhà, tăng lên khoảng 16.500 MW vào cuối năm 2020 [CẦN KIỂM TRA], vượt xa quy hoạch. Tuy nhiên, các dự án tập trung ở Ninh Thuận, Bình Thuận trong khi lưới truyền tải không theo kịp, nên nhiều nhà máy phải cắt giảm công suất phát. Khi giá FIT hết hạn mà chưa có cơ chế thay thế, các dự án chuyển tiếp bị treo, nhà đầu tư và ngân hàng cho vay chịu rủi ro. Trường hợp này cho thấy chính sách khuyến khích có thể huy động vốn xanh rất nhanh. Nhưng tài chính xanh chỉ bền vững khi có quy hoạch đồng bộ, khung pháp lý ổn định và dài hạn, cùng cơ chế chia sẻ rủi ro rõ ràng.",
+      "lesson": "Ưu đãi mạnh kéo được vốn xanh nhanh, nhưng thiếu lưới điện và chính sách ổn định thì vốn xanh thành vốn “kẹt”.",
+      "sources": ["Quyết định 11/2017/QĐ-TTg; Quyết định 13/2020/QĐ-TTg về cơ chế khuyến khích điện mặt trời", "Báo cáo vận hành hệ thống điện của EVN năm 2020"]
+    },
+    "simple": {
+      "oneLine": "Tài chính xanh là tiền (khoản vay, trái phiếu, bảo hiểm…) dành riêng cho các dự án tốt cho môi trường: điện gió, điện mặt trời, xử lý rác, tiết kiệm năng lượng.",
+      "story": [
+        "Nhà bạn muốn lắp pin mặt trời trên mái. Bỏ ra một khoản lớn ngay bây giờ, còn tiền điện thì tiết kiệm dần từng tháng, nhiều năm mới hoàn vốn. Ngân hàng thường ngại cho vay những món lâu thu hồi như vậy.",
+        "Tài chính xanh là khi ngân hàng có gói “vay xanh” lãi thấp hơn, khi Nhà nước hứa mua lại điện thừa với giá tốt, hoặc khi một công ty phát hành “trái phiếu xanh” để gom tiền xây nhà máy điện gió.",
+        "Nhưng có hai cái khó. Thứ nhất, thế nào mới gọi là xanh? Không có tiêu chuẩn chung thì dự án nào cũng tự xưng là xanh. Thứ hai, nếu chính sách đổi giữa chừng thì người bỏ tiền sẽ chùn tay."
+      ],
+      "glossary": [
+        {"term": "Tín dụng xanh", "like": "khoản vay ngân hàng dành cho dự án xanh"},
+        {"term": "Trái phiếu xanh", "like": "giấy vay nợ mà tiền vay bắt buộc phải dùng cho dự án môi trường"},
+        {"term": "Danh mục phân loại xanh", "like": "bảng tiêu chuẩn ghi rõ dự án nào được tính là xanh"},
+        {"term": "Tẩy xanh (greenwashing)", "like": "tự nhận là xanh nhưng thực ra không"},
+        {"term": "Net zero 2050", "like": "đến năm 2050, thải ra bao nhiêu khí nhà kính thì phải hấp thụ lại bấy nhiêu"}
+      ],
+      "remember": "Xanh cần 3 thứ: TIÊU CHUẨN rõ – CHÍNH SÁCH ổn định – RỦI RO được chia sẻ."
+    }
+  },
+  {
+    "id": "essay-04",
+    "caseStudy": {
+      "title": "Trần lãi suất huy động 14% năm 2011",
+      "place": "Việt Nam · 2011–2012",
+      "point": 4,
+      "paragraph": "Để kéo giảm mặt bằng lãi suất cho doanh nghiệp, năm 2011 Ngân hàng Nhà nước áp trần lãi suất huy động tiền gửi VND ở mức 14%/năm (Thông tư 02/2011/TT-NHNN). Trong khi đó, lạm phát bình quân năm 2011 lên tới khoảng 18,6%, nên lãi suất thực của người gửi tiền bị âm. Hệ quả đúng như McKinnon và Shaw dự báo. Người dân chuyển sang giữ vàng, đô la và bất động sản. Các ngân hàng thiếu thanh khoản thì “vượt trần” bằng cách chi thêm tiền ngoài hợp đồng (lãi suất ngầm), làm méo mó cạnh tranh và giảm minh bạch. Khi lạm phát hạ nhiệt từ năm 2012, Ngân hàng Nhà nước giảm dần trần lãi suất, và hiện chỉ còn giữ trần đối với tiền gửi kỳ hạn dưới 6 tháng. Trường hợp này cho thấy biện pháp kiềm chế có thể giúp ổn định trong ngắn hạn. Nhưng nếu kéo dài khi lạm phát cao, nó sẽ làm giảm tiết kiệm và khiến vốn được phân bổ kém hiệu quả.",
+      "lesson": "Kiềm chế lãi suất mà lạm phát cao thì lãi suất thực âm, tiền chạy khỏi ngân hàng, sinh ra lãi suất ngầm.",
+      "sources": ["Thông tư 02/2011/TT-NHNN", "Tổng cục Thống kê: CPI bình quân năm 2011"]
+    },
+    "simple": {
+      "oneLine": "Kiềm chế tài chính là khi Nhà nước cầm lái thị trường tiền: ấn định lãi suất, chỉ định ai được vay, bắt ngân hàng giữ lại nhiều tiền.",
+      "story": [
+        "Giả sử bạn bán rau, nhưng xã quy định giá rau tối đa 5.000đ/bó trong khi giá phân bón tăng vọt. Kết quả là người trồng chán trồng, rau khan hiếm. Ai quen biết thì mua được, ai không thì chịu, và có người lén bán giá cao ở cửa sau.",
+        "Kiềm chế tài chính cũng y như vậy, chỉ khác là món hàng ở đây là TIỀN. Khi lãi suất tiết kiệm bị ép thấp hơn tốc độ tăng giá cả, người dân thấy gửi ngân hàng là lỗ, nên đi mua vàng, mua đất. Ngân hàng ít tiền để cho vay mà ai cũng muốn vay rẻ, nên phải chia suất theo quan hệ, chứ không theo dự án nào tốt nhất."
+      ],
+      "glossary": [
+        {"term": "Trần lãi suất", "like": "mức lãi tối đa, không được vượt"},
+        {"term": "Lãi suất thực âm", "like": "lãi nhận được thấp hơn mức tăng giá: gửi 100 triệu, cuối năm sức mua còn chưa tới 100 triệu"},
+        {"term": "Tín dụng chỉ định", "like": "Nhà nước bảo ngân hàng phải cho ai vay"},
+        {"term": "Dự trữ bắt buộc cao", "like": "ngân hàng phải gửi lại Nhà nước một phần lớn tiền, không được đem cho vay"},
+        {"term": "Phân bổ theo hạn mức", "like": "chia suất: ai đến trước, ai quen thì được"}
+      ],
+      "remember": "ÉP giá tiền → tiền TRỐN khỏi ngân hàng → vay theo QUAN HỆ."
+    }
+  },
+  {
+    "id": "essay-05",
+    "caseStudy": {
+      "title": "Hàn Quốc 1960–1980: lấp hai khoảng cách để cất cánh",
+      "place": "Hàn Quốc · 1960–1989",
+      "point": 3,
+      "paragraph": "Đầu thập niên 1960, Hàn Quốc nghèo tài nguyên, tiết kiệm nội địa rất thấp và thiếu ngoại tệ trầm trọng, tức là chịu cả hai khoảng cách mà Chenery và Strout mô tả. Ban đầu, viện trợ của Mỹ lấp phần lớn thiếu hụt. Khi viện trợ giảm dần, Chính phủ chuyển sang vay nợ nước ngoài, bình thường hóa quan hệ với Nhật Bản năm 1965 để nhận vốn bồi thường và vốn vay, đồng thời theo đuổi chiến lược công nghiệp hóa hướng về xuất khẩu. Xuất khẩu tăng nhanh làm thu hẹp khoảng cách ngoại tệ. Thu nhập tăng kéo tỷ lệ tiết kiệm nội địa đi lên, thu hẹp khoảng cách tiết kiệm. Đến nửa sau thập niên 1980, Hàn Quốc đã có thặng dư cán cân vãng lai. Trường hợp này khớp với hàm ý của mô hình: vốn nước ngoài chỉ là cầu nối tạm thời, và chỉ hiệu quả khi được dùng để nâng năng lực xuất khẩu và tiết kiệm trong nước, giúp nền kinh tế dần tự chủ.",
+      "lesson": "Vốn nước ngoài là cầu nối: dùng để tăng xuất khẩu và tiết kiệm thì dần không còn phải vay.",
+      "sources": ["Chenery & Strout (1966)", "Slide Chương 6 (vai trò vốn nước ngoài)"]
+    },
+    "simple": {
+      "oneLine": "Nước nghèo muốn lớn nhanh thì thiếu hai thứ: thiếu tiền tiết kiệm để đầu tư, và thiếu đô la để mua máy móc nước ngoài. Chỗ nào thiếu nhiều hơn thì đó là chỗ phải lấp.",
+      "story": [
+        "Bạn muốn mở tiệm bánh cần 100 (đầu tư), nhưng mới để dành được 75 (tiết kiệm): thiếu 25. Đó là khoảng cách tiết kiệm.",
+        "Lò nướng và bột mì phải mua ở cửa hàng chỉ nhận đô la, cần 80 đô (nhập khẩu), trong khi bạn chỉ kiếm được 60 đô nhờ bán bánh cho khách nước ngoài (xuất khẩu): thiếu 20 đô. Đó là khoảng cách ngoại tệ.",
+        "Vậy phải vay bao nhiêu? Phải vay 25, chỗ thiếu LỚN hơn. Nếu chỉ vay 20 thì vẫn thiếu tiền mở tiệm. Vay 25 bằng đô la thì vừa đủ vốn, vừa đủ đô mua lò, còn dư 5 đô. Khoản vay chỉ là cầu nối: muốn khỏi vay mãi, tiệm phải bán được nhiều hơn và để dành được nhiều hơn."
+      ],
+      "glossary": [
+        {"term": "Khoảng cách tiết kiệm (I − S)", "like": "muốn đầu tư bao nhiêu, trừ đi số mình để dành được"},
+        {"term": "Khoảng cách ngoại tệ (M − X)", "like": "cần bao nhiêu đô để mua hàng nước ngoài, trừ đi số đô kiếm được"},
+        {"term": "Khoảng cách ràng buộc", "like": "chỗ thiếu lớn hơn: lấp được chỗ này thì chỗ kia cũng được lấp"}
+      ],
+      "remember": "Lấy số LỚN hơn: max(I − S, M − X) = max(25, 20) = 25 tỷ USD."
+    }
+  },
+  {
+    "id": "essay-06",
+    "caseStudy": {
+      "title": "Xử lý nợ xấu: VAMC và Nghị quyết 42",
+      "place": "Việt Nam · 2013–2024",
+      "point": 3,
+      "paragraph": "Sau giai đoạn tín dụng tăng trưởng quá nóng 2007–2011, nợ xấu ngân hàng tăng cao. Nhiều tài sản bảo đảm không xử lý được do vướng thủ tục pháp lý, làm tắc dòng vốn cho nền kinh tế. Thị trường tự nó không giải quyết được nên Nhà nước phải can thiệp. Năm 2013, Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam (VAMC) được thành lập theo Nghị định 53/2013/NĐ-CP để mua lại nợ xấu từ các ngân hàng. Năm 2017, Quốc hội ban hành Nghị quyết 42/2017/QH14 thí điểm xử lý nợ xấu, cho phép thu giữ tài sản bảo đảm và rút gọn thủ tục tố tụng. Các cơ chế này sau đó được đưa vào Luật Các tổ chức tín dụng 2024. Trường hợp này minh họa vai trò của Chính phủ: xây dựng khung pháp lý, xử lý thất bại thị trường và bảo đảm an toàn hệ thống. Nó cũng cho thấy giới hạn của vai trò này: nếu giám sát tốt từ đầu, chi phí xử lý về sau đã nhỏ hơn nhiều.",
+      "lesson": "Nhà nước làm tốt nhất vai trò đặt luật và xử lý thất bại thị trường; giám sát sớm rẻ hơn chữa cháy muộn.",
+      "sources": ["Nghị định 53/2013/NĐ-CP", "Nghị quyết 42/2017/QH14", "Luật Các tổ chức tín dụng 2024"]
+    },
+    "simple": {
+      "oneLine": "Chính phủ với hệ thống tài chính giống trọng tài với trận bóng: đặt luật, thổi còi, giúp khi có người ngã, nhưng không được tự đá thay cầu thủ.",
+      "story": [
+        "Chợ nào cũng cần ban quản lý: bắt cân đúng, phạt người bán gian, có bảng giá niêm yết, có bảo vệ. Không có ban quản lý thì người mua sợ bị lừa, không dám mua, chợ vắng dần.",
+        "Hệ thống tài chính cũng vậy. Người gửi tiền không tự kiểm tra được ngân hàng có an toàn không, nên Nhà nước cấp phép và thanh tra. Nhà nước lập bảo hiểm tiền gửi để ngân hàng có đổ thì người gửi vẫn được trả một phần, và lập trung tâm thông tin tín dụng (CIC) để biết ai hay quỵt nợ.",
+        "Nhưng nếu ban quản lý chợ lại tự đi bán hàng, ép giá, chỉ định ai được ngồi chỗ đẹp, thì chợ méo mó. Đó là giới hạn của vai trò Nhà nước."
+      ],
+      "glossary": [
+        {"term": "Thất bại thị trường", "like": "chợ tự vận hành nhưng ra kết quả xấu, ví dụ ai cũng sợ bị lừa nên không ai giao dịch"},
+        {"term": "Bất cân xứng thông tin", "like": "người vay biết rõ về mình hơn người cho vay"},
+        {"term": "Bảo hiểm tiền gửi", "like": "quỹ trả lại tiền cho người gửi (đến một hạn mức) khi ngân hàng phá sản"},
+        {"term": "Nợ xấu", "like": "khoản cho vay khó đòi"}
+      ],
+      "remember": "ĐẶT LUẬT – GIÁM SÁT – CỨU KHI CẦN – KHÔNG ĐÁ THAY."
+    }
+  },
+  {
+    "id": "essay-07",
+    "caseStudy": {
+      "title": "Thái Lan và khủng hoảng tài chính châu Á 1997",
+      "place": "Thái Lan · 1993–1997",
+      "point": 3,
+      "paragraph": "Đầu thập niên 1990, Thái Lan tự do hóa nhanh tài khoản vốn. Tiêu biểu là việc lập Trung tâm Ngân hàng Quốc tế Bangkok (BIBF) năm 1993, cho phép ngân hàng và doanh nghiệp vay ngoại tệ dễ dàng, trong khi tỷ giá baht vẫn được neo với đô la Mỹ. Vốn vay ngắn hạn bằng USD tràn vào, được dùng nhiều cho bất động sản và chứng khoán. Giám sát ngân hàng yếu và tín dụng tăng nóng. Khi bong bóng bất động sản vỡ và giới đầu cơ tấn công đồng baht, dự trữ ngoại hối cạn, ngày 2/7/1997 Thái Lan buộc phải thả nổi đồng baht. Đồng baht mất giá mạnh, nợ ngoại tệ của doanh nghiệp tăng vọt khi quy ra nội tệ, hàng loạt công ty tài chính phải đóng cửa, và khủng hoảng lan sang Indonesia, Hàn Quốc, Malaysia. Bài học là phải đi đúng trình tự tự do hóa: ổn định vĩ mô và củng cố giám sát ngân hàng trước, mở cửa dòng vốn ngắn hạn sau cùng.",
+      "lesson": "Mở cửa vốn ngắn hạn khi giám sát còn yếu và tỷ giá cố định là công thức của khủng hoảng.",
+      "sources": ["Slide Chương 2 (rủi ro tự do hóa tài chính)", "McKinnon (1991) về trình tự tự do hóa"]
+    },
+    "simple": {
+      "oneLine": "Tự do hóa tài chính là bỏ rào cho thị trường tiền: lãi suất tự do, ngân hàng tự do cạnh tranh, tiền tự do ra vào biên giới. Mở đúng lúc thì tốt, mở vội thì dễ đổ.",
+      "story": [
+        "Con đường làng trước có barie, đèn đỏ, giới hạn tốc độ 30 km/h. Bỏ hết rào cho xe chạy thoải mái thì hàng hóa đến chợ nhanh hơn. Đó là lợi ích của tự do hóa.",
+        "Nhưng nếu đường còn ổ gà, tài xế chưa có bằng lái, lại không có cảnh sát giao thông, thì bỏ rào sẽ gây tai nạn liên hoàn. Thái Lan năm 1997 giống như vậy: cho tiền nước ngoài vào ồ ạt khi “cảnh sát” (giám sát ngân hàng) còn yếu.",
+        "Vì thế phải sửa đường, đào tạo tài xế, có cảnh sát rồi mới bỏ rào, và bỏ từ từ. Rào nguy hiểm nhất là cho tiền ngắn hạn ra vào tự do, nên phải bỏ sau cùng."
+      ],
+      "glossary": [
+        {"term": "Tự do hóa lãi suất", "like": "ngân hàng tự đặt lãi suất theo cung cầu"},
+        {"term": "Mở tài khoản vốn", "like": "tiền được tự do chảy vào, chảy ra khỏi đất nước"},
+        {"term": "Vốn nóng", "like": "tiền ngắn hạn, đến nhanh, đi cũng nhanh"},
+        {"term": "Trình tự tự do hóa", "like": "thứ tự bỏ rào: trong nước trước, vốn ngắn hạn sau cùng"}
+      ],
+      "remember": "Vĩ mô ỔN → lãi suất, ngành TRONG NƯỚC + giám sát → vãng lai, vốn DÀI hạn (FDI) → vốn NGẮN hạn sau cùng."
+    }
+  },
+  {
+    "id": "essay-08",
+    "caseStudy": {
+      "title": "Tuyến metro số 1 Bến Thành – Suối Tiên",
+      "place": "TP.HCM · 2007–2024",
+      "point": 4,
+      "paragraph": "Tuyến metro số 1 Bến Thành – Suối Tiên (TP.HCM) sử dụng chủ yếu vốn vay ODA của Nhật Bản thông qua JICA. Tổng mức đầu tư được phê duyệt năm 2007 khoảng 17.388 tỷ đồng, đến năm 2011 điều chỉnh lên khoảng 47.325 tỷ đồng, gần gấp ba. Dự án khởi công năm 2012 và dự kiến hoàn thành năm 2018. Tuy nhiên, tiến độ phải lùi nhiều lần do vướng giải phóng mặt bằng, thủ tục điều chỉnh vốn và chậm thanh toán cho nhà thầu, đến ngày 22/12/2024 tuyến mới vận hành thương mại. Trường hợp này minh họa cả vai trò lẫn hạn chế của ODA. Nguồn vốn dài hạn, lãi suất thấp và công nghệ Nhật Bản giúp TP.HCM có tuyến đường sắt đô thị đầu tiên. Nhưng chậm tiến độ làm đội chi phí, tăng nợ công và chi phí cơ hội. Giải pháp là chuẩn bị dự án kỹ, giải phóng mặt bằng trước khi khởi công, phân rõ trách nhiệm và đơn giản hóa thủ tục điều chỉnh vốn ODA.",
+      "lesson": "ODA rẻ nhưng dùng chậm thì đắt: chậm tiến độ làm đội vốn và tăng nợ công.",
+      "sources": ["Quyết định phê duyệt và điều chỉnh dự án tuyến metro số 1 của UBND TP.HCM (2007, 2011)", "Thông tin vận hành thương mại ngày 22/12/2024"]
+    },
+    "simple": {
+      "oneLine": "ODA là tiền các nước giàu hoặc tổ chức quốc tế cho không, hoặc cho vay rất rẻ và rất lâu, để nước nghèo làm đường, trường, bệnh viện.",
+      "story": [
+        "Người họ hàng giàu cho bạn vay tiền xây nhà, lãi gần như bằng 0, mấy chục năm mới phải trả hết. Quá tốt! Nhưng kèm điều kiện: phải thuê đội thợ họ giới thiệu (giá đắt hơn bên ngoài), làm theo bản vẽ của họ, muốn đổi gì cũng phải xin phép.",
+        "Nếu bạn chuẩn bị chậm, đất chưa giải tỏa xong, nhà xây mãi không xong, giá vật liệu tăng, thì cuối cùng ngôi nhà tốn gấp ba và bạn vẫn phải trả nợ. Mà nợ tính bằng ngoại tệ, nên nếu tiền đồng mất giá thì số phải trả còn tăng thêm."
+      ],
+      "glossary": [
+        {"term": "Yếu tố không hoàn lại", "like": "phần “quà” nằm trong khoản vay: lãi càng thấp, thời gian càng dài thì phần quà càng lớn"},
+        {"term": "ODA ràng buộc", "like": "vay tiền thì phải mua hàng, thuê nhà thầu của nước cho vay"},
+        {"term": "Rủi ro tỷ giá", "like": "nợ bằng yên hay đô, tiền đồng mất giá thì nợ phình ra"},
+        {"term": "Nợ công", "like": "tổng số tiền Nhà nước đang nợ"}
+      ],
+      "remember": "ODA = RẺ – DÀI – CÓ ĐIỀU KIỆN. Dùng chậm = ĐỘI VỐN."
+    }
+  },
+  {
+    "id": "essay-09",
+    "caseStudy": {
+      "title": "Cú sốc “taper tantrum” năm 2013",
+      "place": "Ấn Độ và các nước mới nổi · 2013",
+      "point": 3,
+      "paragraph": "Tháng 5/2013, Cục Dự trữ Liên bang Mỹ (Fed) phát tín hiệu sẽ giảm dần chương trình mua tài sản. Lãi suất trái phiếu Mỹ tăng và dòng vốn gián tiếp (FPI) lập tức rút khỏi nhiều thị trường mới nổi. Ấn Độ chịu ảnh hưởng nặng: nhà đầu tư nước ngoài bán ròng trái phiếu và cổ phiếu, đồng rupee rơi xuống mức thấp kỷ lục khoảng 68 rupee/USD cuối tháng 8/2013 [CẦN KIỂM TRA]. Ngân hàng Dự trữ Ấn Độ buộc phải thắt chặt thanh khoản và hạn chế dòng vốn ra. Ấn Độ cùng Brazil, Indonesia, Thổ Nhĩ Kỳ và Nam Phi bị gọi là “Bộ năm mong manh” (Fragile Five), vì phụ thuộc vào vốn gián tiếp để bù thâm hụt vãng lai. Trong khi đó, các nhà máy FDI không thể rút đi trong vài tuần. Trường hợp này cho thấy khác biệt cốt lõi giữa hai dòng vốn: FDI ổn định và gắn với sản xuất; FPI linh hoạt, thanh khoản cao nhưng dễ đảo chiều. Vì vậy nước nhận vốn cần dự trữ ngoại hối đủ lớn và có công cụ an toàn vĩ mô để quản lý dòng vốn.",
+      "lesson": "FPI đến nhanh, đi nhanh; dựa vào FPI để bù thâm hụt thì rất dễ bị sốc khi lãi suất thế giới tăng.",
+      "sources": ["Slide Chương 4 (so sánh FDI và FPI)", "Tin tức thị trường tài chính tháng 5–8/2013"]
+    },
+    "simple": {
+      "oneLine": "FDI là người nước ngoài tự mở nhà máy, cửa hàng ở nước mình và ở lại lâu. FPI là người nước ngoài chỉ mua cổ phiếu, trái phiếu, mua bán nhanh và rút đi lúc nào cũng được.",
+      "story": [
+        "Có hai kiểu người góp vốn vào chợ quê bạn. Người thứ nhất thuê đất, dựng hẳn một sạp hàng, thuê người bán, tính chuyện làm ăn 10 năm. Muốn rút cũng không thể vác sạp đi trong một đêm. Đó là FDI.",
+        "Người thứ hai chỉ mua “cổ phần” trong các sạp: hôm nay thấy lời thì mua, mai nghe nói chợ bên kia lãi hơn thì bán sạch, rút tiền đi trong vài phút. Đó là FPI.",
+        "Người thứ hai giúp chợ có thêm tiền nhanh và làm giá sạp sôi động. Nhưng nếu nhiều người như vậy cùng bỏ chạy một lúc thì giá sạp lao dốc và cả chợ hoảng loạn."
+      ],
+      "glossary": [
+        {"term": "Quyền kiểm soát", "like": "FDI được điều hành doanh nghiệp, còn FPI thường chỉ là cổ đông nhỏ"},
+        {"term": "Ngưỡng 10% quyền biểu quyết", "like": "quy ước quốc tế: nắm từ 10% trở lên thường được tính là FDI"},
+        {"term": "Đảo chiều dòng vốn", "like": "tiền ào vào rồi ào ra"},
+        {"term": "Lây lan", "like": "nước này hoảng thì nhà đầu tư rút luôn khỏi nước khác giống mình"}
+      ],
+      "remember": "FDI = DỰNG SẠP (ở lại). FPI = MUA VÉ (đi nhanh)."
+    }
+  },
+  {
+    "id": "essay-10",
+    "caseStudy": {
+      "title": "M-Pesa ở Kenya: tài chính trong chiếc điện thoại",
+      "place": "Kenya · 2007–2016",
+      "point": 3,
+      "paragraph": "Năm 2007, nhà mạng Safaricom ra mắt M-Pesa, dịch vụ cho phép gửi, nhận và giữ tiền bằng điện thoại di động thông thường qua mạng lưới đại lý bán lẻ, không cần tài khoản ngân hàng. Chỉ trong vài năm, M-Pesa được phần lớn hộ gia đình Kenya sử dụng. Nghiên cứu của Suri và Jack đăng trên tạp chí Science (2016) ước tính việc tiếp cận M-Pesa đã giúp khoảng 2% hộ gia đình Kenya thoát nghèo, rõ nhất ở các hộ do phụ nữ làm chủ. M-Pesa minh họa nhiều chức năng của hệ thống tài chính cùng lúc. Nó vận hành thanh toán, giúp chuyển tiền rẻ và nhanh. Nó huy động tiết kiệm, vì người dân giữ tiền trong ví thay vì cất tiền mặt. Nó cũng giúp chia sẻ rủi ro: khi gặp cú sốc, người thân ở xa chuyển tiền hỗ trợ ngay. Việt Nam cũng đi theo hướng này khi cho thí điểm dịch vụ Mobile Money từ năm 2021 theo Quyết định 316/QĐ-TTg, nhằm đưa dịch vụ tài chính đến nông thôn, vùng sâu.",
+      "lesson": "Khi chức năng thanh toán và tiết kiệm đến được với người nghèo, tài chính trực tiếp góp phần giảm nghèo.",
+      "sources": ["Suri, T. & Jack, W. (2016), Science 354(6317)", "Quyết định 316/QĐ-TTg ngày 9/3/2021"]
+    },
+    "simple": {
+      "oneLine": "Hệ thống tài chính giống hệ tuần hoàn của nền kinh tế: gom tiền nhàn rỗi, đưa tiền đến nơi cần, chia nhỏ rủi ro, để mắt tới người vay, và giúp mọi người trả tiền cho nhau thuận tiện.",
+      "story": [
+        "Nhìn vào một ngân hàng bình thường sẽ thấy đủ 5 việc:",
+        "(1) Bà ngoại có 20 triệu để dưới gối, mang đi gửi tiết kiệm: tiền nhàn rỗi được GOM lại. (2) Ngân hàng đem số tiền đó cho chú Ba vay mua máy cày: tiền được PHÂN tới nơi làm ra của cải. (3) Ngân hàng cho hàng nghìn người vay, vài người không trả thì bà ngoại vẫn được trả đủ: rủi ro được CHIA nhỏ. (4) Ngân hàng kiểm tra xem chú Ba có dùng tiền đúng mục đích không: GIÁM sát người vay. (5) Bạn quét mã QR trả tiền chợ trong 3 giây: hệ thống giúp TRẢ tiền.",
+        "Không có hệ thống tài chính thì ai cũng phải tự cầm tiền mặt, tự đi tìm người cho vay và tự gánh hết rủi ro."
+      ],
+      "glossary": [
+        {"term": "Huy động tiết kiệm", "like": "gom tiền lẻ của nhiều người thành món lớn"},
+        {"term": "Phân bổ vốn", "like": "đưa tiền tới dự án tốt nhất"},
+        {"term": "Chia sẻ rủi ro", "like": "không bỏ hết trứng vào một giỏ"},
+        {"term": "Giám sát và quản trị", "like": "để mắt tới người đang dùng tiền của mình"},
+        {"term": "Hệ thống thanh toán", "like": "chuyển khoản, quét QR, quẹt thẻ"}
+      ],
+      "remember": "5 chức năng: GOM – PHÂN – CHIA – GIÁM – TRẢ."
+    }
+  },
+  {
+    "id": "essay-11",
+    "caseStudy": {
+      "title": "JETP Việt Nam: tài chính kết hợp cho chuyển dịch năng lượng",
+      "place": "Việt Nam · 2022–2024",
+      "point": 3,
+      "paragraph": "Tháng 12/2022, Việt Nam và Nhóm các đối tác quốc tế (IPG, gồm EU, Anh, Mỹ, Nhật Bản, Đức, Pháp, Italy, Canada, Na Uy và Đan Mạch) ra Tuyên bố chính trị thiết lập Quan hệ Đối tác Chuyển dịch Năng lượng Công bằng (JETP). Theo đó, các bên cam kết huy động ban đầu 15,5 tỷ USD trong 3–5 năm: khoảng một nửa từ khu vực công của IPG và một nửa từ các tổ chức tài chính tư nhân thuộc Liên minh Glasgow (GFANZ). Tháng 12/2023, tại COP28, Việt Nam công bố Kế hoạch huy động nguồn lực (RMP) để triển khai. Đây là ví dụ điển hình của tài chính giảm nhẹ theo mô hình tài chính kết hợp: vốn công và vốn ưu đãi dùng để giảm rủi ro, kéo vốn tư nhân vào điện tái tạo và lưới truyền tải, giảm phụ thuộc vào than. Tuy nhiên, viện trợ không hoàn lại chỉ chiếm tỷ lệ nhỏ, phần lớn là vốn vay [CẦN KIỂM TRA tỷ lệ cụ thể]. Vì vậy Việt Nam phải cân nhắc nợ công, đồng thời hoàn thiện khung pháp lý như cơ chế mua bán điện trực tiếp (Nghị định 80/2024/NĐ-CP) để vốn giải ngân được.",
+      "lesson": "Vốn công đi trước để “gánh” rủi ro thì vốn tư nhân mới theo sau; nhưng phần lớn là vốn vay nên phải tính đến nợ công.",
+      "sources": ["Tuyên bố chính trị JETP Việt Nam – IPG (12/2022)", "Kế hoạch huy động nguồn lực JETP (RMP, 12/2023)", "Nghị định 80/2024/NĐ-CP"]
+    },
+    "simple": {
+      "oneLine": "Giảm nhẹ là bỏ tiền để thải ít khí nhà kính hơn, tức là chữa nguyên nhân. Thích ứng là bỏ tiền để sống chung được với khí hậu đã thay đổi, tức là chống hậu quả.",
+      "story": [
+        "Nhà bạn ở vùng hay ngập, và có hai kiểu tiêu tiền. Kiểu 1: thay đèn LED, lắp pin mặt trời, đi xe điện. Bạn đang góp phần làm Trái Đất bớt nóng, đó là GIẢM NHẸ. Kiểu 2: nâng nền nhà, xây tường chắn nước, mua bảo hiểm mùa màng. Bạn đang chuẩn bị để chịu được lũ, đó là THÍCH ỨNG.",
+        "Giảm nhẹ thường có lời (bán được điện), nên doanh nghiệp tư nhân thích bỏ tiền vào. Thích ứng thường không sinh lời trực tiếp (bờ kè không bán được), nên phải trông vào Nhà nước và viện trợ.",
+        "Tài chính kết hợp giống “góp gạo thổi cơm chung”: quỹ quốc tế đứng ra chịu phần rủi ro đầu tiên, nhờ đó ngân hàng tư nhân yên tâm cho vay phần còn lại."
+      ],
+      "glossary": [
+        {"term": "GCF (Quỹ Khí hậu Xanh)", "like": "quỹ khí hậu lớn nhất trong khuôn khổ Liên hợp quốc"},
+        {"term": "JETP", "like": "gói hợp tác để các nước giàu giúp Việt Nam bỏ dần điện than"},
+        {"term": "Tài chính kết hợp (blended finance)", "like": "trộn tiền công giá rẻ với tiền tư nhân để giảm rủi ro cho tư nhân"},
+        {"term": "Giảm rủi ro (de-risking)", "like": "có người đứng ra chịu lỗ trước"}
+      ],
+      "remember": "Giảm nhẹ = chữa NGUYÊN NHÂN (có lời, tư nhân thích). Thích ứng = chống HẬU QUẢ (ít lời, cần Nhà nước)."
+    }
+  },
+  {
+    "id": "essay-12",
+    "caseStudy": {
+      "title": "Từ Grameen Bank, Quỹ TYM đến “tín dụng đen”",
+      "place": "Bangladesh và Việt Nam",
+      "point": 3,
+      "paragraph": "Ở Bangladesh, Grameen Bank do Muhammad Yunus sáng lập cho người nghèo, chủ yếu là phụ nữ, vay các món nhỏ không cần thế chấp theo mô hình nhóm cùng chịu trách nhiệm. Yunus và Grameen Bank được trao giải Nobel Hòa bình năm 2006. Ở Việt Nam, Tổ chức Tài chính vi mô Tình Thương (TYM) của Hội Liên hiệp Phụ nữ Việt Nam đi lên từ một chương trình tín dụng bán chính thức và trở thành tổ chức tài chính vi mô đầu tiên được Ngân hàng Nhà nước cấp phép năm 2010 [CẦN KIỂM TRA năm cấp phép]. Ngược lại, “tín dụng đen” qua cá nhân hoặc ứng dụng cho vay trực tuyến vẫn tồn tại, với lãi suất có thể lên hàng trăm phần trăm mỗi năm, kèm đòi nợ kiểu khủng bố. Bộ luật Dân sự 2015 giới hạn lãi suất thỏa thuận ở 20%/năm, và cho vay với lãi suất từ 5 lần mức này trở lên có thể bị xử lý hình sự theo Điều 201 Bộ luật Hình sự. Trường hợp này cho thấy cách hạn chế tín dụng đen hiệu quả nhất không chỉ là cấm, mà là mở rộng kênh chính thức và bán chính thức để người nghèo có lựa chọn tốt hơn.",
+      "lesson": "Muốn đẩy lùi tín dụng đen phải đưa kênh vay tốt hơn đến tận người nghèo, không chỉ cấm.",
+      "sources": ["Thông cáo giải Nobel Hòa bình 2006", "Bộ luật Dân sự 2015 (Điều 468)", "Bộ luật Hình sự 2015, sửa đổi 2017 (Điều 201)"]
+    },
+    "simple": {
+      "oneLine": "Chính thức là ngân hàng có giấy phép, bị Nhà nước giám sát. Bán chính thức là quỹ tín dụng, tổ vay vốn của hội phụ nữ, tài chính vi mô: có quản lý nhưng linh hoạt hơn. Phi chính thức là vay người quen, chơi hụi, vay nóng: không ai giám sát.",
+      "story": [
+        "Mẹ bạn cần 5 triệu gấp để đóng học phí ngày mai.",
+        "Ra ngân hàng: phải có giấy tờ, chứng minh thu nhập, chờ vài ngày. Đó là kênh CHÍNH THỨC: an toàn, lãi rẻ, nhưng chậm và khó vay.",
+        "Hỏi tổ vay vốn của hội phụ nữ ở xã: chị tổ trưởng biết rõ nhà mình nên xét nhanh hơn, lãi vừa phải. Đó là kênh BÁN CHÍNH THỨC.",
+        "Hỏi bà hàng xóm hay cho vay: có tiền ngay trong 10 phút, không cần giấy tờ, nhưng lãi cao. Nếu gặp “tín dụng đen” thì trễ hạn là bị khủng bố. Đó là kênh PHI CHÍNH THỨC.",
+        "Vì sao không cấm hẳn vay ngoài? Vì có lúc kênh chính thức không với tới, mà người dân vẫn cần tiền gấp. Cấm mà không có kênh thay thế thì việc vay ngoài chỉ chui sâu hơn."
+      ],
+      "glossary": [
+        {"term": "Tài chính vi mô", "like": "cho người nghèo vay món nhỏ, thường không cần thế chấp"},
+        {"term": "Vốn xã hội", "like": "tin nhau vì quen biết, cùng làng"},
+        {"term": "Chơi hụi (họ)", "like": "nhóm người góp tiền định kỳ, mỗi kỳ một người được lấy cả phần"},
+        {"term": "Chi phí giao dịch", "like": "công sức, thời gian, giấy tờ bỏ ra để vay được tiền"}
+      ],
+      "remember": "Không loại bỏ được vì vay ngoài NHANH – không cần THẾ CHẤP – dựa vào QUEN BIẾT. Cách quản lý: mở rộng kênh chính thức + trừng trị tín dụng đen."
+    }
+  },
+  {
+    "id": "essay-13",
+    "caseStudy": {
+      "title": "Chiến dịch quyên góp vàng ở Hàn Quốc (1998)",
+      "place": "Hàn Quốc · 1997–1998",
+      "point": 3,
+      "paragraph": "Khủng hoảng tài chính châu Á làm Hàn Quốc cạn dự trữ ngoại hối và phải nhận gói cứu trợ của IMF cuối năm 1997. Đầu năm 1998, hàng triệu người dân đã tự nguyện mang vàng (nhẫn cưới, đồ trang sức, kỷ vật) góp cho Nhà nước. Ước tính khoảng 3,5 triệu người góp khoảng 227 tấn vàng [CẦN KIỂM TRA], được xuất khẩu để thu ngoại tệ. Trường hợp này cho thấy nguồn lực tài chính nằm trong dân cư rất lớn và có thể huy động được khi có niềm tin. Ở Việt Nam, một lượng lớn tiết kiệm vẫn nằm dưới dạng vàng, ngoại tệ, tiền mặt và bất động sản, không đi vào hệ thống tài chính để trở thành vốn đầu tư. Trong khi đó, tỷ lệ tiết kiệm/GDP lại có xu hướng giảm. Bài học là muốn huy động nguồn lực trong nước thì cần ổn định vĩ mô, giữ lãi suất thực dương, phát triển sản phẩm tài chính đa dạng và an toàn, và quan trọng nhất là củng cố niềm tin của người dân vào hệ thống tài chính.",
+      "lesson": "Nguồn lực trong dân rất lớn; niềm tin là chìa khóa để biến tiền “nằm im” thành vốn đầu tư.",
+      "sources": ["Slide Chương 3 (nguồn lực tài chính trong nước, tỷ lệ tiết kiệm/GDP)", "Tin tức về chiến dịch quyên góp vàng tại Hàn Quốc (1998)"]
+    },
+    "simple": {
+      "oneLine": "Nguồn lực tài chính trong nước là tiền “nhà làm ra”: tiền thuế của Nhà nước, lợi nhuận doanh nghiệp giữ lại, và tiền để dành của các gia đình.",
+      "story": [
+        "Một gia đình muốn xây nhà có thể vay họ hàng giàu ở xa, giống như vay nước ngoài. Nhưng bền nhất vẫn là tiền tự làm ra: lương của bố mẹ (giống thu ngân sách), tiền lãi quán tạp hóa giữ lại không tiêu (giống lợi nhuận giữ lại của doanh nghiệp), và heo đất của các con (giống tiết kiệm dân cư).",
+        "Vấn đề của Việt Nam là nhiều nhà vẫn cất vàng trong tủ, để tiền mặt dưới gối hoặc mua đất để đó. Số tiền ấy đang “ngủ”, không đến được tay người cần vốn làm ăn.",
+        "Muốn đánh thức nó, phải làm cho người dân tin rằng gửi ngân hàng hay mua trái phiếu là an toàn và có lời hơn giữ vàng."
+      ],
+      "glossary": [
+        {"term": "Tiết kiệm tư nhân", "like": "tiền các gia đình và doanh nghiệp để dành"},
+        {"term": "Tiết kiệm chính phủ", "like": "Nhà nước thu nhiều hơn chi thường xuyên, phần dư dùng để đầu tư"},
+        {"term": "Lợi nhuận giữ lại", "like": "doanh nghiệp không chia hết lãi, giữ lại để mở rộng"},
+        {"term": "S = I", "like": "về lâu dài, đầu tư phải dựa vào tiền để dành"},
+        {"term": "Lãi suất thực dương", "like": "lãi gửi tiết kiệm cao hơn mức tăng giá, nên gửi tiền mới có lời thật"}
+      ],
+      "remember": "3 túi tiền trong nước: NHÀ NƯỚC – DOANH NGHIỆP – HỘ GIA ĐÌNH. Chìa khóa: NIỀM TIN."
+    }
+  },
+  {
+    "id": "essay-14",
+    "caseStudy": {
+      "title": "Intel Products Việt Nam: OLI ở ngành bán dẫn",
+      "place": "TP.HCM · 2006–2010",
+      "point": 3,
+      "paragraph": "Năm 2006, Intel công bố đầu tư nhà máy lắp ráp và kiểm định chip tại Khu Công nghệ cao TP.HCM với vốn đăng ký 1 tỷ USD; nhà máy đi vào hoạt động năm 2010. Theo mô hình OLI, lợi thế sở hữu (O) của Intel là công nghệ bán dẫn và thương hiệu hàng đầu thế giới. Lợi thế địa điểm (L) của Việt Nam là lao động trẻ có thể đào tạo kỹ thuật, chi phí cạnh tranh, chính trị ổn định, ưu đãi của Khu Công nghệ cao và vị trí gần các thị trường châu Á. Lợi thế nội hóa (I) thể hiện ở việc Intel tự đầu tư và sở hữu toàn bộ nhà máy thay vì thuê gia công, để bảo vệ bí quyết công nghệ và kiểm soát chất lượng. Tuy nhiên, cũng như Samsung, phần lớn nguyên liệu, linh kiện vẫn phải nhập khẩu, và doanh nghiệp Việt tham gia chuỗi cung ứng còn ít. Trường hợp Intel cho thấy Việt Nam có thể thu hút FDI công nghệ cao, nhưng muốn có lan tỏa thì phải nâng năng lực doanh nghiệp nội địa và nguồn nhân lực kỹ thuật.",
+      "lesson": "Đủ O – L – I thì tập đoàn đến, nhưng lan tỏa chỉ xảy ra khi doanh nghiệp nội địa đủ sức tham gia chuỗi cung ứng.",
+      "sources": ["Dunning (1977, 1988), mô hình chiết trung OLI", "Thông tin dự án Intel Products Việt Nam tại Khu Công nghệ cao TP.HCM"]
+    },
+    "simple": {
+      "oneLine": "OLI giải thích vì sao tập đoàn nước ngoài sang mở nhà máy: họ có cái “độc” (O), nước mình có chỗ “tốt” (L), và họ muốn tự làm thay vì thuê người khác (I). Phải đủ cả 3.",
+      "story": [
+        "Một quán phở nổi tiếng ở Hà Nội muốn mở chi nhánh ở Sài Gòn. Vì sao?",
+        "O: họ có công thức nước dùng gia truyền và thương hiệu mà quán khác không có. L: Sài Gòn đông khách, tìm được mặt bằng, dễ thuê nhân viên. I: thay vì bán công thức cho người khác nấu (dễ lộ bí quyết, nấu dở thì hỏng tiếng), họ tự mở quán, tự quản lý.",
+        "Đủ cả O, L, I thì họ mới “đầu tư trực tiếp”. Samsung sang Việt Nam cũng y hệt: có công nghệ điện thoại (O); Việt Nam có lao động trẻ, chi phí hợp lý, ưu đãi đầu tư và nhiều hiệp định thương mại (L); Samsung muốn tự giữ bí quyết sản xuất (I)."
+      ],
+      "glossary": [
+        {"term": "O – Ownership (sở hữu)", "like": "cái mình có mà người khác không có: công nghệ, thương hiệu"},
+        {"term": "L – Location (địa điểm)", "like": "vì sao chọn nước này mà không chọn nước kia"},
+        {"term": "I – Internalization (nội hóa)", "like": "tự làm lấy thay vì thuê ngoài hoặc bán bản quyền"},
+        {"term": "Cấp phép, nhượng quyền", "like": "cho người khác dùng thương hiệu, công thức để thu phí"}
+      ],
+      "remember": "Có CỦA – chọn CHỖ – tự LÀM = O – L – I."
+    }
+  },
+  {
+    "id": "essay-15",
+    "caseStudy": {
+      "title": "Sri Lanka vỡ nợ năm 2022",
+      "place": "Sri Lanka · 2019–2023",
+      "point": 3,
+      "paragraph": "Trong thập niên 2010, Sri Lanka vay nợ nước ngoài lớn, phần đáng kể là trái phiếu quốc tế với lãi suất thương mại, để tài trợ thâm hụt ngân sách và các dự án hạ tầng kém hiệu quả. Từ cuối năm 2019, việc cắt giảm thuế làm thu ngân sách sụt mạnh. Đại dịch COVID-19 lại làm du lịch và kiều hối, hai nguồn ngoại tệ quan trọng, suy giảm. Dự trữ ngoại hối cạn kiệt, đồng rupee mất giá, nên nghĩa vụ trả nợ quy ra nội tệ tăng vọt. Tháng 4/2022, Sri Lanka tuyên bố tạm ngừng trả nợ nước ngoài, lần vỡ nợ đầu tiên trong lịch sử nước này. Tình trạng thiếu nhiên liệu, thực phẩm, thuốc men dẫn tới khủng hoảng chính trị, và năm 2023 Sri Lanka phải nhận gói hỗ trợ của IMF. Trường hợp này minh họa rõ rủi ro của nợ nước ngoài lãi suất thương mại, bằng ngoại tệ, đồng thời cho thấy kiều hối không phải nguồn ổn định tuyệt đối. Bài học là giữ nợ trong ngưỡng an toàn, ưu tiên vay dài hạn và ưu đãi, dùng vốn vay cho dự án tạo ra ngoại tệ, và tích lũy dự trữ ngoại hối đủ lớn.",
+      "lesson": "Vay ngoại tệ để tiêu và làm dự án kém hiệu quả, cộng với dự trữ mỏng, thì một cú sốc là đủ vỡ nợ.",
+      "sources": ["Slide Chương 6 (khủng hoảng nợ, ngưỡng an toàn)", "Thông báo tạm ngừng trả nợ nước ngoài của Sri Lanka (4/2022); chương trình EFF của IMF (3/2023)"]
+    },
+    "simple": {
+      "oneLine": "Nợ nước ngoài là tiền vay của nước ngoài, phải trả cả gốc lẫn lãi bằng ngoại tệ. Kiều hối là tiền người thân làm việc ở nước ngoài gửi về, không phải trả lại.",
+      "story": [
+        "Một gia đình vay ngân hàng mua máy cày làm ruộng. Máy cày làm ra tiền nên trả nợ đều: vay như thế là tốt. Nhưng nếu vay để mua xe sang, đi du lịch, rồi vay chỗ mới trả chỗ cũ, thì đến lúc không ai cho vay nữa là vỡ nợ. Sri Lanka năm 2022 đúng là như vậy.",
+        "Kiều hối giống người anh đi làm ở Nhật, tháng nào cũng gửi tiền về. Rất quý vì không phải trả lại, giúp cả nhà có tiền ăn học. Nhưng nếu cả nhà chỉ trông vào tiền anh gửi mà không ai đi làm, thì khi anh mất việc (như mùa dịch), cả nhà lao đao. Tiền gửi về nên dùng để làm ăn, học hành, đừng chỉ để tiêu xài."
+      ],
+      "glossary": [
+        {"term": "Rủi ro tỷ giá", "like": "nợ bằng đô, tiền đồng mất giá thì phải trả nhiều tiền đồng hơn"},
+        {"term": "Khủng hoảng nợ", "like": "đến hạn mà không có đủ ngoại tệ để trả"},
+        {"term": "Ngưỡng an toàn nợ", "like": "mức nợ còn kham nổi so với GDP và so với xuất khẩu"},
+        {"term": "Bệnh Hà Lan", "like": "ngoại tệ đổ về quá nhiều làm nội tệ lên giá, hàng xuất khẩu khó bán"},
+        {"term": "Chi phí chuyển tiền", "like": "phí gửi tiền về nước: phí càng thấp thì kiều hối đi qua kênh chính thức càng nhiều"}
+      ],
+      "remember": "Vay để LÀM RA TIỀN thì tốt, vay để TIÊU thì nguy. Kiều hối: dùng để ĐẦU TƯ, đừng chỉ để TIÊU."
+    }
+  },
+  {
+    "id": "essay-16",
+    "caseStudy": {
+      "title": "Ngân hàng Chính sách xã hội: “cắt” vòng luẩn quẩn nghèo đói",
+      "place": "Việt Nam · từ 2002",
+      "point": 3,
+      "paragraph": "Ngân hàng Chính sách xã hội (NHCSXH) được thành lập năm 2002 theo Quyết định 131/2002/QĐ-TTg, cùng với Nghị định 78/2002/NĐ-CP về tín dụng đối với người nghèo và các đối tượng chính sách khác. NHCSXH cho vay với lãi suất ưu đãi và không đòi tài sản bảo đảm với các món vay nhỏ. Việc cho vay đi qua các tổ tiết kiệm và vay vốn do hội đoàn thể ở thôn, xã quản lý, nên chi phí thông tin thấp và người vay được giám sát sát sao. Một hộ nghèo vay vốn mua giống, con bò hoặc học nghề có thể tăng thu nhập, từ đó gửi tiết kiệm và tái đầu tư. Đây chính là cách hệ thống tài chính phá vòng luẩn quẩn nghèo đói của Nurkse ở khâu tiết kiệm – đầu tư: thu nhập thấp không còn kéo theo đầu tư thấp, vì tài chính cho phép hộ gia đình đầu tư trước khi tích lũy đủ. Tuy nhiên, tín dụng chính sách chỉ hiệu quả khi đi cùng hướng dẫn cách làm ăn và đầu ra cho sản phẩm. Nếu cho vay dàn trải hoặc tiền bị dùng sai mục đích, hộ vay có thể lại rơi vào nợ nần.",
+      "lesson": "Tài chính cho người nghèo “đầu tư trước, trả sau” là cái kéo cắt vòng luẩn quẩn, nhưng phải đi kèm hướng dẫn làm ăn.",
+      "sources": ["Quyết định 131/2002/QĐ-TTg", "Nghị định 78/2002/NĐ-CP", "Nurkse (1953)"]
+    },
+    "simple": {
+      "oneLine": "Nước nghèo hay mắc kẹt trong một vòng tròn: nghèo → không để dành được → không có tiền đầu tư → làm ăn năng suất thấp → lại nghèo. Tài chính giúp cắt vòng tròn đó bằng cách cho vay trước để làm ăn.",
+      "story": [
+        "Chị Lan ở quê kiếm mỗi tháng vừa đủ ăn, không dư đồng nào. Không dư thì không mua được con bò; không có bò thì chỉ cày thuê, thu nhập mãi thấp. Năm này qua năm khác vẫn vậy. Đó là “vòng luẩn quẩn nghèo đói” của Nurkse.",
+        "Rồi chị được vay vốn ưu đãi qua tổ vay vốn của hội phụ nữ và mua một con bò sinh sản. Vài năm sau có thêm bê, chị bán đi trả nợ mà vẫn còn dư, rồi bắt đầu gửi tiết kiệm. Tài chính đã giúp chị “đầu tư trước, trả sau” và phá được vòng tròn.",
+        "Nhân lên hàng triệu hộ thì cả nền kinh tế tăng trưởng (tài chính DẪN DẮT). Chiều ngược lại cũng đúng: kinh tế khá lên thì người dân cần nhiều dịch vụ ngân hàng hơn, và hệ thống tài chính phát triển THEO SAU."
+      ],
+      "glossary": [
+        {"term": "Vòng luẩn quẩn nghèo đói", "like": "nghèo → ít tiết kiệm → ít đầu tư → năng suất thấp → lại nghèo"},
+        {"term": "Tài chính dẫn dắt (supply-leading)", "like": "có ngân hàng trước, kinh tế phát triển sau"},
+        {"term": "Tài chính theo sau (demand-following)", "like": "kinh tế phát triển trước, nhu cầu ngân hàng tăng theo"},
+        {"term": "Tích lũy vốn", "like": "để dành dần để có máy móc, công cụ làm ăn"}
+      ],
+      "remember": "Tài chính là CÁI KÉO cắt vòng nghèo ở khâu TIẾT KIỆM → ĐẦU TƯ."
+    }
+  }
+]
