@@ -205,6 +205,40 @@ if (Test-Path $hbPath) {
   }
 }
 
+# ---------- Tu luan: case study + giai thich de hieu (essay_extra.json) ----------
+$exPath = Join-Path $dataFull 'essay_extra.json'
+$exCount = 0; $exFlags = 0
+if (Test-Path $exPath) {
+  $exRaw = ReadUtf8 "$DataDir/essay_extra.json" | ConvertFrom-Json
+  $ex = @($exRaw | ForEach-Object { $_ })
+  $exIds = @{}
+  foreach ($x in $ex) {
+    $L = "Mo rong $($x.id)"
+    if ($exIds.ContainsKey($x.id)) { Err "$L : id trung" } else { $exIds[$x.id] = $true }
+    $q = $es | Where-Object { $_.id -eq $x.id }
+    if (-not $q) { Err "$L : khong co cau tu luan nay"; continue }
+    $exCount++
+    $c = $x.caseStudy
+    if (-not $c) { Err "$L : thieu case study" }
+    else {
+      if (-not (N $c.title) -or -not (N $c.lesson)) { Err "$L : case study thieu tieu de hoac bai hoc" }
+      if (@($q.outline | ForEach-Object { $_.point }) -notcontains $c.point) { Err "$L : case study chen vao y '$($c.point)' khong ton tai" }
+      $w = (N $c.paragraph).Split(' ').Count
+      if ($w -lt 100 -or $w -gt 260) { Err "$L : doan case study $w chu (can 100-260)" }
+      $exFlags += ([regex]::Matches($c.paragraph, '\[C\S+ KI\S+M TRA')).Count
+    }
+    $s = $x.simple
+    if (-not $s) { Err "$L : thieu phan giai thich de hieu" }
+    else {
+      if (-not (N $s.oneLine) -or -not (N $s.remember)) { Err "$L : giai thich thieu 'noi gon' hoac 'nho 1 cau'" }
+      if (@($s.story).Count -lt 2) { Err "$L : vi du doi thuong can it nhat 2 doan" }
+      if (@($s.glossary).Count -lt 3) { Err "$L : can it nhat 3 tu kho duoc giai thich" }
+      foreach ($g in $s.glossary) { if (-not (N $g.term) -or -not (N $g.like)) { Err "$L : dong giai nghia bi trong" } }
+    }
+  }
+  foreach ($q in $es) { if (-not $exIds.ContainsKey($q.id)) { Err "$($q.id) : chua co case study va giai thich de hieu" } }
+} else { Warn "Chua co data/essay_extra.json (case study + giai thich de hieu)" }
+
 # ---------- Du cau de tao de luyen tap ----------
 # exam.js lay 7 TN + 3 D/S + 2 TL, uu tien moi chuong mot cau
 if (@($mcq).Count -lt 7 -or @($tf).Count -lt 3 -or @($es).Count -lt 2) { Err "Khong du cau de tao de luyen tap (can 7 TN, 3 D/S, 2 TL)" }
@@ -266,6 +300,7 @@ if ($mcq.Count -ne 96) { Warn "Chua du 96 cau trac nghiem" }
 if ($tf.Count -ne 32) { Warn "Chua du 32 cau dung/sai" }
 if ($es.Count -ne 16) { Warn "Chua du 16 cau tu luan" }
 Write-Host ("Flashcard: {0} the · So tay: {1} cong thuc" -f $fc.Count, $hbCount)
+Write-Host ("Tu luan mo rong: {0}/{1} cau co case study + giai thich de hieu ({2} cho danh dau CAN KIEM TRA)" -f $exCount, @($es).Count, $exFlags)
 Write-Host ""
 foreach ($w in $warns) { Write-Host "  [CANH BAO] $w" -ForegroundColor Yellow }
 foreach ($e in $errors) { Write-Host "  [LOI] $e" -ForegroundColor Red }
