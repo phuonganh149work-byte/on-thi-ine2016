@@ -11,7 +11,7 @@ Website ôn thi môn **Tài chính cho phát triển (INE2016)**, HK I 2026–20
 | **Bảng điều khiển** | Tiến độ theo chương, chủ đề yếu nhất, nút “học tiếp” (phím `Enter`). |
 | **Trắc nghiệm / Đúng–Sai** | Lọc theo chương, tag, trạng thái; nút **🔀 Bắt đầu ngẫu nhiên** trộn thứ tự câu; tùy chọn đảo phương án A–D. Trả lời xong hiện giải thích, lý do các phương án sai, bài tính, câu trùng. |
 | **Luyện lại câu sai** | Câu làm sai tự vào hàng đợi, quay lại sau 2–3 câu; đúng 2 lần liên tiếp thì rời hàng đợi. |
-| **Tự luận** | 4 tầng: dàn ý → keywords + mẹo nhớ → đáp án hoàn chỉnh (chế độ *Học thuộc* che keyword) → tự chấm theo keyword. Nút **🔀 Câu ngẫu nhiên** (phím `R`). |
+| **Tự luận** | Mục **💡 Hiểu nhanh** (giải thích siêu dễ hiểu: nói gọn 1 câu, ví dụ đời thường, bảng “từ khó → nói kiểu đời thường”, mẹo nhớ), rồi 4 tầng: dàn ý → keywords + mẹo nhớ → đáp án hoàn chỉnh **kèm 1 case study thực tế** (ghi rõ nên chèn vào ý mấy; chế độ *Học thuộc* che keyword) → tự chấm theo keyword. Nút **🔀 Câu ngẫu nhiên** (phím `R`). |
 | **Luyện đề** | 7 trắc nghiệm + 3 đúng/sai + 2 tự luận, đồng hồ 60 phút (chỉnh được), tự nộp khi hết giờ, biểu đồ lịch sử, in đề kèm đáp án. Mặc định đảo thứ tự câu trong mỗi phần và đảo phương án A–D (tắt được); đáp án trên đề in ghi theo chữ cái sau khi đảo. |
 | **Flashcard** | 46 khái niệm; `Space` lật, `1` đã thuộc, `2` chưa thuộc, `←` `→` chuyển thẻ. |
 | **Sổ tay công thức** | Công thức + ví dụ lấy từ đề cương + ngưỡng hay gặp; in được. |
@@ -44,6 +44,7 @@ data/meta.json        tên 7 chương
 data/mcq.json         96 câu trắc nghiệm
 data/truefalse.json   32 câu đúng/sai
 data/essays.json      16 câu tự luận
+data/essay_extra.json case study + giải thích siêu dễ hiểu cho từng câu tự luận
 data/flashcards.json  flashcard
 data/handbook.json    sổ tay công thức
 tools/serve.ps1       máy chủ chạy thử trên máy
@@ -148,6 +149,20 @@ Giống trắc nghiệm, nhưng thay `question/options/distractors` bằng:
 - Chế độ *Học thuộc*: phần đó bị che, bấm để hiện.
 - Tự chấm: bài làm chứa `term` hoặc một trong `aliases` (không phân biệt hoa/thường, chấp nhận gõ thiếu dấu) thì keyword được tính. `point` cho biết keyword thuộc ý nào trong dàn ý.
 - Nếu keyword đứng đầu câu và phải viết hoa, hãy đổi câu (ví dụ “Cơ chế [[tài chính kết hợp]] …”) thay vì sửa `term`.
+
+**Case study và giải thích dễ hiểu** (`data/essay_extra.json`, mỗi câu tự luận một mục cùng `id`):
+
+```json
+{
+  "id": "essay-17",
+  "caseStudy": { "title": "…", "place": "Việt Nam · 2022", "point": 3,
+    "paragraph": "Đoạn 100–260 chữ, viết sẵn để chèn vào bài.", "lesson": "…", "sources": ["…"] },
+  "simple": { "oneLine": "Nói gọn 1 câu", "story": ["đoạn 1", "đoạn 2"],
+    "glossary": [{ "term": "Từ khó", "like": "nói kiểu đời thường" }], "remember": "Mẹo nhớ" }
+}
+```
+
+`point` là ý (1–4) nên chèn case study vào. Số liệu chưa chắc chắn thì viết thêm `[CẦN KIỂM TRA]`; web sẽ hiện thành nhãn vàng.
 
 ### 4.5. Flashcard (`data/flashcards.json`)
 

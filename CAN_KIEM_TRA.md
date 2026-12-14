@@ -49,6 +49,20 @@ Trạng thái: ☐ chưa kiểm tra · ☑ đã kiểm tra
 | TL 5 | Tiết kiệm/GDP ~41% (2013) → ~29% (2023) | Slide Chương 3 (số liệu GSO) | ☐ |
 | TL 14 | Năm cấp phép nhà máy Samsung tại Bắc Ninh (2008) và Thái Nguyên (2013) – đã gắn [CẦN KIỂM TRA] trong đáp án | Chưa có nguồn | ☐ |
 
+### Case study tự luận (`data/essay_extra.json`)
+
+Case study được thêm vào để làm dẫn chứng; đây không phải đáp án trong đề cương. Các mốc thời gian và văn bản pháp luật dưới đây là kiến thức phổ biến. Riêng những số liệu chưa chắc chắn đã được gắn [CẦN KIỂM TRA] ngay trên web:
+
+| Câu | Số liệu cần đối chiếu | Gợi ý nguồn | Trạng thái |
+|---|---|---|---|
+| TL 3 | Công suất điện mặt trời khoảng 16.500 MW cuối năm 2020 | Báo cáo EVN năm 2020 | ☐ |
+| TL 9 | Rupee xuống khoảng 68 rupee/USD cuối tháng 8/2013 | Dữ liệu tỷ giá của RBI | ☐ |
+| TL 11 | Tỷ lệ viện trợ không hoàn lại và vốn vay trong gói JETP 15,5 tỷ USD | Kế hoạch huy động nguồn lực JETP (RMP, 12/2023) | ☐ |
+| TL 12 | Năm TYM được cấp phép là tổ chức tài chính vi mô (2010) | Website TYM, Ngân hàng Nhà nước | ☐ |
+| TL 13 | Hàn Quốc 1998: khoảng 3,5 triệu người góp khoảng 227 tấn vàng | Báo chí, tài liệu về khủng hoảng 1997–1998 | ☐ |
+
+Các số khác trong case study cũng nên đối chiếu nếu định trích nguyên văn trong bài thi: bồi thường 500 triệu USD (TL 1), khoảng 10.000 tỷ đồng của 9 đợt trái phiếu Tân Hoàng Minh (TL 2), tổng mức đầu tư metro số 1 là 17.388 → 47.325 tỷ đồng (TL 8), và 2% hộ thoát nghèo trong nghiên cứu M-Pesa (TL 10).
+
 ## D. Đáp án có vẻ cần xem lại
 
 Chưa phát hiện đáp án nào sai trong TN 1–96 và Đ/S 1–32. Các điểm dưới đây không đổi đáp án, chỉ cần lưu ý:
