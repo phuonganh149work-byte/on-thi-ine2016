@@ -255,6 +255,24 @@ details.tier[open] > summary { border-bottom: 1px solid var(--border); }
 .chip.found { border-color: var(--ok); background: var(--ok-soft); color: var(--ok); font-weight: 600; }
 .chip.miss { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
 .mnemo { background: var(--primary-soft); padding: .6rem .9rem; border-radius: 8px; margin-top: .5rem; font-size: .95rem; }
+/* Case study trong đáp án hoàn chỉnh */
+.case-box {
+  margin: .4rem 0 1rem; padding: .9rem 1.1rem; border-radius: 10px;
+  border: 1px solid var(--border); border-left: 4px solid var(--ok); background: var(--ok-soft);
+}
+.case-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; }
+.case-tag { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--ok); }
+.case-text { font-family: var(--font-text); font-size: 1.02rem; line-height: 1.75; text-align: justify; margin: .3rem 0 .6rem; }
+.case-lesson { margin: 0 0 .4rem; }
+/* Hiểu nhanh */
+details.tier-simple { border-color: var(--primary-2); }
+.simple { font-size: 1.02rem; line-height: 1.7; }
+.simple h3 { font-size: .95rem; margin: 1.1rem 0 .4rem; }
+.simple p { margin: 0 0 .6rem; }
+.simple-one { background: var(--primary-soft); border-radius: 8px; padding: .7rem .9rem; font-size: 1.05rem; }
+table.simple-gloss { width: 100%; border-collapse: collapse; font-size: .96rem; }
+.simple-gloss th, .simple-gloss td { text-align: left; vertical-align: top; padding: .45rem .6rem; border-bottom: 1px solid var(--border); }
+.simple-gloss th { width: 32%; font-weight: 600; color: var(--primary); }
 .essay-text { font-family: var(--font-text); font-size: 1.04rem; line-height: 1.8; }
 .essay-text p { margin: 0 0 1rem; text-align: justify; }
 .essay-text .kw { font-weight: 700; color: var(--primary); }
