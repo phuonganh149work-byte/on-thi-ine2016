@@ -10,6 +10,7 @@ export const DB = {
   essays: [],
   flashcards: [],
   handbook: null,
+  essayExtra: new Map(), // case study + giải thích dễ hiểu cho từng câu tự luận
   byId: new Map(),   // tra cứu nhanh mọi câu theo id
 };
 
@@ -25,14 +26,16 @@ async function getJSON(path, optional = false) {
 }
 
 export async function loadAll() {
-  const [meta, mcq, tf, essays, flash, handbook] = await Promise.all([
+  const [meta, mcq, tf, essays, flash, handbook, extra] = await Promise.all([
     getJSON('data/meta.json'),
     getJSON('data/mcq.json'),
     getJSON('data/truefalse.json'),
     getJSON('data/essays.json'),
     getJSON('data/flashcards.json', true),
     getJSON('data/handbook.json', true),
+    getJSON('data/essay_extra.json', true),
   ]);
+  DB.essayExtra = new Map((extra || []).map(x => [x.id, x]));
   DB.meta = meta;
   DB.mcq = mcq.sort((a, b) => a.number - b.number);
   DB.tf = tf.sort((a, b) => a.number - b.number);
