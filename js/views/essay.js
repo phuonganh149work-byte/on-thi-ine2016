@@ -1,7 +1,8 @@
 // =========================================================
 // essay.js – Tự luận: danh sách 16 câu và trang chi tiết 4 tầng
 //   1. Dàn ý cấu trúc chuẩn   2. Keywords học thuộc
-//   3. Đáp án hoàn chỉnh (có chế độ Học thuộc: che keyword)   4. Tự chấm
+//   3. Đáp án hoàn chỉnh (có chế độ Học thuộc: che keyword) + case study   4. Tự chấm
+//   Thêm mục "Hiểu nhanh" (giải thích siêu dễ hiểu) lấy từ data/essay_extra.json
 // =========================================================
 import { DB, chapterShort } from '../data.js';
 import * as store from '../store.js';
@@ -81,6 +82,39 @@ export function answerHTML(q, cloze) {
     (_, w) => cloze ? `<span class="cloze" title="Bấm để hiện">${w}</span>` : `<span class="kw">${w}</span>`)}</p>`).join('')}</div>`;
 }
 
+// Đánh dấu [CẦN KIỂM TRA ...] trong văn bản đã escape thành nhãn cảnh báo
+const flagCheck = s => s.replace(/\[CẦN KIỂM TRA([^\]]*)\]/g, '<span class="badge warn">CẦN KIỂM TRA$1</span>');
+
+// Case study: hộp riêng nằm cuối đáp án hoàn chỉnh, ghi rõ nên chèn vào ý mấy
+export function caseStudyHTML(q) {
+  const c = DB.essayExtra.get(q.id)?.caseStudy;
+  if (!c) return '';
+  const pt = q.outline.find(o => o.point === c.point);
+  return `<div class="case-box">
+    <div class="case-head"><span class="case-tag">📌 Case study</span><b>${esc(c.title)}</b>
+      <span class="muted small">${esc(c.place)}</span></div>
+    ${pt ? `<p class="small muted" style="margin:.2rem 0 .5rem">Chèn vào <b>ý ${pt.point}. ${esc(pt.title)}</b> để bài có dẫn chứng thực tế.</p>` : ''}
+    <p class="case-text">${flagCheck(esc(c.paragraph))}</p>
+    <p class="case-lesson">➜ <b>Bài học:</b> ${esc(c.lesson)}</p>
+    ${c.sources && c.sources.length ? `<p class="small muted">Nguồn: ${c.sources.map(esc).join(' · ')}</p>` : ''}
+  </div>`;
+}
+
+// Giải thích siêu dễ hiểu
+export function simpleHTML(q) {
+  const s = DB.essayExtra.get(q.id)?.simple;
+  if (!s) return '<p class="muted">Chưa có phần giải thích cho câu này.</p>';
+  return `<div class="simple">
+    <div class="simple-one">🎯 <b>Nói gọn:</b> ${esc(s.oneLine)}</div>
+    <h3>🏠 Hình dung thế này</h3>
+    ${s.story.map(p => `<p>${esc(p)}</p>`).join('')}
+    <h3>📖 Từ khó → nói kiểu đời thường</h3>
+    <table class="simple-gloss"><tbody>${s.glossary.map(g => `<tr><th>${esc(g.term)}</th><td>${esc(g.like)}</td></tr>`).join('')}</tbody></table>
+    <div class="mnemo">💡 <b>Nhớ 1 câu:</b> ${esc(s.remember)}</div>
+    <p class="small muted">Tình huống trong phần “Hình dung thế này” là ví dụ minh họa để dễ hiểu, không phải số liệu thật. Khi viết bài thi, dùng đáp án hoàn chỉnh và case study.</p>
+  </div>`;
+}
+
 export function wordCount(q) {
   return q.answer.join(' ').replace(/\[\[|\]\]/g, '').trim().split(/\s+/).length;
 }
@@ -105,6 +139,7 @@ function renderDetail(root, id) {
       <div class="q-text">${esc(q.question)}</div>
       ${q.needsReview && q.reviewNote ? `<div class="warn-box"><b>⚠ Cần kiểm tra:</b> ${esc(q.reviewNote)}</div>` : ''}
 
+      <details class="tier tier-simple" id="t0"><summary>💡 Hiểu nhanh: giải thích siêu dễ hiểu</summary><div class="tier-body">${simpleHTML(q)}</div></details>
       <details class="tier"><summary>1. Dàn ý cấu trúc chuẩn</summary><div class="tier-body">${outlineHTML(q)}</div></details>
       <details class="tier"><summary>2. Keywords học thuộc (${q.keywords.length})</summary><div class="tier-body">${keywordsHTML(q)}</div></details>
       <details class="tier" id="t3"><summary>3. Đáp án hoàn chỉnh (~${wordCount(q)} chữ)</summary><div class="tier-body">
@@ -113,6 +148,7 @@ function renderDetail(root, id) {
           <button class="btn ghost small" id="reveal-all" hidden>Hiện tất cả</button>
         </div>
         <div id="ans">${answerHTML(q, false)}</div>
+        ${caseStudyHTML(q)}
         ${q.sources && q.sources.length ? `<p class="small muted">Căn cứ: ${q.sources.map(esc).join(' · ')}</p>` : ''}
       </div></details>
       <details class="tier" id="t4"><summary>4. Tự chấm ${best ? `· tốt nhất ${vn(best.best, 2)}/10` : ''}</summary><div class="tier-body">
