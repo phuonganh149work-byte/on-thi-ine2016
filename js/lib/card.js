@@ -55,7 +55,7 @@ export function tfOptionsHTML(q, choice, reveal) {
     const right = (val === 'T') === q.answer;
     if (choice === val) cls += ' picked';
     if (reveal) { if (right) cls += ' correct'; else if (choice === val) cls += ' wrong'; }
-    return `<button class="${cls}" data-key="${val}" ${reveal ? 'disabled' : ''}>${text} <span class="muted small">(${hint})</span></button>`;
+    return `<button class="${cls}" data-key="${val}" ${reveal ? 'disabled' : ''}>${text} <span class="muted small kbd-only">(${hint})</span></button>`;
   };
   return `<div class="tf-options">${btn('T', 'Đúng', 'phím Đ / 1')}${btn('F', 'Sai', 'phím S / 2')}</div>`;
 }
@@ -130,7 +130,7 @@ export function personalHTML(q) {
   return `<div class="personal no-print">
     <div class="btn-row" style="margin-bottom:.5rem">
       <button class="btn ghost small js-bm" data-id="${q.id}">${bm ? '★ Đã bookmark' : '☆ Bookmark'}</button>
-      <span class="muted small">Phím <kbd>B</kbd></span>
+      <span class="muted small kbd-only">Phím <kbd>B</kbd></span>
     </div>
     <textarea class="js-note" data-id="${q.id}" placeholder="Ghi chú riêng cho câu này (tự lưu trên máy bạn)…">${esc(s.notes[q.id] || '')}</textarea>
   </div>`;

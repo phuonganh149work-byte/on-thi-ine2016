@@ -50,9 +50,9 @@ export function startPlayer(root, opt) {
         ${q.kind === 'tf' ? card.tfOptionsHTML(q, occ.choice, answered) : card.mcqOptionsHTML(q, occ.order, occ.choice, answered)}
         <div id="fb">${answered ? card.feedbackHTML(q, occ.choice, occ.order) : ''}</div>
         ${answered ? card.personalHTML(q) : ''}
-        <div class="q-nav no-print">
+        <div class="q-nav q-nav-sticky no-print">
           <button class="btn ghost" id="prev" ${idx === 0 ? 'disabled' : ''}>← Câu trước</button>
-          <span class="muted small">${answered ? 'Nhấn <kbd>Enter</kbd> để sang câu tiếp' : (q.kind === 'tf' ? 'Phím <kbd>Đ</kbd>/<kbd>S</kbd> hoặc <kbd>1</kbd>/<kbd>2</kbd>' : 'Phím <kbd>1</kbd>–<kbd>4</kbd> hoặc <kbd>A</kbd>–<kbd>D</kbd>')}</span>
+          <span class="muted small kbd-only">${answered ? 'Nhấn <kbd>Enter</kbd> để sang câu tiếp' : (q.kind === 'tf' ? 'Phím <kbd>Đ</kbd>/<kbd>S</kbd> hoặc <kbd>1</kbd>/<kbd>2</kbd>' : 'Phím <kbd>1</kbd>–<kbd>4</kbd> hoặc <kbd>A</kbd>–<kbd>D</kbd>')}</span>
           <button class="btn" id="next">${answered ? (idx + 1 >= seq.length ? 'Xem kết quả' : 'Câu tiếp →') : 'Bỏ qua →'}</button>
         </div>
       </div>
@@ -62,7 +62,7 @@ export function startPlayer(root, opt) {
     </div>`;
 
     root.querySelectorAll('.opt[data-key]').forEach(b => b.addEventListener('click', () => answer(b.dataset.key)));
-    root.querySelector('#prev').addEventListener('click', () => { if (idx > 0) { idx--; draw(); } });
+    root.querySelector('#prev').addEventListener('click', () => { if (idx > 0) { idx--; draw(); window.scrollTo(0, 0); } });
     root.querySelector('#next').addEventListener('click', next);
     root.querySelector('#exit').addEventListener('click', () => { idx = seq.length; draw(); });
     card.bindPersonal(root);
@@ -101,6 +101,7 @@ export function startPlayer(root, opt) {
   function next() {
     if (idx < seq.length) idx++;
     draw();
+    window.scrollTo(0, 0);
   }
 
   function drawSummary() {
