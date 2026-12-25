@@ -20,6 +20,8 @@ Website ôn thi môn **Tài chính cho phát triển (INE2016)**, HK I 2026–20
 
 **Phím tắt khi làm câu:** `1`–`4` hoặc `A`–`D` chọn phương án · `Đ`/`S` (hoặc `1`/`2`) đúng/sai · `Enter` câu tiếp · `B` bookmark (sau khi đã trả lời; trước đó `B` là chọn phương án B).
 
+**Trên điện thoại:** mở cùng đường link. Bấm **☰** ở góc trái để mở menu, **⌕** ở góc phải để tìm kiếm; khi làm bài, nút *Câu trước / Câu tiếp* luôn nằm cuối màn hình. Tiến độ trên điện thoại và máy tính lưu riêng, muốn chuyển thì dùng *Xuất / Nhập tiến độ*.
+
 **Nhãn cần chú ý**
 
 - **⚠ Cần đối chiếu giáo trình**: đáp án theo file đáp án đã soát, nhưng có điểm chưa thống nhất giữa tài liệu. Xem [CAN_KIEM_TRA.md](CAN_KIEM_TRA.md).
@@ -35,7 +37,7 @@ Website ôn thi môn **Tài chính cho phát triển (INE2016)**, HK I 2026–20
 ```
 index.html            trang duy nhất (ứng dụng một trang, điều hướng bằng #/...)
 css/style.css         giao diện (màu, sáng/tối, bản in)
-js/app.js             khởi động, điều hướng, sáng/tối
+js/app.js             khởi động, menu điện thoại, điều hướng, sáng/tối
 js/data.js            tải data/*.json
 js/store.js           lưu tiến độ (localStorage, khóa 'ine2016:v1')
 js/lib/               dùng chung: thẻ câu hỏi, chấm tự luận, phím tắt, tiện ích
