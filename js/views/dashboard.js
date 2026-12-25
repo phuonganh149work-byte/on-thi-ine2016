@@ -78,7 +78,7 @@ export function render(root) {
       <div class="card">
         <div class="btn-row" style="justify-content:space-between"><h2 style="margin:0">Tiến độ theo chương</h2>
           <div class="legend"><span><i style="background:var(--primary-2);opacity:.35"></i>đã làm</span><span><i style="background:var(--ok)"></i>đúng</span></div></div>
-        <table class="tbl" style="margin-top:.5rem"><thead><tr><th>Chương</th><th>Số câu</th><th style="width:34%">Tiến độ</th><th>Đã làm</th><th>Đúng</th></tr></thead><tbody>
+        <table class="tbl tbl-chapters" style="margin-top:.5rem"><thead><tr><th>Chương</th><th>Số câu</th><th style="width:34%">Tiến độ</th><th>Đã làm</th><th>Đúng</th></tr></thead><tbody>
         ${DB.meta.chapters.map(c => {
           const st = statOf(all.filter(q => q.chapter === c.id), s);
           return `<tr><td><a href="#/mcq?chapter=${c.id}">${esc(c.short)}</a> <span class="muted small">${esc(c.name)}</span></td>

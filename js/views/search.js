@@ -75,6 +75,7 @@ export function render(root) {
     out.innerHTML = hits.slice(0, 80).map(q => itemHTML(q, term)).join('');
   };
   input.addEventListener('input', run);
-  input.focus();
+  // Điện thoại: không tự bật bàn phím che mất trang
+  if (!matchMedia('(pointer: coarse)').matches) input.focus();
   run();
 }

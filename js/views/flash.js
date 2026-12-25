@@ -48,15 +48,15 @@ export function render(root) {
       ${s.flash[c.id] ? `<span class="badge ${s.flash[c.id] === 'known' ? 'ok' : 'warn'}">${s.flash[c.id] === 'known' ? 'Đã thuộc' : 'Chưa thuộc'}</span>` : ''}</div>
     <div class="flashcard ${sess.flipped ? 'flipped' : ''}" id="fc" tabindex="0" role="button" aria-label="Lật thẻ">
       <div class="fc-face fc-front"><span class="badge">${esc(chapterShort(c.chapter))}</span>
-        <div class="fc-term">${esc(c.front)}</div><div class="muted small">Bấm để lật · phím <kbd>Space</kbd></div></div>
+        <div class="fc-term">${esc(c.front)}</div><div class="muted small">Bấm để lật<span class="kbd-only"> · phím <kbd>Space</kbd></span></div></div>
       <div class="fc-face fc-back"><span class="badge">${esc(chapterShort(c.chapter))}</span>
         <div class="fc-term small-term">${esc(c.front)}</div><div class="fc-def">${esc(c.back)}</div>
         ${c.related && c.related.length ? `<div class="small muted">Câu liên quan: ${c.related.map(id => DB.byId.get(id)).filter(Boolean)
           .map(q => `<a href="${q.kind === 'essay' ? '#/essay/' + q.id : '#/q/' + q.id}">${label(q)}</a>`).join(', ')}</div>` : ''}</div>
     </div>
-    <div class="q-nav">
+    <div class="q-nav fc-nav">
       <button class="btn ghost" id="prev" ${sess.i ? '' : 'disabled'}>← Trước</button>
-      <div class="btn-row"><button class="btn danger" id="no">✗ Chưa thuộc <kbd>2</kbd></button><button class="btn ok-btn" id="yes">✓ Đã thuộc <kbd>1</kbd></button></div>
+      <div class="btn-row"><button class="btn danger" id="no">✗ Chưa thuộc <kbd class="kbd-only">2</kbd></button><button class="btn ok-btn" id="yes">✓ Đã thuộc <kbd class="kbd-only">1</kbd></button></div>
       <button class="btn ghost" id="next" ${sess.i < cards.length - 1 ? '' : 'disabled'}>Sau →</button>
     </div>`}
   </div>`;

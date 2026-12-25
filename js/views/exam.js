@@ -112,11 +112,11 @@ function renderHome(root) {
     </div>
 
     ${s.exams.length ? `<div class="card" style="margin-top:1rem"><h2 style="margin-top:0">Lịch sử (${s.exams.length} đề)</h2>
-      <table class="tbl"><thead><tr><th>#</th><th>Thời điểm</th><th>TN + Đ/S</th><th>Tự luận (TB)</th><th>Thời gian</th><th></th></tr></thead><tbody>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>#</th><th>Thời điểm</th><th>TN + Đ/S</th><th>Tự luận (TB)</th><th>Thời gian</th><th></th></tr></thead><tbody>
       ${s.exams.map((e, i) => ({ e, i })).reverse().map(({ e, i }) => `<tr><td>${i + 1}</td><td>${fmtDate(e.t)}</td>
         <td><b>${e.score}</b>/${e.total}</td><td>${vn(e.essayAvg, 2)}/10</td><td>${e.minutes} / ${e.limit} phút</td>
         <td><a href="#/exam/result/${i}">Xem lại</a></td></tr>`).join('')}
-      </tbody></table></div>` : ''}
+      </tbody></table></div></div>` : ''}
   </div>`;
 
   const $ = q => root.querySelector(q);
@@ -175,7 +175,7 @@ function chartHTML(exams) {
       <text x="${x(last) + 9}" y="${y(obj[last]) + 4}" class="ch-lbl">${vn(obj[last], 1)} TN</text>
       <text x="${x(last) + 9}" y="${y(ess[last]) + (Math.abs(obj[last] - ess[last]) < 1.6 ? (ess[last] < obj[last] ? 14 : -6) : 4)}" class="ch-lbl">${vn(ess[last], 1)} TL</text>
     </svg>
-    <p class="small muted" style="margin:.2rem 0 0">Rê chuột lên từng điểm để xem chi tiết. Bảng lịch sử bên dưới có đủ số liệu.</p>`;
+    <p class="small muted" style="margin:.2rem 0 0"><span class="kbd-only">Rê chuột lên từng điểm để xem chi tiết. </span>Bảng lịch sử bên dưới có đủ số liệu.</p>`;
 }
 
 // ---------- Làm bài ----------
@@ -188,7 +188,7 @@ function renderRun(root) {
 
   root.innerHTML = `<div class="page">
     <div class="exam-bar no-print">
-      <div><b>Đề luyện tập</b> <span class="muted small">· ${act.limit} phút</span></div>
+      <div class="exam-bar-title"><b>Đề luyện tập</b> <span class="muted small">· ${act.limit} phút</span></div>
       <div class="qchips">${[...all, ...essays].map((q, i) => `<a href="#" data-go="x-${q.id}" class="qchip" id="chip-${q.id}">${i + 1}</a>`).join('')}</div>
       <div class="btn-row"><span class="timer" id="timer">--:--</span><button class="btn" id="submit">Nộp bài</button></div>
     </div>
@@ -239,7 +239,7 @@ function renderRun(root) {
   });
   root.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
-    root.querySelector('#' + CSS.escape(a.dataset.go)).scrollIntoView({ behavior: 'smooth', block: 'center' });
+    root.querySelector('#' + CSS.escape(a.dataset.go)).scrollIntoView({ behavior: 'smooth', block: matchMedia('(max-width: 900px)').matches ? 'start' : 'center' });
   }));
 
   const submit = (auto) => {

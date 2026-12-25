@@ -39,7 +39,7 @@ export function render(root) {
     </div>`).join('')}
 
     <div class="card" id="hb-nguong"><h2 style="margin-top:0">Ngưỡng hay gặp</h2>
-      <table class="tbl"><thead><tr><th>Chỉ tiêu</th><th>Ngưỡng</th><th>Căn cứ</th></tr></thead><tbody>
+      <table class="tbl tbl-stack"><thead><tr><th>Chỉ tiêu</th><th>Ngưỡng</th><th>Căn cứ</th></tr></thead><tbody>
       ${(hb.thresholds || []).map(t => `<tr><td><b>${esc(t.name)}</b>${links(t.related)}</td><td>${esc(t.value)}</td>
         <td class="small">${esc(t.basis)}${t.warn ? `<div class="warn-box" style="margin-top:.4rem">⚠ ${esc(t.warn)}</div>` : ''}</td></tr>`).join('')}
       </tbody></table></div>
