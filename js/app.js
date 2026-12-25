@@ -38,6 +38,11 @@ async function render() {
   clearKeyHandler();
   // Đánh dấu mục đang mở trên thanh bên
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('active', a.dataset.route === route));
+  // Tên mục đang mở trên thanh trên cùng (điện thoại)
+  const link = document.querySelector('#nav a.active');
+  const title = document.getElementById('topbar-page');
+  if (title) title.textContent = link ? link.firstChild.textContent.trim() : 'Ôn thi';
+  setMenu(false);
   try {
     if (view.leave) view.leave();
     app.innerHTML = '';
@@ -69,6 +74,17 @@ document.getElementById('theme-toggle').addEventListener('click', () => {
   store.setSetting('theme', t);
   applyTheme(t);
 });
+
+// ---------- Menu trượt trên điện thoại ----------
+const menuBtn = document.getElementById('menu-btn');
+function setMenu(open) {
+  document.body.classList.toggle('menu-open', open);
+  menuBtn?.setAttribute('aria-expanded', String(open));
+}
+menuBtn?.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
+document.getElementById('backdrop')?.addEventListener('click', () => setMenu(false));
+document.getElementById('nav').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
 // Khi in: mở mọi phần đang thu gọn (dàn ý, đáp án…) để bản in đầy đủ
 window.addEventListener('beforeprint', () => document.querySelectorAll('#app details').forEach(d => { d.open = true; }));
