@@ -48,7 +48,7 @@ export function renderPractice(root, kind, params) {
 
   root.innerHTML = `<div class="page">
     <div class="page-head"><div><h1>${TITLES[kind]}</h1>
-      <p class="muted">${list.length} câu trong đề cương. Chọn bộ lọc rồi bấm Bắt đầu.</p></div></div>
+      <p class="muted">${list.length} câu trong đề cương. Chọn bộ lọc rồi bấm Bắt đầu.${kind === 'tf' ? ' Mỗi câu phải chọn Đúng/Sai và viết giải thích thì mới xem được đáp án.' : ''}</p></div></div>
     <div class="card">
       <div class="filters">
         <label>Chương<select id="f-chapter"><option value="">Tất cả chương</option>${chapters}</select></label>

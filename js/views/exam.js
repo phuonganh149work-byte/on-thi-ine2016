@@ -11,6 +11,7 @@ import { DB, chapterShort } from '../data.js';
 import * as store from '../store.js';
 import { esc, shuffle, vn, fmtDate, toast } from '../lib/util.js';
 import { mcqOptionsHTML, tfOptionsHTML, statementHTML, feedbackHTML, isCorrect, headerHTML } from '../lib/card.js';
+import { whyInputHTML, whyShownHTML, enough, saveWhy, MIN_WORDS } from '../lib/why.js';
 import { grade } from '../lib/grader.js';
 import { outlineHTML, gradeResultHTML, answerHTML, TYPE } from './essay.js';
 
@@ -105,7 +106,7 @@ function renderHome(root) {
           <button class="btn" id="start" ${act ? 'disabled title="Hãy nộp hoặc bỏ đề đang làm dở trước"' : ''}>▶ Bắt đầu làm bài</button>
           <a class="btn ghost" href="#/exam/print">🖨 In đề ngẫu nhiên</a>
         </div>
-        <p class="small muted">Hết giờ, bài được nộp tự động. Câu trắc nghiệm và đúng/sai làm sai sẽ vào hàng đợi “Luyện lại câu sai”.
+        <p class="small muted">Hết giờ, bài được nộp tự động. Câu đúng/sai phải kèm giải thích (ít nhất ${MIN_WORDS} chữ), thiếu giải thích thì không được tính điểm. Câu trắc nghiệm và đúng/sai làm sai sẽ vào hàng đợi “Luyện lại câu sai”.
           Tự luận được chấm ước lượng theo keyword (mỗi câu /10).</p>
       </div>
       <div class="card"><h2 style="margin-top:0">Kết quả các lần làm</h2>${chartHTML(s.exams)}</div>
@@ -184,6 +185,7 @@ function renderRun(root) {
   if (!act) { location.hash = '#/exam'; return; }
   const mcqs = act.ids.mcq.map(byId), tfs = act.ids.tf.map(byId), essays = act.ids.essay.map(byId);
   const all = [...mcqs, ...tfs];
+  if (!act.tfWhy) act.tfWhy = {};          // đề tạo từ bản cũ chưa có phần giải thích
   let n = 0;
 
   root.innerHTML = `<div class="page">
@@ -199,7 +201,7 @@ function renderRun(root) {
     </div>
     <div class="card"><h2 style="margin-top:0">Phần II. Đúng/Sai (${tfs.length} câu)</h2>
       ${tfs.map(q => `<div class="exam-q" id="x-${q.id}"><div class="q-num">Câu ${++n} <span class="muted small">(Đ/S ${q.number} · ${esc(chapterShort(q.chapter))})</span></div>
-        ${statementHTML(q, false)}<div data-q="${q.id}">${tfOptionsHTML(q, act.answers[q.id] ?? null, false)}</div></div>`).join('')}
+        ${statementHTML(q, false)}<div data-q="${q.id}">${tfOptionsHTML(q, act.answers[q.id] ?? null, false)}</div>${whyInputHTML(q, act.tfWhy[q.id])}</div>`).join('')}
     </div>
     <div class="card"><h2 style="margin-top:0">Phần III. Tự luận (${essays.length} câu)</h2>
       ${essays.map(q => `<div class="exam-q" id="x-${q.id}"><div class="q-num">Câu ${++n} <span class="muted small">(TL ${q.number} · ${esc(chapterShort(q.chapter))} · ${TYPE[q.type]})</span></div>
@@ -212,7 +214,8 @@ function renderRun(root) {
 
   const save = () => store.setActiveExam(act);
   const refreshChip = id => {
-    const done = id.startsWith('essay') ? !!(act.essayText[id] || '').trim() : act.answers[id] != null;
+    const done = id.startsWith('essay') ? !!(act.essayText[id] || '').trim()
+      : act.answers[id] != null && (!id.startsWith('tf') || enough(act.tfWhy[id]));
     root.querySelector(`#chip-${id}`).classList.toggle('done', done);
   };
   [...all, ...essays].forEach(q => refreshChip(q.id));
@@ -237,6 +240,14 @@ function renderRun(root) {
     ta.addEventListener('input', () => { wc(); clearTimeout(t); t = setTimeout(() => { act.essayText[id] = ta.value; refreshChip(id); save(); }, 400); });
     ta.addEventListener('blur', () => { act.essayText[id] = ta.value; refreshChip(id); save(); });
   });
+  // Giải thích câu đúng/sai
+  root.querySelectorAll('.why-in').forEach(ta => {
+    const id = ta.dataset.why;
+    const keep = () => { act.tfWhy[id] = ta.value; refreshChip(id); save(); };
+    let t;
+    ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { if (ta.isConnected) keep(); }, 400); });
+    ta.addEventListener('blur', () => { if (store.get().activeExam === act) keep(); });
+  });
   root.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
     root.querySelector('#' + CSS.escape(a.dataset.go)).scrollIntoView({ behavior: 'smooth', block: matchMedia('(max-width: 900px)').matches ? 'start' : 'center' });
@@ -245,7 +256,13 @@ function renderRun(root) {
   const submit = (auto) => {
     // Lấy nốt chữ đang gõ dở (chưa kịp lưu do debounce)
     root.querySelectorAll('textarea.essay-in').forEach(ta => { act.essayText[ta.dataset.q] = ta.value; });
+    root.querySelectorAll('.why-in').forEach(ta => { act.tfWhy[ta.dataset.why] = ta.value; });
     if (!auto) {
+      const noWhy = tfs.filter(q => act.answers[q.id] != null && !enough(act.tfWhy[q.id]));
+      if (noWhy.length && !confirm(`Có ${noWhy.length} câu đúng/sai chưa viết đủ giải thích (ít nhất ${MIN_WORDS} chữ) nên sẽ không được tính điểm. Vẫn nộp bài?`)) {
+        root.querySelector(`#why-${noWhy[0].id}`).focus();
+        return;
+      }
       const blank = all.filter(q => act.answers[q.id] == null).length + essays.filter(q => !(act.essayText[q.id] || '').trim()).length;
       if (!confirm(blank ? `Còn ${blank} câu chưa làm. Vẫn nộp bài?` : 'Nộp bài và chấm điểm?')) return;
     }
@@ -277,7 +294,10 @@ function finish(act, mcqs, tfs, essays) {
   for (const q of [...mcqs, ...tfs]) {
     const c = act.answers[q.id];
     if (c == null) continue;               // câu bỏ trống: tính sai, không đưa vào hàng đợi
-    const ok = isCorrect(q, c);
+    // Đúng/sai: phải có cả lựa chọn đúng và lời giải thích
+    const explained = q.kind !== 'tf' || enough(act.tfWhy && act.tfWhy[q.id]);
+    const ok = isCorrect(q, c) && explained;
+    if (q.kind === 'tf' && explained) saveWhy(q.id, act.tfWhy[q.id]);
     if (ok) score++;
     store.recordAnswer(q.id, ok, c);
   }
@@ -290,7 +310,7 @@ function finish(act, mcqs, tfs, essays) {
   const vals = Object.values(essayScores);
   const used = Math.min(act.limit, Math.max(1, Math.round((Date.now() - act.start) / 60000)));
   store.addExam({
-    t: Date.now(), ids: act.ids, orders: act.orders || null, answers: act.answers, essayText: act.essayText,
+    t: Date.now(), ids: act.ids, orders: act.orders || null, answers: act.answers, essayText: act.essayText, tfWhy: act.tfWhy || {},
     score, total: mcqs.length + tfs.length, essayScores,
     essayAvg: vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length * 100) / 100 : 0,
     minutes: used, limit: act.limit,
@@ -309,8 +329,10 @@ function renderResult(root, idx) {
     const c = e.answers[q.id] ?? null;
     const ord = q.kind === 'tf' ? null : orderOf(e, q.id);
     const opts = q.kind === 'tf' ? statementHTML(q, true) + tfOptionsHTML(q, c, true) : `<div class="q-text">${esc(q.question)}</div>` + mcqOptionsHTML(q, ord, c, true);
-    return `<div class="exam-q"><div class="q-num">Câu ${++n} ${c == null ? '<span class="badge bad">Bỏ trống</span>' : isCorrect(q, c) ? '<span class="badge ok">Đúng</span>' : '<span class="badge bad">Sai</span>'}</div>
-      ${headerHTML(q, { showHistory: false })}${opts}${feedbackHTML(q, c, ord)}</div>`;
+    // Đề làm từ trước khi có phần giải thích (không có tfWhy) giữ cách tính cũ
+    const noWhy = q.kind === 'tf' && e.tfWhy && c != null && !enough(e.tfWhy[q.id]);
+    return `<div class="exam-q"><div class="q-num">Câu ${++n} ${noWhy ? '<span class="badge bad">Thiếu giải thích – không tính điểm</span>' : c == null ? '<span class="badge bad">Bỏ trống</span>' : isCorrect(q, c) ? '<span class="badge ok">Đúng</span>' : '<span class="badge bad">Sai</span>'}</div>
+      ${headerHTML(q, { showHistory: false })}${opts}${q.kind === 'tf' && e.tfWhy ? whyShownHTML(e.tfWhy[q.id]) : ''}${feedbackHTML(q, c, ord)}</div>`;
   };
 
   root.innerHTML = `<div class="page">
@@ -363,7 +385,7 @@ function renderPrint(root) {
       ${mcqs.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.question)}
         <div class="paper-opts">${orderOf(paper, q.id).map((key, i) => `<div>${LETTERS[i]}. ${esc(q.options[key])}</div>`).join('')}</div></div>`).join('')}
       <h3>Phần II. Đúng/Sai – nhận định sau đúng hay sai? Giải thích ngắn gọn</h3>
-      ${tfs.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.statement)}<div class="paper-opts">☐ Đúng &nbsp;&nbsp; ☐ Sai</div></div>`).join('')}
+      ${tfs.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.statement)}<div class="paper-opts">☐ Đúng &nbsp;&nbsp; ☐ Sai</div><div class="paper-lines">Giải thích:<i></i><i></i><i></i></div></div>`).join('')}
       <h3>Phần III. Tự luận</h3>
       ${essays.map(q => `<div class="paper-q"><b>Câu ${++n}.</b> ${esc(q.question)}</div>`).join('')}
     </div>
@@ -371,7 +393,7 @@ function renderPrint(root) {
       <h2>Đáp án và gợi ý chấm</h2>
       <table class="tbl"><thead><tr><th>Câu</th><th>Đáp án</th><th>Câu gốc trong đề cương</th></tr></thead><tbody>
         ${mcqs.map(q => `<tr><td>${++k}</td><td><b>${shownAns(q)}</b>${q.needsReview ? ' ⚠' : ''}</td><td>TN ${q.number}${shownAns(q) !== q.answer ? ` (đáp án gốc ${q.answer})` : ''}</td></tr>`).join('')}
-        ${tfs.map(q => `<tr><td>${++k}</td><td><b>${q.answer ? 'Đúng' : 'Sai'}</b>${!q.answer && q.correction ? ` – Sửa: ${esc(q.correction)}` : ''}</td><td>Đ/S ${q.number}</td></tr>`).join('')}
+        ${tfs.map(q => `<tr><td>${++k}</td><td><b>${q.answer ? 'Đúng' : 'Sai'}</b>${!q.answer && q.correction ? ` – Sửa: ${esc(q.correction)}` : ''}<br><span class="small">${esc(q.explanation)}</span></td><td>Đ/S ${q.number}</td></tr>`).join('')}
       </tbody></table>
       ${mcqs.some(q => q.needsReview) ? '<p class="small">⚠ = câu cần đối chiếu giáo trình.</p>' : ''}
       ${essays.map(q => `<h3>Câu ${++k} (TL ${q.number}) – dàn ý chấm, mỗi ý 2,5 điểm</h3>${outlineHTML(q)}`).join('')}
