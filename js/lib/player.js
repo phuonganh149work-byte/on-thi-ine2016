@@ -2,13 +2,15 @@
 // player.js – Bộ làm bài từng câu, dùng chung cho:
 //   • luyện trắc nghiệm / đúng-sai (mode "practice")
 //   • luyện lại câu sai theo lặp lại ngắt quãng (mode "review")
-// Chọn xong là chấm ngay và hiện giải thích.
+// Trắc nghiệm: chọn xong là chấm ngay và hiện giải thích.
+// Đúng/sai: phải chọn VÀ viết giải thích, bấm "Kiểm tra" mới chấm (xem why.js).
 // =========================================================
 import { DB, label } from '../data.js';
 import * as store from '../store.js';
 import { esc, pct, toast } from './util.js';
 import { setKeyHandler } from './keys.js';
 import * as card from './card.js';
+import * as why from './why.js';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -47,13 +49,19 @@ export function startPlayer(root, opt) {
       <div class="card">
         ${card.headerHTML(q, { showHistory: !answered })}
         ${q.kind === 'tf' ? card.statementHTML(q, answered) : `<div class="q-text">${esc(q.question)}</div>`}
-        ${q.kind === 'tf' ? card.tfOptionsHTML(q, occ.choice, answered) : card.mcqOptionsHTML(q, occ.order, occ.choice, answered)}
+        ${q.kind === 'tf' ? card.tfOptionsHTML(q, answered ? occ.choice : occ.pick, answered) : card.mcqOptionsHTML(q, occ.order, occ.choice, answered)}
+        ${q.kind === 'tf' && !answered ? `${why.whyInputHTML(q, occ.why)}
+          <div class="why-actions"><button class="btn" id="check">Kiểm tra đáp án</button><span class="why-msg" id="why-msg" role="status"></span>
+          <span class="muted small kbd-only">hoặc <kbd>Ctrl</kbd> + <kbd>Enter</kbd></span></div>` : ''}
+        ${q.kind === 'tf' && answered ? why.whyShownHTML(occ.why) : ''}
         <div id="fb">${answered ? card.feedbackHTML(q, occ.choice, occ.order) : ''}</div>
+        ${q.kind === 'tf' && answered && card.isCorrect(q, occ.choice) ? why.selfCheckHTML(occ.self) : ''}
+        ${q.kind === 'tf' && answered && occ.prevWhy ? `<details class="tier no-print"><summary>Lần trước bạn viết</summary><div class="tier-body">${esc(occ.prevWhy)}</div></details>` : ''}
         ${answered ? card.personalHTML(q) : ''}
         <div class="q-nav q-nav-sticky no-print">
           <button class="btn ghost" id="prev" ${idx === 0 ? 'disabled' : ''}>← Câu trước</button>
           <span class="muted small kbd-only">${answered ? 'Nhấn <kbd>Enter</kbd> để sang câu tiếp' : (q.kind === 'tf' ? 'Phím <kbd>Đ</kbd>/<kbd>S</kbd> hoặc <kbd>1</kbd>/<kbd>2</kbd>' : 'Phím <kbd>1</kbd>–<kbd>4</kbd> hoặc <kbd>A</kbd>–<kbd>D</kbd>')}</span>
-          <button class="btn" id="next">${answered ? (idx + 1 >= seq.length ? 'Xem kết quả' : 'Câu tiếp →') : 'Bỏ qua →'}</button>
+          <button class="btn ${q.kind === 'tf' && !answered ? 'ghost' : ''}" id="next">${answered ? (idx + 1 >= seq.length ? 'Xem kết quả' : 'Câu tiếp →') : 'Bỏ qua →'}</button>
         </div>
       </div>
       <div class="btn-row no-print" style="margin-top:1rem;justify-content:flex-end">
@@ -61,11 +69,58 @@ export function startPlayer(root, opt) {
       </div>
     </div>`;
 
-    root.querySelectorAll('.opt[data-key]').forEach(b => b.addEventListener('click', () => answer(b.dataset.key)));
+    root.querySelectorAll('.opt[data-key]').forEach(b => b.addEventListener('click', () => (q.kind === 'tf' ? pick(b.dataset.key) : answer(b.dataset.key))));
+    const ta = root.querySelector('.why-in');
+    if (ta) {
+      ta.addEventListener('input', () => { occ.why = ta.value; if (occ.pick && why.enough(ta.value)) setMsg(''); });
+      ta.addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); check(); } });
+      root.querySelector('#check').addEventListener('click', check);
+    }
+    root.querySelectorAll('[data-self]').forEach(b => b.addEventListener('click', () => selfCheck(b.dataset.self)));
     root.querySelector('#prev').addEventListener('click', () => { if (idx > 0) { idx--; draw(); window.scrollTo(0, 0); } });
     root.querySelector('#next').addEventListener('click', next);
     root.querySelector('#exit').addEventListener('click', () => { idx = seq.length; draw(); });
     card.bindPersonal(root);
+  }
+
+  const setMsg = t => { const el = root.querySelector('#why-msg'); if (el) el.textContent = t; };
+
+  // Đúng/sai, bước 1: chọn (đổi được cho tới khi bấm "Kiểm tra")
+  function pick(key) {
+    const occ = current();
+    occ.pick = key;
+    root.querySelectorAll('.opt[data-key]').forEach(b => b.classList.toggle('picked', b.dataset.key === key));
+    setMsg('');
+    // Máy tính: chuyển con trỏ sang ô giải thích. Điện thoại: không tự bật bàn phím.
+    if (!matchMedia('(pointer: coarse)').matches) root.querySelector('.why-in')?.focus();
+  }
+
+  // Đúng/sai, bước 2: đủ cả lựa chọn lẫn giải thích thì mới chấm
+  function check() {
+    const occ = current();
+    if (occ.choice !== null) return;
+    if (!occ.pick) { setMsg('Hãy chọn Đúng hoặc Sai trước.'); return; }
+    if (!why.enough(occ.why)) {
+      setMsg(`Hãy viết giải thích, ít nhất ${why.MIN_WORDS} chữ.`);
+      root.querySelector('.why-in').focus();
+      return;
+    }
+    occ.prevWhy = why.lastWhy(occ.id);
+    why.saveWhy(occ.id, occ.why);
+    answer(occ.pick);
+  }
+
+  // Đúng/sai, bước 3: tự đối chiếu lời giải thích với lời giải mẫu
+  function selfCheck(v) {
+    const occ = current();
+    if (occ.self) return;
+    occ.self = v;
+    if (v === 'no') {
+      why.requeue(occ.id);
+      stats.graduated = stats.graduated.filter(id => id !== occ.id);
+      if (opt.mode === 'review' && !seq.slice(idx + 1).some(o => o.id === occ.id)) insertLater(occ.id, 2 + Math.floor(Math.random() * 2));
+    }
+    draw();
   }
 
   function answer(key) {
@@ -134,14 +189,14 @@ export function startPlayer(root, opt) {
     const occ = current();
     const q = DB.byId.get(occ.id);
     const k = e.key.toLowerCase();
-    if (k === 'enter') { next(); return true; }
+    if (k === 'enter') { if (q.kind === 'tf' && occ.choice === null && occ.pick) check(); else next(); return true; }
     if (k === 'arrowleft' && idx > 0) { idx--; draw(); return true; }
     if (k === 'arrowright') { next(); return true; }
     if (k === 'b' && occ.choice !== null) { root.querySelector('.js-bm')?.click(); return true; }
     if (occ.choice !== null) return false;
     if (q.kind === 'tf') {
-      if (k === 'd' || k === 'đ' || k === 't' || k === '1') { answer('T'); return true; }
-      if (k === 's' || k === 'f' || k === '2') { answer('F'); return true; }
+      if (k === 'd' || k === 'đ' || k === 't' || k === '1') { pick('T'); return true; }
+      if (k === 's' || k === 'f' || k === '2') { pick('F'); return true; }
     } else {
       let i = ['1', '2', '3', '4'].indexOf(k);
       if (i < 0) i = ['a', 'b', 'c', 'd'].indexOf(k);
