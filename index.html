@@ -12,7 +12,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&subset=vietnamese&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>
+    // PHIÊN BẢN: tăng số này mỗi lần sửa file trong css/ hoặc js/.
+    // Mọi file CSS/JS được tải kèm ?v=số, nên người dùng chỉ cần tải lại trang là có bản mới
+    // (không bị trình duyệt giữ file cũ trong bộ nhớ đệm).
+    var V = 4;
+    var FILES = ['data', 'store', 'lib/card', 'lib/grader', 'lib/keys', 'lib/player', 'lib/util', 'lib/why',
+      'views/dashboard', 'views/essay', 'views/exam', 'views/flash', 'views/handbook', 'views/mcq', 'views/practice',
+      'views/review', 'views/search', 'views/settings', 'views/single', 'views/tf'];
+    (function () {
+      var imports = {}, map = document.createElement('script'), css = document.createElement('link');
+      FILES.forEach(function (f) { imports['./js/' + f + '.js'] = './js/' + f + '.js?v=' + V; });
+      map.type = 'importmap';
+      map.textContent = JSON.stringify({ imports: imports });
+      document.head.appendChild(map);
+      css.rel = 'stylesheet';
+      css.href = 'css/style.css?v=' + V;
+      document.head.appendChild(css);
+    })();
+  </script>
   <script>
     // Áp dụng giao diện sáng/tối ngay từ đầu để tránh nháy màn hình
     try {
@@ -64,6 +82,13 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <noscript>Website cần bật JavaScript.</noscript>
-  <script type="module" src="js/app.js?v=3"></script>
+  <script>
+    (function () {
+      var s = document.createElement('script');
+      s.type = 'module';
+      s.src = 'js/app.js?v=' + V;
+      document.body.appendChild(s);
+    })();
+  </script>
 </body>
 </html>

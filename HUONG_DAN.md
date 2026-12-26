@@ -294,7 +294,7 @@ Tiến độ của người học lưu trên trình duyệt của họ nên **kh
 | Hiện tượng | Cách xử lý |
 |---|---|
 | “Không tải được dữ liệu câu hỏi” | Đang mở file trực tiếp: dùng `tools\serve.ps1` hoặc link GitHub Pages. Nếu đã dùng máy chủ: JSON có lỗi cú pháp; chạy `kiem_tra.ps1` để xem file nào. |
-| Sửa rồi mà web không đổi | `Ctrl+F5`; trên GitHub Pages chờ 1–2 phút. |
+| Sửa rồi mà web không đổi | Mỗi lần sửa file trong `css/` hoặc `js/`, tăng số `V` trong `index.html` (thêm file JS mới thì thêm tên vào `FILES` ngay dưới đó). Đưa lên xong chờ 1–5 phút rồi tải lại trang. |
 | Chữ tiếng Việt bị lỗi | File chưa lưu UTF-8: lưu lại bằng VS Code (góc dưới phải chọn *UTF-8*). |
 | `serve.ps1` báo cổng đang dùng | Thêm `-Port 8090` rồi mở `http://localhost:8090`. |
 | PowerShell báo “running scripts is disabled” | Dùng đúng lệnh có `-ExecutionPolicy Bypass` như trên. |
