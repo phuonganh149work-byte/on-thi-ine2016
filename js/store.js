@@ -15,6 +15,7 @@ function defaults() {
     queue: {},      // hàng đợi câu sai: { "mcq-001": { streak: số lần đúng liên tiếp, added: thời điểm } }
     bookmarks: {},  // { "mcq-001": true }
     notes: {},      // { "mcq-001": "ghi chú" }
+    explains: {},   // giải thích gần nhất của câu đúng/sai: { "tf-001": { text, t } }
     essays: {},     // { "essay-05": { best: điểm/10, text: bài làm tốt nhất, t, tries } }
     exams: [],      // lịch sử luyện đề: [{ t, ids, answers, essayText, score, total, essayScores, essayAvg, minutes, limit }]
     activeExam: null, // đề đang làm dở: { start, limit, ids, answers, essayText } – tải lại trang vẫn làm tiếp được
