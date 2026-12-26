@@ -9,16 +9,16 @@ Website ôn thi môn **Tài chính cho phát triển (INE2016)**, HK I 2026–20
 | Mục | Làm gì |
 |---|---|
 | **Bảng điều khiển** | Tiến độ theo chương, chủ đề yếu nhất, nút “học tiếp” (phím `Enter`). |
-| **Trắc nghiệm / Đúng–Sai** | Lọc theo chương, tag, trạng thái; nút **🔀 Bắt đầu ngẫu nhiên** trộn thứ tự câu; tùy chọn đảo phương án A–D. Trả lời xong hiện giải thích, lý do các phương án sai, bài tính, câu trùng. |
+| **Trắc nghiệm / Đúng–Sai** | Lọc theo chương, tag, trạng thái; nút **🔀 Bắt đầu ngẫu nhiên** trộn thứ tự câu; tùy chọn đảo phương án A–D. Trả lời xong hiện giải thích, lý do các phương án sai, bài tính, câu trùng. **Câu đúng/sai phải viết giải thích** (ít nhất 5 chữ) rồi bấm *Kiểm tra đáp án* mới xem được đáp án; sau đó tự đối chiếu với lời giải mẫu, chọn *Chưa đúng ý* thì câu vào “Luyện lại câu sai”. |
 | **Luyện lại câu sai** | Câu làm sai tự vào hàng đợi, quay lại sau 2–3 câu; đúng 2 lần liên tiếp thì rời hàng đợi. |
 | **Tự luận** | Mục **💡 Hiểu nhanh** (giải thích siêu dễ hiểu: nói gọn 1 câu, ví dụ đời thường, bảng “từ khó → nói kiểu đời thường”, mẹo nhớ), rồi 4 tầng: dàn ý → keywords + mẹo nhớ → đáp án hoàn chỉnh **kèm 1 case study thực tế** (ghi rõ nên chèn vào ý mấy; chế độ *Học thuộc* che keyword) → tự chấm theo keyword. Nút **🔀 Câu ngẫu nhiên** (phím `R`). |
-| **Luyện đề** | 7 trắc nghiệm + 3 đúng/sai + 2 tự luận, đồng hồ 60 phút (chỉnh được), tự nộp khi hết giờ, biểu đồ lịch sử, in đề kèm đáp án. Mặc định đảo thứ tự câu trong mỗi phần và đảo phương án A–D (tắt được); đáp án trên đề in ghi theo chữ cái sau khi đảo. |
+| **Luyện đề** | 7 trắc nghiệm + 3 đúng/sai (kèm giải thích, thiếu thì không tính điểm) + 2 tự luận, đồng hồ 60 phút (chỉnh được), tự nộp khi hết giờ, biểu đồ lịch sử, in đề kèm đáp án. Mặc định đảo thứ tự câu trong mỗi phần và đảo phương án A–D (tắt được); đáp án trên đề in ghi theo chữ cái sau khi đảo. |
 | **Flashcard** | 46 khái niệm; `Space` lật, `1` đã thuộc, `2` chưa thuộc, `←` `→` chuyển thẻ. |
 | **Sổ tay công thức** | Công thức + ví dụ lấy từ đề cương + ngưỡng hay gặp; in được. |
 | **Tìm kiếm · Bookmark** | Gõ có dấu hoặc không dấu; phím `/` mở nhanh. |
 | **Cài đặt · Tiến độ** | Sáng/tối, đảo phương án, xuất / nhập / xóa tiến độ. |
 
-**Phím tắt khi làm câu:** `1`–`4` hoặc `A`–`D` chọn phương án · `Đ`/`S` (hoặc `1`/`2`) đúng/sai · `Enter` câu tiếp · `B` bookmark (sau khi đã trả lời; trước đó `B` là chọn phương án B).
+**Phím tắt khi làm câu:** `1`–`4` hoặc `A`–`D` chọn phương án · `Đ`/`S` (hoặc `1`/`2`) đúng/sai · `Ctrl` + `Enter` kiểm tra đáp án đúng/sai · `Enter` câu tiếp · `B` bookmark (sau khi đã trả lời; trước đó `B` là chọn phương án B).
 
 **Trên điện thoại:** mở cùng đường link. Bấm **☰** ở góc trái để mở menu, **⌕** ở góc phải để tìm kiếm; khi làm bài, nút *Câu trước / Câu tiếp* luôn nằm cuối màn hình. Tiến độ trên điện thoại và máy tính lưu riêng, muốn chuyển thì dùng *Xuất / Nhập tiến độ*.
 
